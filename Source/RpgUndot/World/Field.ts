@@ -180,15 +180,17 @@ export class Field {
     });
   }
   private idleT = 0;
-  private formation: [number, number, number][] | null = null;
-  /** Spots behind the leader (its facing frame): two at the shoulders, the third further back. */
-  private formationSlots(): [number, number, number][] {
+  private formation: ([number, number, number] | null)[] | null = null;
+  /** Spots behind the leader (its facing frame): two at the shoulders, the third further back; null = blocked (a wall,
+   *  a fountain rim…), that follower keeps to the trail. */
+  private formationSlots(): ([number, number, number] | null)[] {
     const [x, y, z] = this.pos;
     const fx = this.facing[0], fy = this.facing[1];
     const SLOTS: [number, number][] = [[115, -80], [115, 80], [215, 0]];
     return SLOTS.map(([back, side]) => {
       const sx = x - fx * back - fy * side, sy = y - fy * back + fx * side;
-      return [sx, sy, groundZ(this.g.world, sx, sy, z, z + 300)];
+      const gz = groundZ(this.g.world, sx, sy, z, z + 300);
+      return Math.abs(gz - z) > 45 ? null : [sx, sy, gz];
     });
   }
   private trailAt(dist: number): [number, number, number] {

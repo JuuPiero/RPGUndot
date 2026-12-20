@@ -516,6 +516,23 @@ function simulate(group: string, level: number, party: string[], seed: number, g
   check('malachar has phases', simulate('malachar', 18, EXPECT.malachar.party, 3, 'good').phases >= 2);
 }
 {
+  // an overkill can't skip a transformation: Malachar knocked from full HP straight to 0 becomes the Wraith
+  const s = new GameState();
+  s.d.party = ['rowan'];
+  s.d.heroes.rowan = newHero('rowan', 18);
+  fullHeal(s);
+  const b = new Battle(s, ['malachar'], { boss: true, rng: rngOf(5) });
+  const boss = b.enemies[0];
+  const hero = b.heroes[0];
+  hero.max.Atk = 99999;
+  b.command(hero, 'attack', boss);
+  const a = b.queue[0];
+  const ev = b.begin(a);
+  for (let i = 0; i < a.hits; i++) ev.push(...b.hit(a, i, 'perfect'));
+  b.end(a);
+  check('overkill on a boss with a transformation transforms it', ev.some((e) => e.t === 'transform') && boss.hp > 0 && !b.outcome, `${boss.name} ${boss.hp}`);
+}
+{
   // grading: perfect timing beats no timing in damage dealt
   const dmg = (grade: 'perfect' | 'none') => {
     const s = new GameState();

@@ -432,15 +432,24 @@ export class Menus {
     // the snow line of the Frostspine (materials whiten everything north of X 150 m)
     const [, sy] = px(150, 0);
     svg.push(`<rect x="16" y="56" width="${W - 32}" height="${Math.max(0, sy - 56)}" rx="6" fill="rgba(230,240,255,.4)"/>`);
-    // a region's name sits at the middle of the places / roads inside it; names that would touch are pushed apart
-    const placed: [number, number][] = [];
+    // markers (shrines, quest goal, party) that names must not cover
+    const avoid: [number, number][] = Object.values(FieldData.Shrines).filter((S) => World.Places[S.At]).map((S) => px(World.Places[S.At].X, World.Places[S.At].Y));
+    const target = g.hud.questTarget();
+    if (target) avoid.push(px(target[0] / 100, target[1] / 100));
+    avoid.push(px(g.field.pos[0] / 100, g.field.pos[1] / 100));
+    // a region's name sits above the middle of the places / roads inside it; it moves up / down until it touches no
+    // other name and no marker
+    const placed: [number, number, number][] = [];
     const labels = World.Regions.map((r) => {
       const inside = pts.filter((p) => regionAt(p[0], p[1]).Id === r.Id);
       const at = r.At ?? (inside.length ? [inside.reduce((a, p) => a + p[0], 0) / inside.length, inside.reduce((a, p) => a + p[1], 0) / inside.length] : [0, 0]);
-      let [x, y] = px(at[0], at[1]);
-      y -= 34;
-      for (let i = 0; i < 8 && placed.some(([ox2, oy2]) => Math.abs(ox2 - x) < 190 && Math.abs(oy2 - y) < 24); i++) y += 24;
-      placed.push([x, y]);
+      const [x, y0] = px(at[0], at[1]);
+      const half = r.Name.length * 5.5 + 8;
+      const free = (y: number) => !placed.some(([x2, y2, h2]) => Math.abs(x2 - x) < half + h2 && Math.abs(y2 - y) < 24)
+        && !avoid.some(([ax, ay]) => Math.abs(ax - x) < half + 14 && ay > y - 16 && ay < y + 38);
+      let y = y0 - 34;
+      for (const d of [-34, -58, 22, -82, 46, -106, 70]) if (free(y0 + d)) { y = y0 + d; break; }
+      placed.push([x, y, half]);
       const here = g.field.region?.Id === r.Id;
       return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translateX(-50%);font-variant:small-caps;letter-spacing:.1em;font-size:${here ? 19 : 16}px;color:${here ? '#8b1a1a' : '#5a3a18'};white-space:nowrap;text-shadow:0 1px 0 #f3e3bd">${esc(r.Name)}</div>`;
     });
@@ -452,7 +461,6 @@ export class Menus {
       const lit = !!s.flag(S.Flag);
       marks.push(`<div title="${esc(S.Name)}" style="position:absolute;left:${x - 9}px;top:${y - 9}px;width:18px;height:18px;border-radius:50%;background:${lit ? 'radial-gradient(#fff6c0,#f0a030 60%,#8a3a10)' : '#7d7466'};border:2px solid #3a2614;box-shadow:${lit ? '0 0 10px #ffb040' : 'none'}"></div>`);
     }
-    const target = g.hud.questTarget();
     if (target) {
       const [x, y] = px(target[0] / 100, target[1] / 100);
       marks.push(`<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-100%);font-size:26px;color:#c8962a;text-shadow:0 0 6px #fff,0 2px 0 #3a2614">◆</div>`);

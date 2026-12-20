@@ -401,9 +401,9 @@ export class Battle {
     // damage / healing over time at the start of the bearer's turn
     if (this.has(c, 'burn') || this.has(c, 'poison')) {
       const dot = Math.max(1, Math.round(c.max.HP * (this.has(c, 'burn') ? 0.06 : 0.05) * (c.boss ? 0.35 : 1)));
-      c.hp = Math.max(c.side === 'hero' ? 0 : 0, c.hp - dot);
+      c.hp = Math.max(0, c.hp - dot);
       ev.push({ t: 'damage', target: c, amount: dot, crit: false, weak: false, resist: false, grade: 'none', element: this.has(c, 'burn') ? 'Fire' : 'Shadow' });
-      if (c.hp <= 0) ev.push(...this.downed(c));
+      if (c.hp <= 0) ev.push(...this.fallen(c));
     }
     if (c.hp > 0 && (this.has(c, 'regen') || c.passives.includes('autoRegen'))) {
       const h = Math.round(c.max.HP * (this.has(c, 'regen') ? 0.08 : 0.04));
@@ -607,14 +607,14 @@ export class Battle {
       this.removeStatus(t, 'sleep');
       ev.push({ t: 'status', target: t, id: 'sleep', on: false });
     }
-    if (t.hp <= 0) ev.push(...this.downed(t));
+    if (t.hp <= 0) ev.push(...this.fallen(t));
     else if (t.side === 'enemy') ev.push(...this.checkPhase(t));
     // counter (Riposte): melee hits on a hero may be answered
     if (t.side === 'hero' && t.hp > 0 && melee && t.passives.includes('counter') && c.hp > 0 && this.rng() < 0.3) {
       const back = Math.max(1, Math.round(this.stat(t, 'Atk') * 1.2 * (50 / (50 + this.stat(c, 'Def')))));
       c.hp = Math.max(0, c.hp - back);
       ev.push({ t: 'counter', who: t, target: c, amount: back });
-      if (c.hp <= 0) ev.push(...this.downed(c));
+      if (c.hp <= 0) ev.push(...this.fallen(c));
     }
     return ev;
   }
@@ -627,6 +627,14 @@ export class Battle {
     }
   }
 
+  /** 0 HP: a foe with a transformation still ahead transforms instead of falling (an overkill can't skip a phase). */
+  private fallen(t: Combatant): BattleEvent[] {
+    if (t.side === 'enemy' && (Enemies[t.key].Phases ?? []).slice(t.phase).some((p) => p.Become)) {
+      t.hp = 1;
+      return this.checkPhase(t);
+    }
+    return this.downed(t);
+  }
   private downed(t: Combatant): BattleEvent[] {
     t.hp = 0;
     t.statuses = t.statuses.filter((s) => s.id === '_stolen');
