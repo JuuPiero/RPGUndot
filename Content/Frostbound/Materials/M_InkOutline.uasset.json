@@ -1,0 +1,70 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "dce6f50655e67faceb470409b0de3770",
+  "Properties": {
+    "ShadingModel": "MSM_Unlit",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "b29a171e24e21e309037d3e602458486",
+        "ParameterName": "Color",
+        "Group": "Ink",
+        "DefaultValue": [
+          0.015325,
+          0.00854,
+          0.013412,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "f7ebe67784beff5094872abf35dcb8df",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Night",
+        "ParameterId": "d18cb68ea318399f5d7caa64e677d2ce"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "47bef59db14b7c604ac17c862231d27b",
+        "Code": "return Color.rgb * lerp(1.0, 0.55, Night);",
+        "Description": "Ink",
+        "Inputs": [
+          {
+            "InputName": "Color"
+          },
+          {
+            "InputName": "Night"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "b29a171e24e21e309037d3e602458486",
+        "OutputIndex": 0,
+        "InputExpression": "47bef59db14b7c604ac17c862231d27b",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "f7ebe67784beff5094872abf35dcb8df",
+        "OutputIndex": 0,
+        "InputExpression": "47bef59db14b7c604ac17c862231d27b",
+        "InputName": "Night"
+      },
+      {
+        "OutputExpression": "47bef59db14b7c604ac17c862231d27b",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

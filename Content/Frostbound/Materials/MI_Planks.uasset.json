@@ -1,0 +1,24 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "f20ba2f79260692f4c3ab483556fb838",
+  "Properties": {
+    "Parent": "05ef3329a69b9ad1a734865132a57bba",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Tiling",
+        "ParameterValue": 0.8
+      }
+    ],
+    "TextureParameterValues": [
+      {
+        "ParameterName": "Color Map",
+        "ParameterValue": "d36c213c4b5ccdbd077d8a94380872f2"
+      },
+      {
+        "ParameterName": "Normal Map",
+        "ParameterValue": "3cfc3d75b594beb290f8671403a835bc"
+      }
+    ]
+  }
+}

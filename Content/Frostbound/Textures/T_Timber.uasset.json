@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "6e74a6831962c06c911e7330eeac2480",
+  "Properties": {
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 512
+  },
+  "Payload": "T_Timber.png"
+}

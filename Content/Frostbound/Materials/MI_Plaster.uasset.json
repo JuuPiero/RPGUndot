@@ -1,0 +1,25 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "50ac5d58420d8ca67219340f77279c67",
+  "Properties": {
+    "Parent": "99d9dc8d0520a3f2aa0850eba742722a",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Gradient",
+        "ParameterValue": 0.5
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          0.933107,
+          0.848088,
+          0.67386,
+          1
+        ]
+      }
+    ]
+  }
+}

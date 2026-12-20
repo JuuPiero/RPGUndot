@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "d7b5ff43289f2d0c8b6dbf269905f693",
+  "Properties": {
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_Logs.png"
+}

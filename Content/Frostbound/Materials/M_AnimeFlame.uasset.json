@@ -1,0 +1,138 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "0c9b26442b4dbd5b731e0668475308d6",
+  "Properties": {
+    "ShadingModel": "MSM_Unlit",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "780c45e00e3dc7ee6fc3e9834ea58add"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "d4765a9dfa94c656dabab07eccdb2f3a"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "030d6449410241f3c402df12c20153c5"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "2776d5e2e5ce24b1729a3ddb321d65fa",
+        "ParameterName": "HotColor",
+        "Group": "Flame",
+        "DefaultValue": [
+          1,
+          0.827571,
+          0.263273,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "53f5ae85c256497eeef50a092abe9899",
+        "ParameterName": "CoolColor",
+        "Group": "Flame",
+        "DefaultValue": [
+          1,
+          0.11928,
+          0.007194,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "6c4ae4c755d8ae78dc0487f91bd6a271",
+        "ParameterName": "Glow",
+        "Group": "Flame",
+        "DefaultValue": 6
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "427c88ebf0b378eb0992dea14843d388",
+        "Code": "float fl = 0.75 + 0.25 * sin(Time * 17.0 + WP.x * 0.3) * sin(Time * 11.0 + WP.y * 0.2);\nreturn lerp(Hot.rgb, Cool.rgb, smoothstep(0.0, 0.6, frac(UV.y * 0.6))) * Glow * fl;",
+        "Description": "Flame",
+        "Inputs": [
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Hot"
+          },
+          {
+            "InputName": "Cool"
+          },
+          {
+            "InputName": "Glow"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "780c45e00e3dc7ee6fc3e9834ea58add",
+        "OutputIndex": 0,
+        "InputExpression": "427c88ebf0b378eb0992dea14843d388",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "d4765a9dfa94c656dabab07eccdb2f3a",
+        "OutputIndex": 0,
+        "InputExpression": "427c88ebf0b378eb0992dea14843d388",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "030d6449410241f3c402df12c20153c5",
+        "OutputIndex": 0,
+        "InputExpression": "427c88ebf0b378eb0992dea14843d388",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "2776d5e2e5ce24b1729a3ddb321d65fa",
+        "OutputIndex": 0,
+        "InputExpression": "427c88ebf0b378eb0992dea14843d388",
+        "InputName": "Hot"
+      },
+      {
+        "OutputExpression": "53f5ae85c256497eeef50a092abe9899",
+        "OutputIndex": 0,
+        "InputExpression": "427c88ebf0b378eb0992dea14843d388",
+        "InputName": "Cool"
+      },
+      {
+        "OutputExpression": "6c4ae4c755d8ae78dc0487f91bd6a271",
+        "OutputIndex": 0,
+        "InputExpression": "427c88ebf0b378eb0992dea14843d388",
+        "InputName": "Glow"
+      },
+      {
+        "OutputExpression": "427c88ebf0b378eb0992dea14843d388",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

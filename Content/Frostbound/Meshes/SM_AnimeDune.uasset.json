@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "d759283bc415626a4fee43292be3309c",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "9120a854e6b1c3a5c5b1405201139b81"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        33
+      ],
+      "BoxExtent": [
+        45,
+        38.971143,
+        37
+      ],
+      "SphereRadius": 70.091012
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AnimeDune.glb"
+}

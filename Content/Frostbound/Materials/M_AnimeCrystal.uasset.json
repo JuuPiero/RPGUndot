@@ -1,0 +1,217 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "fe3059fb2516665d55da7328f09f0fa6",
+  "Properties": {
+    "ShadingModel": "MSM_Toon",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "c0915fdef6d2efd08b318c077fa000c1",
+        "ParameterName": "Color",
+        "Group": "Crystal",
+        "DefaultValue": [
+          0.170645,
+          0.603827,
+          1,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "89ce3cb735b9c039960b9da83c82c3b7",
+        "Code": "return Color.rgb * 0.55;",
+        "Description": "Crystal body",
+        "Inputs": [
+          {
+            "InputName": "Color"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "8c448825a95d4597b80cf42624544e68"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVertexNormalWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "d43a4db43d05855a7a812ebcec37d07d"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "ccf76998ab2c8b13bf58da9ce531fa9b"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "eb42855a14e91e58d433427a9a634142"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "b48e844d5aa2e62eea16ea9c92a7923e",
+        "ParameterName": "Glow",
+        "Group": "Crystal",
+        "DefaultValue": 2.2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "a630cc5e85cacadbd0784e3a7eda4690",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Night",
+        "ParameterId": "d18cb68ea318399f5d7caa64e677d2ce"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "f7d2ec20851867523cdbac57319a6dec",
+        "Code": "float f = pow(1.0 - saturate(dot(Cam, N)), 2.0);\nfloat pulse = 0.8 + 0.2 * sin(Time * 1.7 + WP.x * 0.01 + WP.y * 0.013);\nfloat band = smoothstep(0.4, 0.6, frac(WP.z * 0.006 - Time * 0.12)) * 0.25;\nreturn Color.rgb * Glow * (0.35 + f * 1.6 + band) * pulse * lerp(0.6, 1.0, Night);",
+        "Description": "Crystal glow",
+        "Inputs": [
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "Color"
+          },
+          {
+            "InputName": "Glow"
+          },
+          {
+            "InputName": "Night"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "f7f033cdda7505ffbb65b9c00aac2af7",
+        "ParameterName": "Roughness",
+        "Group": "Crystal",
+        "DefaultValue": 0.15
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "0ed2aa65bc65fd9cb1c5e2c1cd08f48e",
+        "ParameterName": "ShadeThreshold",
+        "Group": "Toon"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "9a22769b042fefe728acdc5271e637d3",
+        "ParameterName": "ShadeSoftness",
+        "Group": "Toon",
+        "DefaultValue": 0.2
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "c0915fdef6d2efd08b318c077fa000c1",
+        "OutputIndex": 0,
+        "InputExpression": "89ce3cb735b9c039960b9da83c82c3b7",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "89ce3cb735b9c039960b9da83c82c3b7",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "8c448825a95d4597b80cf42624544e68",
+        "OutputIndex": 0,
+        "InputExpression": "f7d2ec20851867523cdbac57319a6dec",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "d43a4db43d05855a7a812ebcec37d07d",
+        "OutputIndex": 0,
+        "InputExpression": "f7d2ec20851867523cdbac57319a6dec",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "ccf76998ab2c8b13bf58da9ce531fa9b",
+        "OutputIndex": 0,
+        "InputExpression": "f7d2ec20851867523cdbac57319a6dec",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "eb42855a14e91e58d433427a9a634142",
+        "OutputIndex": 0,
+        "InputExpression": "f7d2ec20851867523cdbac57319a6dec",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "c0915fdef6d2efd08b318c077fa000c1",
+        "OutputIndex": 0,
+        "InputExpression": "f7d2ec20851867523cdbac57319a6dec",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "b48e844d5aa2e62eea16ea9c92a7923e",
+        "OutputIndex": 0,
+        "InputExpression": "f7d2ec20851867523cdbac57319a6dec",
+        "InputName": "Glow"
+      },
+      {
+        "OutputExpression": "a630cc5e85cacadbd0784e3a7eda4690",
+        "OutputIndex": 0,
+        "InputExpression": "f7d2ec20851867523cdbac57319a6dec",
+        "InputName": "Night"
+      },
+      {
+        "OutputExpression": "f7d2ec20851867523cdbac57319a6dec",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "f7f033cdda7505ffbb65b9c00aac2af7",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      },
+      {
+        "OutputExpression": "0ed2aa65bc65fd9cb1c5e2c1cd08f48e",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData0"
+      },
+      {
+        "OutputExpression": "9a22769b042fefe728acdc5271e637d3",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData1"
+      }
+    ]
+  }
+}

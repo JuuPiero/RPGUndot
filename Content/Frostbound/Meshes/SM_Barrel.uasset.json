@@ -1,0 +1,60 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "1f8a9ee440bf9b59c683a6e8c95ec3e1",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        48.284158
+      ],
+      "BoxExtent": [
+        43,
+        43,
+        48.715842
+      ],
+      "SphereRadius": 77.918119
+    },
+    "NumTriangles": 404,
+    "NumVertices": 310,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            47.5
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 80,
+          "Y": 80,
+          "Z": 95
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Barrel.glb"
+}

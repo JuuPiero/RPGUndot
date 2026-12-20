@@ -1,0 +1,11 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "dc7fbba93e1e0312de0797649817d9b4",
+  "Properties": {
+    "SRGB": false,
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 512
+  },
+  "Payload": "T_Ashlar_N.png"
+}

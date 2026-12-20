@@ -1,0 +1,11 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "4bae43327e5dc8ad3cf5f4b539aa1fe2",
+  "Properties": {
+    "SRGB": false,
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_PaintNoise.png"
+}

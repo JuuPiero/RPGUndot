@@ -1,0 +1,96 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "051b7e5b5cc959484a435e536e521382",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "logs",
+        "MaterialInterface": "fbc2cb8526e11a64bcb75ee00d532b53"
+      },
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "roofSlate",
+        "MaterialInterface": "00378ed256c09274f2153b9fbe85e843"
+      },
+      {
+        "MaterialSlotName": "snow",
+        "MaterialInterface": "fcddfabd6bf0ab9f92a6899fbd773e3a"
+      },
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "trim",
+        "MaterialInterface": "669923b6a8ce6d9a8f42a1c3db1eb81b"
+      },
+      {
+        "MaterialSlotName": "glass",
+        "MaterialInterface": "05c1eab6e59c1d366a7464bd83955fb7"
+      },
+      {
+        "MaterialSlotName": "shutterRed",
+        "MaterialInterface": "38514dd9b1814241bee46c1620b0207f"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        386.056879
+      ],
+      "BoxExtent": [
+        528.5,
+        440.61838,
+        509.556879
+      ],
+      "SphereRadius": 856.215521
+    },
+    "NumTriangles": 4100,
+    "NumVertices": 7588,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            325
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 940,
+          "Y": 740,
+          "Z": 650
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Lodge.glb"
+}

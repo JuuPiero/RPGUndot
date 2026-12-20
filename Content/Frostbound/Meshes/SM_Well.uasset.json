@@ -1,0 +1,72 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "105558078799765cf61adc8515ea2779",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "pool",
+        "MaterialInterface": "73de44fe7f6cd9fb23fd32ecf69bbd7e"
+      },
+      {
+        "MaterialSlotName": "timber",
+        "MaterialInterface": "448b6aae18bc4f84b7cf96e00c19ba1f"
+      },
+      {
+        "MaterialSlotName": "roofBlue",
+        "MaterialInterface": "08a27a575381fc273fc5ad1e0688ec73"
+      },
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        165.679043
+      ],
+      "BoxExtent": [
+        143.5,
+        118.529659,
+        215.679043
+      ],
+      "SphereRadius": 284.884151
+    },
+    "NumTriangles": 792,
+    "NumVertices": 1222,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            75
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 220,
+          "Y": 220,
+          "Z": 150
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Well.glb"
+}

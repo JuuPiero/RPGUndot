@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "898de1d8aef467710cce43bf0f73c6b0",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "22b0e8f7ec2caf9efda625d97a551f97"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "7a5355f347e06157aed72f41d1c61f27"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        25.513856,
+        -21.883485,
+        322.976511
+      ],
+      "BoxExtent": [
+        338.499901,
+        320.681835,
+        372.976511
+      ],
+      "SphereRadius": 597.10175
+    },
+    "NumTriangles": 340,
+    "NumVertices": 315,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Thorn.glb"
+}

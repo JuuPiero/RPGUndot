@@ -1,0 +1,11 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "bf671dbc8b6ad62add933a65b759689a",
+  "Properties": {
+    "SRGB": false,
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 512
+  },
+  "Payload": "T_Granite_N.png"
+}

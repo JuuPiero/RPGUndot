@@ -1,0 +1,579 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "a72d5b32b1f1f4ecc97647dc4e5c51fb",
+  "Properties": {
+    "ShadingModel": "MSM_Toon",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "6a0665590cf7d7c9357531ee40924175"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVertexNormalWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "28e3cf03db6ee7630e080fa32b7d2aac"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "3a2d92654947517bfffba8d88f2c8ce7",
+        "Texture": "9f7d1a6c5b02b59c38f44957f0cb478d",
+        "ParameterName": "PaintNoise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "5532d1a33e28ca3562c78f3fcb9e3dad",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SnowCover",
+        "ParameterId": "21a5455d594b858e3a9de11f422e875f"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "24b12accb605fd5698b3e14fb23ea5cc",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Wet",
+        "ParameterId": "dbabea086ba7a732ad9f136afb0cbb79"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "ce1b21706b5683c613ea07173868a93f",
+        "ParameterName": "SnowSettles",
+        "Group": "Weather",
+        "DefaultValue": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "a41cbd81ada278cda8f3ee27119fac22",
+        "Texture": "f4e7dfd3f51b20d54ac6b0059157682f",
+        "ParameterName": "Grass",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "ef5537d5a05768029243c7ec972b152b",
+        "Texture": "3f8e5c63c74d77032ddb9aedf6e7efcc",
+        "ParameterName": "Path",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "e6dfd21d5eded91e26a8c35c09c7ff96",
+        "Texture": "2c6463892d131a58b8f9be0a943c2ea1",
+        "ParameterName": "Sand",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "71024491b7b415126a03b43c7822813d",
+        "Texture": "412db90b67241a50a26e778ddbb2c106",
+        "ParameterName": "Cliff",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "9b7cefee062b44ce661a36efe7a4bae1",
+        "ParameterName": "GrassTint",
+        "Group": "Layers",
+        "DefaultValue": [
+          0.9,
+          1,
+          0.74,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "7e9a76c37510f7339e14faa5583660dd",
+        "ParameterName": "HeathTint",
+        "Group": "Layers",
+        "DefaultValue": [
+          0.98,
+          0.74,
+          0.92,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "ed9a4c94ff413c9ad1e2da95ce5334aa",
+        "ParameterName": "ForestTint",
+        "Group": "Layers",
+        "DefaultValue": [
+          1,
+          0.78,
+          0.5,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1290,
+        "MaterialExpressionGuid": "9dafcac86b75f23cc8ad7dffa31d1036",
+        "ParameterName": "PathTint",
+        "Group": "Layers",
+        "DefaultValue": [
+          1.08,
+          1,
+          0.92,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1420,
+        "MaterialExpressionGuid": "6e627efab5442e93724703f0b3dab71c",
+        "ParameterName": "SandTint",
+        "Group": "Layers",
+        "DefaultValue": [
+          1.1,
+          1.05,
+          0.95,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1550,
+        "MaterialExpressionGuid": "4bb364496f47871545337fb3fe5f3959",
+        "ParameterName": "SnowTint",
+        "Group": "Layers",
+        "DefaultValue": [
+          0.827571,
+          0.890005,
+          1,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1680,
+        "MaterialExpressionGuid": "093af23d4aada85e4dde44935f1a8830",
+        "ParameterName": "RockTint",
+        "Group": "Layers",
+        "DefaultValue": [
+          1,
+          1,
+          1.08,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionLandscapeLayerSample",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1810,
+        "MaterialExpressionGuid": "4a7b125c0b102841184dc9d44d3641a1",
+        "ParameterName": "Grass"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionLandscapeLayerSample",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1940,
+        "MaterialExpressionGuid": "e90e09747303b93848fa4e7f310f8c16",
+        "ParameterName": "Heath"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionLandscapeLayerSample",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2070,
+        "MaterialExpressionGuid": "2dfec58e775011d1be78413ac9e75ae5",
+        "ParameterName": "Forest"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionLandscapeLayerSample",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2200,
+        "MaterialExpressionGuid": "8afccbcc7827f7faef2799d2be543f1c",
+        "ParameterName": "Path"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionLandscapeLayerSample",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2330,
+        "MaterialExpressionGuid": "a3f2fec3e8ef50782b6344a95bd3f210",
+        "ParameterName": "Sand"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionLandscapeLayerSample",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2460,
+        "MaterialExpressionGuid": "3855ebf2901046b2d408834c4ccb6ba2",
+        "ParameterName": "Snow"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionLandscapeLayerSample",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2590,
+        "MaterialExpressionGuid": "d2d21c9ce9215652e06d20374872002f",
+        "ParameterName": "Rock"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "Code": "float2 p = WP.xy * 0.01;\n\n\nfloat m = Texture2DSample(Paint, PaintSampler, WP.xy * 0.00011).r * 0.6 + Texture2DSample(Paint, PaintSampler, WP.yx * 0.00043).r * 0.4;\nfloat3 macro = lerp(float3(0.80, 0.95, 0.90), float3(1.20, 1.07, 0.72), smoothstep(0.38, 0.62, m));\nfloat d = (Texture2DSample(Paint, PaintSampler, p / 2.6).r - 0.5) * 0.9 + (Texture2DSample(Paint, PaintSampler, p / 9.7).r - 0.5) * 0.7;\nfloat3 c = (lerp(Texture2DSample(TGrass, TGrassSampler, p / 9.0).rgb, Texture2DSample(TGrass, TGrassSampler, p.yx / 30.6).rgb, 0.4) * CGrass.rgb) * macro;\nc = lerp(c, (lerp(Texture2DSample(TGrass, TGrassSampler, p / 8.0).rgb, Texture2DSample(TGrass, TGrassSampler, p.yx / 27.2).rgb, 0.4) * CHeath.rgb) * lerp(float3(1.0, 1.0, 1.0), macro, 0.6), smoothstep(0.42, 0.58, WHeath + d * WHeath * (1.0 - WHeath) * 4.0));\nc = lerp(c, (lerp(Texture2DSample(TGrass, TGrassSampler, p / 7.0).rgb, Texture2DSample(TGrass, TGrassSampler, p.yx / 23.8).rgb, 0.4) * CForest.rgb) * lerp(float3(1.0, 1.0, 1.0), macro, 0.6), smoothstep(0.42, 0.58, WForest + d * WForest * (1.0 - WForest) * 4.0));\nc = lerp(c, (lerp(Texture2DSample(TPath, TPathSampler, p / 5.0).rgb, Texture2DSample(TPath, TPathSampler, p.yx / 17.0).rgb, 0.4) * CPath.rgb) * lerp(float3(1.0, 1.0, 1.0), macro, 0.6), smoothstep(0.42, 0.58, WPath + d * WPath * (1.0 - WPath) * 4.0));\nc = lerp(c, (lerp(Texture2DSample(TSand, TSandSampler, p / 8.0).rgb, Texture2DSample(TSand, TSandSampler, p.yx / 27.2).rgb, 0.4) * CSand.rgb) * lerp(float3(1.0, 1.0, 1.0), macro, 0.6), smoothstep(0.42, 0.58, WSand + d * WSand * (1.0 - WSand) * 4.0));\nc = lerp(c, (CSnow.rgb * (0.86 + 0.28 * Texture2DSample(Paint, PaintSampler, p / 18.9).r)) * lerp(float3(1.0, 1.0, 1.0), macro, 0.6), smoothstep(0.42, 0.58, WSnow + d * WSnow * (1.0 - WSnow) * 4.0));\nc = lerp(c, (lerp(Texture2DSample(TCliff, TCliffSampler, p / 13.0).rgb, Texture2DSample(TCliff, TCliffSampler, p.yx / 44.2).rgb, 0.4) * CRock.rgb), smoothstep(0.42, 0.58, WRock + d * WRock * (1.0 - WRock) * 4.0));\n\nfloat up = smoothstep(0.35, 0.8, N.z);\nfloat snowy = max(SnowCover, smoothstep(14500.0, 19000.0, WP.x)) * SnowOk;\nfloat snow = smoothstep(0.25, 0.6, up * snowy + (frac(sin(dot(floor(WP.xy * 0.02), float2(12.9898, 78.233))) * 43758.5453) - 0.5) * 0.15);\nc *= lerp(1.0, 0.68, Wet * (1.0 - snow) * saturate(0.4 + up));\nc = lerp(c, float3(0.9, 0.94, 1.0), snow);\nreturn c;",
+        "Description": "Painted layers",
+        "Inputs": [
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "Paint"
+          },
+          {
+            "InputName": "SnowCover"
+          },
+          {
+            "InputName": "Wet"
+          },
+          {
+            "InputName": "SnowOk"
+          },
+          {
+            "InputName": "TGrass"
+          },
+          {
+            "InputName": "TPath"
+          },
+          {
+            "InputName": "TSand"
+          },
+          {
+            "InputName": "TCliff"
+          },
+          {
+            "InputName": "CGrass"
+          },
+          {
+            "InputName": "CHeath"
+          },
+          {
+            "InputName": "CForest"
+          },
+          {
+            "InputName": "CPath"
+          },
+          {
+            "InputName": "CSand"
+          },
+          {
+            "InputName": "CSnow"
+          },
+          {
+            "InputName": "CRock"
+          },
+          {
+            "InputName": "WGrass"
+          },
+          {
+            "InputName": "WHeath"
+          },
+          {
+            "InputName": "WForest"
+          },
+          {
+            "InputName": "WPath"
+          },
+          {
+            "InputName": "WSand"
+          },
+          {
+            "InputName": "WSnow"
+          },
+          {
+            "InputName": "WRock"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2720,
+        "MaterialExpressionGuid": "ab0e1b5a2cd0cc35f4e8dc0d7fee79c8",
+        "ParameterName": "Roughness",
+        "Group": "Layers",
+        "DefaultValue": 0.9
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2850,
+        "MaterialExpressionGuid": "3e35ed6301d490a008c4cadae2581397",
+        "ParameterName": "ShadeThreshold",
+        "Group": "Toon",
+        "DefaultValue": 0.2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2980,
+        "MaterialExpressionGuid": "57be59d95e9fd6d16e68147ecab1b6d9",
+        "ParameterName": "ShadeSoftness",
+        "Group": "Toon",
+        "DefaultValue": 0.08
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionLandscapeGrassOutput",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 3110,
+        "MaterialExpressionGuid": "d13cef1bf436516d3fe764055e9ae705",
+        "GrassTypes": [
+          {
+            "Name": "Meadow",
+            "GrassType": "4137ff7809ebfe6a1d73603ea83288b5"
+          },
+          {
+            "Name": "Heath",
+            "GrassType": "ffa731e7c1c85a875248709a0b1d259f"
+          },
+          {
+            "Name": "Forest",
+            "GrassType": "b22107bce2e4551ce2582ab9f0cd0a02"
+          },
+          {
+            "Name": "Sand",
+            "GrassType": "d179f566882b84bbdecc0a0d2bf3db0a"
+          },
+          {
+            "Name": "Snow",
+            "GrassType": "88ea9ee98162403bc374aba15f4e82e8"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "6a0665590cf7d7c9357531ee40924175",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "28e3cf03db6ee7630e080fa32b7d2aac",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "3a2d92654947517bfffba8d88f2c8ce7",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "Paint"
+      },
+      {
+        "OutputExpression": "5532d1a33e28ca3562c78f3fcb9e3dad",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "SnowCover"
+      },
+      {
+        "OutputExpression": "24b12accb605fd5698b3e14fb23ea5cc",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "Wet"
+      },
+      {
+        "OutputExpression": "ce1b21706b5683c613ea07173868a93f",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "SnowOk"
+      },
+      {
+        "OutputExpression": "a41cbd81ada278cda8f3ee27119fac22",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "TGrass"
+      },
+      {
+        "OutputExpression": "ef5537d5a05768029243c7ec972b152b",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "TPath"
+      },
+      {
+        "OutputExpression": "e6dfd21d5eded91e26a8c35c09c7ff96",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "TSand"
+      },
+      {
+        "OutputExpression": "71024491b7b415126a03b43c7822813d",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "TCliff"
+      },
+      {
+        "OutputExpression": "9b7cefee062b44ce661a36efe7a4bae1",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "CGrass"
+      },
+      {
+        "OutputExpression": "7e9a76c37510f7339e14faa5583660dd",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "CHeath"
+      },
+      {
+        "OutputExpression": "ed9a4c94ff413c9ad1e2da95ce5334aa",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "CForest"
+      },
+      {
+        "OutputExpression": "9dafcac86b75f23cc8ad7dffa31d1036",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "CPath"
+      },
+      {
+        "OutputExpression": "6e627efab5442e93724703f0b3dab71c",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "CSand"
+      },
+      {
+        "OutputExpression": "4bb364496f47871545337fb3fe5f3959",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "CSnow"
+      },
+      {
+        "OutputExpression": "093af23d4aada85e4dde44935f1a8830",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "CRock"
+      },
+      {
+        "OutputExpression": "4a7b125c0b102841184dc9d44d3641a1",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "WGrass"
+      },
+      {
+        "OutputExpression": "e90e09747303b93848fa4e7f310f8c16",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "WHeath"
+      },
+      {
+        "OutputExpression": "2dfec58e775011d1be78413ac9e75ae5",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "WForest"
+      },
+      {
+        "OutputExpression": "8afccbcc7827f7faef2799d2be543f1c",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "WPath"
+      },
+      {
+        "OutputExpression": "a3f2fec3e8ef50782b6344a95bd3f210",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "WSand"
+      },
+      {
+        "OutputExpression": "3855ebf2901046b2d408834c4ccb6ba2",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "WSnow"
+      },
+      {
+        "OutputExpression": "d2d21c9ce9215652e06d20374872002f",
+        "OutputIndex": 0,
+        "InputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "InputName": "WRock"
+      },
+      {
+        "OutputExpression": "d16a6c16a3d6f43f65f864ae277dc9b2",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "ab0e1b5a2cd0cc35f4e8dc0d7fee79c8",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      },
+      {
+        "OutputExpression": "3e35ed6301d490a008c4cadae2581397",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData0"
+      },
+      {
+        "OutputExpression": "57be59d95e9fd6d16e68147ecab1b6d9",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData1"
+      },
+      {
+        "OutputExpression": "4a7b125c0b102841184dc9d44d3641a1",
+        "OutputIndex": 0,
+        "InputExpression": "d13cef1bf436516d3fe764055e9ae705",
+        "InputName": "Meadow"
+      },
+      {
+        "OutputExpression": "e90e09747303b93848fa4e7f310f8c16",
+        "OutputIndex": 0,
+        "InputExpression": "d13cef1bf436516d3fe764055e9ae705",
+        "InputName": "Heath"
+      },
+      {
+        "OutputExpression": "2dfec58e775011d1be78413ac9e75ae5",
+        "OutputIndex": 0,
+        "InputExpression": "d13cef1bf436516d3fe764055e9ae705",
+        "InputName": "Forest"
+      },
+      {
+        "OutputExpression": "a3f2fec3e8ef50782b6344a95bd3f210",
+        "OutputIndex": 0,
+        "InputExpression": "d13cef1bf436516d3fe764055e9ae705",
+        "InputName": "Sand"
+      },
+      {
+        "OutputExpression": "3855ebf2901046b2d408834c4ccb6ba2",
+        "OutputIndex": 0,
+        "InputExpression": "d13cef1bf436516d3fe764055e9ae705",
+        "InputName": "Snow"
+      }
+    ]
+  }
+}

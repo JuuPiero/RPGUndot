@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "1cd4f7f29be3e99fd70852de9be4f9cc",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "22b0e8f7ec2caf9efda625d97a551f97"
+      },
+      {
+        "MaterialSlotName": "branches",
+        "MaterialInterface": "75db6289aec16d342494511282310895"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -3.248662,
+        -4.118823,
+        636.511148
+      ],
+      "BoxExtent": [
+        385.381,
+        385.047352,
+        798.488852
+      ],
+      "SphereRadius": 966.625277
+    },
+    "NumTriangles": 792,
+    "NumVertices": 766,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_SnowSpruce0.glb"
+}

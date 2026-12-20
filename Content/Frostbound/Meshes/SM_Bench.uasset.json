@@ -1,0 +1,60 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "165d8e5d71a94ba9d0e7bcee51c149fb",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "woodLight",
+        "MaterialInterface": "c345af33bfdb79384f352147fe48407a"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        -2.5,
+        50
+      ],
+      "BoxExtent": [
+        101.5,
+        29,
+        51.5
+      ],
+      "SphereRadius": 117.454246
+    },
+    "NumTriangles": 352,
+    "NumVertices": 768,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 200,
+          "Y": 50,
+          "Z": 50
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Bench.glb"
+}

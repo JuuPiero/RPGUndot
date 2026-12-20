@@ -1,0 +1,50 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "501dc096074dde41a510dbb1f37c49c0",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "clothCream",
+        "MaterialInterface": "b67dc428e000778ce165b67315084b0e"
+      },
+      {
+        "MaterialSlotName": "clothBlue",
+        "MaterialInterface": "1a2f3e89e01d927c9e438d83a07a84a1"
+      },
+      {
+        "MaterialSlotName": "clothGold",
+        "MaterialInterface": "8869acb9e6489cd997dedf4043e043f9"
+      },
+      {
+        "MaterialSlotName": "clothGreen",
+        "MaterialInterface": "811f4e56b6d40e201dacecd980ae91d9"
+      },
+      {
+        "MaterialSlotName": "clothRed",
+        "MaterialInterface": "f3125f6ceaf19e5cd98e1148f68b5b2b"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        -66.997569
+      ],
+      "BoxExtent": [
+        800.111795,
+        1,
+        67.991301
+      ],
+      "SphereRadius": 802.996078
+    },
+    "NumTriangles": 140,
+    "NumVertices": 164,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Bunting.glb"
+}

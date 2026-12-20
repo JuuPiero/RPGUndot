@@ -1,0 +1,29 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "0bda52c29d59643459372f0038aaaba7",
+  "Properties": {
+    "Parent": "ac170ad231a9e31a7ef03741300e9e79",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Metallic",
+        "ParameterValue": 1
+      },
+      {
+        "ParameterName": "Roughness",
+        "ParameterValue": 0.25
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "BaseColor",
+        "ParameterValue": [
+          1,
+          0.71,
+          0.29,
+          1
+        ]
+      }
+    ]
+  }
+}

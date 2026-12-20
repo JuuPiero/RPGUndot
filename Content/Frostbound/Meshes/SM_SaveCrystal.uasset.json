@@ -1,0 +1,34 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "46c2e61c644a786a4a03daa1074c818f",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "crystal",
+        "MaterialInterface": "29732ecc5291be0ca5b7797e7da43cc8"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        16
+      ],
+      "BoxExtent": [
+        27.468997,
+        23.788849,
+        62.4
+      ],
+      "SphereRadius": 72.209523
+    },
+    "NumTriangles": 48,
+    "NumVertices": 120,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_SaveCrystal.glb"
+}

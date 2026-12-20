@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "29eb08bcc219fff236785aa7d1f5ac2f",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "6def16f03ceb1d0d544b0f126df1aec4"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "961536a6a979e667f814ec8a91db4a6e"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        1.068006,
+        10.597813,
+        659.085334
+      ],
+      "BoxExtent": [
+        326.114656,
+        337.935296,
+        709.085334
+      ],
+      "SphereRadius": 850.501642
+    },
+    "NumTriangles": 408,
+    "NumVertices": 381,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_BirchA.glb"
+}

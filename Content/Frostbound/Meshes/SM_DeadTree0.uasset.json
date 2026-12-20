@@ -1,0 +1,52 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "d1612192f1963cd34d326c86c7f80f79",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "2434e0985390e742f179b6d204b656be"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -48.490807,
+        -109.954234,
+        346.672697
+      ],
+      "BoxExtent": [
+        90.446595,
+        165.934534,
+        396.672697
+      ],
+      "SphereRadius": 439.390583
+    },
+    "NumTriangles": 984,
+    "NumVertices": 861,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_DeadTree0.glb"
+}

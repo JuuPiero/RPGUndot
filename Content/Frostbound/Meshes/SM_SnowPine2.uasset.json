@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "0593aa2c0dbfa46c8b6ec0c6a63b6eaf",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "2434e0985390e742f179b6d204b656be"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "2b8adb7c13012385948f25b420953c34"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        711.363636
+      ],
+      "BoxExtent": [
+        479.678654,
+        433.978125,
+        761.363636
+      ],
+      "SphereRadius": 999.051155
+    },
+    "NumTriangles": 958,
+    "NumVertices": 675,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_SnowPine2.glb"
+}

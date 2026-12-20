@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "FoliageType_InstancedStaticMesh",
+  "Guid": "2bd2fca41546add7a94ea1df92c19a62",
+  "Properties": {
+    "Density": 1,
+    "CullDistance": {
+      "Min": 119000,
+      "Max": 140000
+    },
+    "ShadowCullDistance": 9000,
+    "Mesh": "c27bf51d1748929e7b3c40122b0c0b4c"
+  }
+}

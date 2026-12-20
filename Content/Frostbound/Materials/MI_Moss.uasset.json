@@ -1,0 +1,19 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "02d08ea3972d336902619f5c59d831c2",
+  "Properties": {
+    "Parent": "99d9dc8d0520a3f2aa0850eba742722a",
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          0.106539,
+          0.342392,
+          0.054972,
+          1
+        ]
+      }
+    ]
+  }
+}

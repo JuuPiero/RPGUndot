@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "c94f0e446627365fede70e2ba3668243",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "85b83bb1a24c106d7e3f745672fb6b96"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -2.216402,
+        1.663052,
+        25
+      ],
+      "BoxExtent": [
+        49.244425,
+        49.86399,
+        25
+      ],
+      "SphereRadius": 74.407197
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_MeadowGrass.glb"
+}

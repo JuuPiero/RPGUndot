@@ -1,0 +1,68 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "23eff1ec09f3debd264df2d516ce4f09",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "timber",
+        "MaterialInterface": "448b6aae18bc4f84b7cf96e00c19ba1f"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "woodLight",
+        "MaterialInterface": "c345af33bfdb79384f352147fe48407a"
+      },
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        3.8621,
+        25.578157,
+        134.199739
+      ],
+      "BoxExtent": [
+        102.374894,
+        85.223669,
+        174.199739
+      ],
+      "SphereRadius": 219.292594
+    },
+    "NumTriangles": 412,
+    "NumVertices": 720,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            140
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 30,
+          "Y": 30,
+          "Z": 280
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Signpost.glb"
+}

@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "2d4c04e1879fd16a3abb65aef92baeb1",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_Foliage.png"
+}

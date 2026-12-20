@@ -1,0 +1,119 @@
+{
+  "FileVersion": 1,
+  "Class": "World",
+  "Actors": [
+    {
+      "Name": "StaticMeshActor_0",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Floor",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              0,
+              -50
+            ],
+            "RelativeScale3D": [
+              40,
+              40,
+              1
+            ],
+            "OverrideMaterials": [
+              "065277e59f768d49a2077da15a3cca76"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cube"
+          }
+        }
+      }
+    },
+    {
+      "Name": "DirectionalLight_0",
+      "Class": "/Script/Engine.DirectionalLight",
+      "Label": "DirectionalLight",
+      "Folder": "Lighting",
+      "Components": {
+        "LightComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              0,
+              600
+            ],
+            "RelativeRotation": [
+              -42,
+              -48,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "Name": "SkyAtmosphere_0",
+      "Class": "/Script/Engine.SkyAtmosphere",
+      "Label": "SkyAtmosphere",
+      "Folder": "Lighting"
+    },
+    {
+      "Name": "SkyLight_0",
+      "Class": "/Script/Engine.SkyLight",
+      "Label": "SkyLight",
+      "Folder": "Lighting",
+      "Components": {
+        "SkyLightComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              0,
+              700
+            ]
+          }
+        }
+      }
+    },
+    {
+      "Name": "ExponentialHeightFog_0",
+      "Class": "/Script/Engine.ExponentialHeightFog",
+      "Label": "ExponentialHeightFog",
+      "Folder": "Lighting",
+      "Components": {
+        "HeightFogComponent": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              0,
+              -100
+            ]
+          }
+        }
+      }
+    },
+    {
+      "Name": "PostProcessVolume_0",
+      "Class": "/Script/Engine.PostProcessVolume",
+      "Label": "PostProcessVolume",
+      "Folder": "Lighting",
+      "Properties": {
+        "bUnbound": true
+      }
+    },
+    {
+      "Name": "PlayerStart_0",
+      "Class": "/Script/Engine.PlayerStart",
+      "Label": "PlayerStart",
+      "Components": {
+        "CollisionCapsule": {
+          "Properties": {
+            "RelativeLocation": [
+              -400,
+              0,
+              92
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "Guid": "b1a4c0de00000000000000000000a001"
+}

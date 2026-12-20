@@ -1,0 +1,34 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "db59f4835566f8b6b26778e34bb5bc66",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "crystal",
+        "MaterialInterface": "29732ecc5291be0ca5b7797e7da43cc8"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        22
+      ],
+      "BoxExtent": [
+        37.691996,
+        32.642226,
+        85.7
+      ],
+      "SphereRadius": 99.149844
+    },
+    "NumTriangles": 48,
+    "NumVertices": 120,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_FountainCrystal.glb"
+}

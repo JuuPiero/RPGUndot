@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "0cbf25b78e4a0b4c34206988ff97633e",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "7d001004bed6eb4ddbe7dbe67e951cb3"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -3.723555,
+        1.274717,
+        30
+      ],
+      "BoxExtent": [
+        45.472512,
+        47.261588,
+        30
+      ],
+      "SphereRadius": 72.120781
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_MoorGrass.glb"
+}

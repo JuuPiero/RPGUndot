@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "7ec0edd874dff874713a8a827f92cdb7",
+  "Properties": {
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_Bark.png"
+}

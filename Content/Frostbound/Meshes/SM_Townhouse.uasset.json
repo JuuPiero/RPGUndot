@@ -1,0 +1,72 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "dd0241d4546fd1f1c54f3d1cd7d4f63b",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "plaster",
+        "MaterialInterface": "50ac5d58420d8ca67219340f77279c67"
+      },
+      {
+        "MaterialSlotName": "timber",
+        "MaterialInterface": "448b6aae18bc4f84b7cf96e00c19ba1f"
+      },
+      {
+        "MaterialSlotName": "thatch",
+        "MaterialInterface": "fd7d8cc61f3f5b7c467743450ff2f3e3"
+      },
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "cd26e831681ea6a48786acbcbb7dee66"
+      },
+      {
+        "MaterialSlotName": "glass",
+        "MaterialInterface": "d42e0613b5d47fd14b577f217bfe4180"
+      },
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "f20ba2f79260692f4c3ab483556fb838"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        444.8
+      ],
+      "BoxExtent": [
+        512.5,
+        403.3,
+        524.8
+      ],
+      "SphereRadius": 837.0915
+    },
+    "NumTriangles": 1470,
+    "NumVertices": 2547,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            320
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 870,
+          "Y": 620,
+          "Z": 640
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Townhouse.glb"
+}

@@ -1,0 +1,11 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "6c87ac549e6f9d5eba49cc76c4ed18cb",
+  "Properties": {
+    "SRGB": false,
+    "ImportedSizeX": 4,
+    "ImportedSizeY": 4
+  },
+  "Payload": "T_FlatNormal.png"
+}

@@ -1,0 +1,353 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "58e5a68c1486006cb0fc7795a7512083",
+  "Properties": {
+    "bTangentSpaceNormal": false,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "f08f825171b4f5e0df13c7b61e2861f8"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "58b1952d363412866bdba13f1e370ebf",
+        "ParameterName": "Mirror",
+        "Group": "Water",
+        "DefaultValue": 0.75
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "b2e05df590888b3b9e3c857d993efed9",
+        "CoordinateIndex": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "1d50e3424e062d9617d1a5b892dd53cb"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "3499f27b5cecdd8485d91a3a73689957",
+        "Texture": "37b47659735133b9dfe862a1609e2924",
+        "ParameterName": "Noise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "949f68783eec5d6ee04a16cdfba4fbc6",
+        "ParameterName": "BedColor",
+        "Group": "Water",
+        "DefaultValue": [
+          0.132868,
+          0.088982,
+          0.046964,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "fbded6ee63e852552df047cf72e28854",
+        "ParameterName": "ShallowColor",
+        "Group": "Water",
+        "DefaultValue": [
+          0.046964,
+          0.059254,
+          0.033105,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "7ebeb9e9b9a66867737a23261a7e40c8",
+        "ParameterName": "DeepColor",
+        "Group": "Water",
+        "DefaultValue": [
+          0.003936,
+          0.010023,
+          0.010023,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "b7761d221f27cac3ae4aefea733ce228",
+        "Code": "float d = Depth.x * 10.0 + (Texture2DSample(Noise, NoiseSampler, WP.xy * 0.0021).b - 0.5) * 0.35;\nfloat3 c = lerp(Bed.rgb, Shallow.rgb, smoothstep(0.02, 0.55, d));\nfloat m = Mirror * pow(1.0 - saturate(Cam.z), 2.5);\nreturn lerp(lerp(c, Deep.rgb, smoothstep(0.4, 3.2, d)), float3(0.62, 0.75, 0.88), m);",
+        "Description": "Colour by depth",
+        "Inputs": [
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "Mirror"
+          },
+          {
+            "InputName": "Depth"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Noise"
+          },
+          {
+            "InputName": "Bed"
+          },
+          {
+            "InputName": "Shallow"
+          },
+          {
+            "InputName": "Deep"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "c65398a7cbf052c42c7abb96b52e6f9f"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionPixelDepth",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "06ec83170c56ca1eb5b40380b747efdb"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "938264a11289c1b61f1acff9d95d4de5",
+        "Texture": "f87541052e67fdbdc98d3af966dd2415",
+        "ParameterName": "Water Normal",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "2750a86a5281d562c4e5e1645ab22f49",
+        "ParameterName": "Flow",
+        "Group": "Water",
+        "DefaultValue": [
+          0.012,
+          0.006,
+          0,
+          0
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "92a7825a2caaa0db818b63ecfb35a434",
+        "ParameterName": "WaveStrength",
+        "Group": "Water",
+        "DefaultValue": 0.16
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "f05bcd5536d088ece5315230bcc03308",
+        "Code": "float2 p = WP.xy * 0.01;\nfloat2 a = Texture2DSample(Tex, TexSampler, p / 5.3 + Flow.xy * Time).xy + Texture2DSample(Tex, TexSampler, p.yx / 13.7 - Flow.yx * Time * 0.6).xy - 1.0;\nfloat k = Strength * (0.25 + 0.75 * exp(-Dist * 0.00012));\nreturn normalize(float3(a * k, 1.0));",
+        "Description": "Ripples, calmer far away",
+        "Inputs": [
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "Dist"
+          },
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "Flow"
+          },
+          {
+            "InputName": "Strength"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1290,
+        "MaterialExpressionGuid": "860007de416185a938bc36d620de49cc",
+        "ParameterName": "Mirror",
+        "Group": "Water",
+        "DefaultValue": 0.75
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "25e91de17a02cdb32f947ac93e37e52c",
+        "Code": "float m = Mirror * pow(1.0 - saturate(Cam.z), 2.5);\nreturn m;",
+        "OutputType": "CMOT_Float1",
+        "Description": "Mirror",
+        "Inputs": [
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "Mirror"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1420,
+        "MaterialExpressionGuid": "64c2f772d70ba653331f07ae8cf857f2",
+        "ParameterName": "Roughness",
+        "Group": "Water",
+        "DefaultValue": 0.06
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "f08f825171b4f5e0df13c7b61e2861f8",
+        "OutputIndex": 0,
+        "InputExpression": "b7761d221f27cac3ae4aefea733ce228",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "58b1952d363412866bdba13f1e370ebf",
+        "OutputIndex": 0,
+        "InputExpression": "b7761d221f27cac3ae4aefea733ce228",
+        "InputName": "Mirror"
+      },
+      {
+        "OutputExpression": "b2e05df590888b3b9e3c857d993efed9",
+        "OutputIndex": 0,
+        "InputExpression": "b7761d221f27cac3ae4aefea733ce228",
+        "InputName": "Depth"
+      },
+      {
+        "OutputExpression": "1d50e3424e062d9617d1a5b892dd53cb",
+        "OutputIndex": 0,
+        "InputExpression": "b7761d221f27cac3ae4aefea733ce228",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "3499f27b5cecdd8485d91a3a73689957",
+        "OutputIndex": 0,
+        "InputExpression": "b7761d221f27cac3ae4aefea733ce228",
+        "InputName": "Noise"
+      },
+      {
+        "OutputExpression": "949f68783eec5d6ee04a16cdfba4fbc6",
+        "OutputIndex": 0,
+        "InputExpression": "b7761d221f27cac3ae4aefea733ce228",
+        "InputName": "Bed"
+      },
+      {
+        "OutputExpression": "fbded6ee63e852552df047cf72e28854",
+        "OutputIndex": 0,
+        "InputExpression": "b7761d221f27cac3ae4aefea733ce228",
+        "InputName": "Shallow"
+      },
+      {
+        "OutputExpression": "7ebeb9e9b9a66867737a23261a7e40c8",
+        "OutputIndex": 0,
+        "InputExpression": "b7761d221f27cac3ae4aefea733ce228",
+        "InputName": "Deep"
+      },
+      {
+        "OutputExpression": "b7761d221f27cac3ae4aefea733ce228",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "1d50e3424e062d9617d1a5b892dd53cb",
+        "OutputIndex": 0,
+        "InputExpression": "f05bcd5536d088ece5315230bcc03308",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "c65398a7cbf052c42c7abb96b52e6f9f",
+        "OutputIndex": 0,
+        "InputExpression": "f05bcd5536d088ece5315230bcc03308",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "06ec83170c56ca1eb5b40380b747efdb",
+        "OutputIndex": 0,
+        "InputExpression": "f05bcd5536d088ece5315230bcc03308",
+        "InputName": "Dist"
+      },
+      {
+        "OutputExpression": "938264a11289c1b61f1acff9d95d4de5",
+        "OutputIndex": 0,
+        "InputExpression": "f05bcd5536d088ece5315230bcc03308",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "2750a86a5281d562c4e5e1645ab22f49",
+        "OutputIndex": 0,
+        "InputExpression": "f05bcd5536d088ece5315230bcc03308",
+        "InputName": "Flow"
+      },
+      {
+        "OutputExpression": "92a7825a2caaa0db818b63ecfb35a434",
+        "OutputIndex": 0,
+        "InputExpression": "f05bcd5536d088ece5315230bcc03308",
+        "InputName": "Strength"
+      },
+      {
+        "OutputExpression": "f05bcd5536d088ece5315230bcc03308",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Normal"
+      },
+      {
+        "OutputExpression": "f08f825171b4f5e0df13c7b61e2861f8",
+        "OutputIndex": 0,
+        "InputExpression": "25e91de17a02cdb32f947ac93e37e52c",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "860007de416185a938bc36d620de49cc",
+        "OutputIndex": 0,
+        "InputExpression": "25e91de17a02cdb32f947ac93e37e52c",
+        "InputName": "Mirror"
+      },
+      {
+        "OutputExpression": "25e91de17a02cdb32f947ac93e37e52c",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Metallic"
+      },
+      {
+        "OutputExpression": "64c2f772d70ba653331f07ae8cf857f2",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      }
+    ]
+  }
+}

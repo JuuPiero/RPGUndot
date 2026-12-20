@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "58a9c213a7af747d9d0ae1b38897d69c",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 512
+  },
+  "Payload": "T_AutumnShrub.png"
+}

@@ -1,0 +1,113 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "14319530b03b52e6177b8009c4db8070",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "stoneLight",
+        "MaterialInterface": "ed8a1511c6a8d9d705e229bec4402169"
+      },
+      {
+        "MaterialSlotName": "roofBlue",
+        "MaterialInterface": "08a27a575381fc273fc5ad1e0688ec73"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -0.421013,
+        0,
+        302.005695
+      ],
+      "BoxExtent": [
+        250.081788,
+        250.502801,
+        402.005695
+      ],
+      "SphereRadius": 535.631527
+    },
+    "NumTriangles": 1224,
+    "NumVertices": 1106,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            135,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 140,
+          "Y": 140,
+          "Z": 300
+        },
+        {
+          "Center": [
+            -135,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 140,
+          "Y": 140,
+          "Z": 300
+        },
+        {
+          "Center": [
+            0,
+            135,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 140,
+          "Y": 140,
+          "Z": 300
+        },
+        {
+          "Center": [
+            0,
+            -135,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 140,
+          "Y": 140,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Shrine.glb"
+}

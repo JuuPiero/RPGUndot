@@ -1,0 +1,38 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "14cd34aaf2a14cf6e80bb78c0d20cb56",
+  "Properties": {
+    "Parent": "6a865ff98975d97ff4ebe50c573eb872",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Glow",
+        "ParameterValue": 6
+      },
+      {
+        "ParameterName": "DayGlow",
+        "ParameterValue": 0.5
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          0.318547,
+          0.603827,
+          1,
+          1
+        ]
+      },
+      {
+        "ParameterName": "GlowColor",
+        "ParameterValue": [
+          0.170645,
+          0.522522,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

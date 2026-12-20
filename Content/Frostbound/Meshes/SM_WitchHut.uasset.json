@@ -1,0 +1,84 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "573a70251ff9e2f3fce45cf6ad786b15",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "roofPurple",
+        "MaterialInterface": "a6341fefa1a792d1544bf7a2442304ec"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "woodPurple",
+        "MaterialInterface": "05472febd9f329c93bcd48493cdb311a"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "witchglass",
+        "MaterialInterface": "a71fb4122bab826ea152e5b50f9876e5"
+      },
+      {
+        "MaterialSlotName": "trim",
+        "MaterialInterface": "669923b6a8ce6d9a8f42a1c3db1eb81b"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -0.151966,
+        0,
+        440.430998
+      ],
+      "BoxExtent": [
+        417.660681,
+        417.812647,
+        540.430998
+      ],
+      "SphereRadius": 800.670667
+    },
+    "NumTriangles": 2004,
+    "NumVertices": 2547,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            300
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 560,
+          "Y": 560,
+          "Z": 600
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_WitchHut.glb"
+}

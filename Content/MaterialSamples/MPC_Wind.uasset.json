@@ -1,0 +1,19 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialParameterCollection",
+  "Guid": "af30cba518eacfb5e03c6e13a46bee95",
+  "Properties": {
+    "ScalarParameters": [
+      {
+        "ParameterName": "WindIntensity",
+        "Id": "eb32b10595700d300ba6b544dc151b07",
+        "DefaultValue": 1
+      },
+      {
+        "ParameterName": "WindSpeed",
+        "Id": "d1f75fbe5b9e3c98cd5ec4ff441e59ef",
+        "DefaultValue": 1
+      }
+    ]
+  }
+}

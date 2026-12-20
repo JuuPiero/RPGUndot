@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "81a7206617b15d3c60b8c23979883d79",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "hay",
+        "MaterialInterface": "5bc6efc41db09fc845985160741bdd22"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        101.359428
+      ],
+      "BoxExtent": [
+        137.968077,
+        137.968077,
+        121.546563
+      ],
+      "SphereRadius": 229.878115
+    },
+    "NumTriangles": 192,
+    "NumVertices": 130,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            110
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 250,
+          "Y": 250,
+          "Z": 220
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Haystack.glb"
+}

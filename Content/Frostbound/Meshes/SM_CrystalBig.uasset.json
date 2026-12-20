@@ -1,0 +1,60 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "de774ae026516abfba2eb5bbdbd009f7",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "crystal",
+        "MaterialInterface": "29732ecc5291be0ca5b7797e7da43cc8"
+      },
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        8.269798,
+        0,
+        159.144016
+      ],
+      "BoxExtent": [
+        192.150256,
+        195.395105,
+        198.808077
+      ],
+      "SphereRadius": 338.564055
+    },
+    "NumTriangles": 532,
+    "NumVertices": 1120,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            170
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 260,
+          "Y": 260,
+          "Z": 340
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_CrystalBig.glb"
+}

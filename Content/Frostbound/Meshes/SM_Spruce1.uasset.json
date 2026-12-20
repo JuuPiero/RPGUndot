@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "2932b33e7b0c41a8bbba7d3ebc1e68e1",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "22b0e8f7ec2caf9efda625d97a551f97"
+      },
+      {
+        "MaterialSlotName": "needles",
+        "MaterialInterface": "afa127a0f0ce24370fadca17bbb618df"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        2.088767,
+        1.813022,
+        623.491142
+      ],
+      "BoxExtent": [
+        319.765346,
+        317.458047,
+        706.508858
+      ],
+      "SphereRadius": 837.964352
+    },
+    "NumTriangles": 700,
+    "NumVertices": 684,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Spruce1.glb"
+}

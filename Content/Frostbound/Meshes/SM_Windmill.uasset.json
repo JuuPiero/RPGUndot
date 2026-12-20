@@ -1,0 +1,92 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "9639697d9f6e97882a357c3fede5b773",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "plaster",
+        "MaterialInterface": "50ac5d58420d8ca67219340f77279c67"
+      },
+      {
+        "MaterialSlotName": "roofRed",
+        "MaterialInterface": "e81d14c04915dc63beac4ebdcbfd7e2e"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "timber",
+        "MaterialInterface": "448b6aae18bc4f84b7cf96e00c19ba1f"
+      },
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "trim",
+        "MaterialInterface": "669923b6a8ce6d9a8f42a1c3db1eb81b"
+      },
+      {
+        "MaterialSlotName": "glass",
+        "MaterialInterface": "05c1eab6e59c1d366a7464bd83955fb7"
+      },
+      {
+        "MaterialSlotName": "shutterRed",
+        "MaterialInterface": "38514dd9b1814241bee46c1620b0207f"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -0.600749,
+        12.477395,
+        542.005695
+      ],
+      "BoxExtent": [
+        352.944461,
+        366.022605,
+        662.005695
+      ],
+      "SphereRadius": 834.741804
+    },
+    "NumTriangles": 3132,
+    "NumVertices": 5500,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            550
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 620,
+          "Y": 620,
+          "Z": 1100
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Windmill.glb"
+}

@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "e771d1c699e5343b756dd67d561681ec",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "0f0b10d698d2a6260eefb1bacf27b637"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -5.923771,
+        -0.329393,
+        55
+      ],
+      "BoxExtent": [
+        85.176939,
+        88.15452,
+        55
+      ],
+      "SphereRadius": 134.355239
+    },
+    "NumTriangles": 20,
+    "NumVertices": 20,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Gorse.glb"
+}

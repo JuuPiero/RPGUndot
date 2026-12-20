@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "2934567b369572fc4add59ea01fc5a74",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "a1d7500b6ee6f0d7eaf82b630a61fabf"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        21.079164,
+        11.299605,
+        822.923549
+      ],
+      "BoxExtent": [
+        441.949122,
+        397.892608,
+        464.741214
+      ],
+      "SphereRadius": 754.733032
+    },
+    "NumTriangles": 660,
+    "NumVertices": 660,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_MapleA_Leaves.glb"
+}

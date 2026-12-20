@@ -1,0 +1,64 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "5550f9e6900cc42d12caadd8c68fa206",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "hay",
+        "MaterialInterface": "5bc6efc41db09fc845985160741bdd22"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        73.464167,
+        0,
+        61.75
+      ],
+      "BoxExtent": [
+        169.964167,
+        80.5,
+        64.25
+      ],
+      "SphereRadius": 198.736334
+    },
+    "NumTriangles": 1252,
+    "NumVertices": 1796,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            60
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 200,
+          "Y": 160,
+          "Z": 120
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Cart.glb"
+}

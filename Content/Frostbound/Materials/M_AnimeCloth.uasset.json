@@ -1,0 +1,405 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "0e91b4b7dda7e61aab3fc41733e7fdaf",
+  "Properties": {
+    "BlendMode": "BLEND_Masked",
+    "ShadingModel": "MSM_Toon",
+    "TwoSided": true,
+    "OpacityMaskClipValue": 0.5,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "88f427267744428fbc789be365266c02",
+        "Texture": "9f7d1a6c5b02b59c38f44957f0cb478d",
+        "ParameterName": "Cloth",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "64ce8fe7291da7fea4d922886f518793"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "a3fce88be444581bea04ee533273fe8a",
+        "ParameterName": "Color",
+        "Group": "Cloth",
+        "DefaultValue": [
+          0.603827,
+          0.019607,
+          0.019607,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "9b213018e332eea8da214c078e5f74ac",
+        "ParameterName": "UseTexture",
+        "Group": "Cloth"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "7c73ffd1f4dbca9b4f6cc2d4d0073386",
+        "Code": "float4 t = Texture2DSample(Tex, TexSampler, UV); return lerp(Color.rgb, t.rgb * Color.rgb, UseTexture);",
+        "Description": "Cloth colour",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Color"
+          },
+          {
+            "InputName": "UseTexture"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "de040b0130edf6c297b5a900c6ca22bc",
+        "ParameterName": "UseTexture",
+        "Group": "Cloth"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "1a1822336829ec16aba3aa26f8ef5cf8",
+        "Code": "return lerp(1.0, Texture2DSample(Tex, TexSampler, UV).a, UseTexture);",
+        "OutputType": "CMOT_Float1",
+        "Description": "Mask",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "UseTexture"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "5acb536a23a0c43752e1e5ac71f64d70"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVertexNormalWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "77e6914fbb965c7257123f56d7bb2688"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "0fb3f434d2224747ecf45a207b96dd8d",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunDirection",
+        "ParameterId": "62adcdc363def669dc30b3159390a54b"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "e7f2c1db2d51b8be2fc9a764ad86551e",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunColor",
+        "ParameterId": "4951e0b5876f9b4cfc5ec4e0f4f3db44"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "23237e42cba1fa8a7e4aeed0f071d837",
+        "ParameterName": "Rim",
+        "Group": "Rim",
+        "DefaultValue": 0.3
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "bcc295ef8568125afdb1f19c605ad858",
+        "Code": "float f = pow(1.0 - saturate(dot(Cam, N)), 3.0);\nfloat lit = saturate(dot(N, Sun.xyz) * 0.6 + 0.4);\nreturn Base * SunColor.rgb * (f * lit * Rim);",
+        "Description": "Sunlit rim",
+        "Inputs": [
+          {
+            "InputName": "Base"
+          },
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "Sun"
+          },
+          {
+            "InputName": "SunColor"
+          },
+          {
+            "InputName": "Rim"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "103550e7e90f6609b60f71e31c33832a"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "18554dadf75cfde41342562ba400758b"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "a50b1b0230feec1b08d09e59289ad22a",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Wind",
+        "ParameterId": "93adb88cdcc5203651be8323eb1e63db"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1290,
+        "MaterialExpressionGuid": "900d47d25f80bcde262804c7132c9983",
+        "ParameterName": "Ripple",
+        "Group": "Cloth",
+        "DefaultValue": 10
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1420,
+        "MaterialExpressionGuid": "a69ddee3b0f166f9bba3994e2b0e682f",
+        "ParameterName": "FreeEnd",
+        "Group": "Cloth",
+        "DefaultValue": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": 290,
+        "MaterialExpressionGuid": "ada6e7d937e2bf90882286730dabedf6",
+        "Code": "float free = saturate(UV.y * Free + (1.0 - Free) * 0.6);\nfloat t = Time * (2.2 + Wind * 3.0) + WP.x * 0.004 + WP.y * 0.003;\nfloat w = sin(t + UV.x * 3.0 - UV.y * 4.0) * 0.6 + sin(t * 1.7 + UV.y * 7.0) * 0.4;\nreturn float3(w * 0.7, w, w * 0.3) * free * Amount * (0.4 + Wind);",
+        "Description": "Wind ripple",
+        "Inputs": [
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "Wind"
+          },
+          {
+            "InputName": "Amount"
+          },
+          {
+            "InputName": "Free"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1550,
+        "MaterialExpressionGuid": "ce4f3a6ebc258961eef6296f90979f60",
+        "ParameterName": "ShadeThreshold",
+        "Group": "Toon",
+        "DefaultValue": 0.05
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1680,
+        "MaterialExpressionGuid": "d41034443202cfeaad9a6860994b3989",
+        "ParameterName": "ShadeSoftness",
+        "Group": "Toon",
+        "DefaultValue": 0.12
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "88f427267744428fbc789be365266c02",
+        "OutputIndex": 0,
+        "InputExpression": "7c73ffd1f4dbca9b4f6cc2d4d0073386",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "64ce8fe7291da7fea4d922886f518793",
+        "OutputIndex": 0,
+        "InputExpression": "7c73ffd1f4dbca9b4f6cc2d4d0073386",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "a3fce88be444581bea04ee533273fe8a",
+        "OutputIndex": 0,
+        "InputExpression": "7c73ffd1f4dbca9b4f6cc2d4d0073386",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "9b213018e332eea8da214c078e5f74ac",
+        "OutputIndex": 0,
+        "InputExpression": "7c73ffd1f4dbca9b4f6cc2d4d0073386",
+        "InputName": "UseTexture"
+      },
+      {
+        "OutputExpression": "7c73ffd1f4dbca9b4f6cc2d4d0073386",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "88f427267744428fbc789be365266c02",
+        "OutputIndex": 0,
+        "InputExpression": "1a1822336829ec16aba3aa26f8ef5cf8",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "64ce8fe7291da7fea4d922886f518793",
+        "OutputIndex": 0,
+        "InputExpression": "1a1822336829ec16aba3aa26f8ef5cf8",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "de040b0130edf6c297b5a900c6ca22bc",
+        "OutputIndex": 0,
+        "InputExpression": "1a1822336829ec16aba3aa26f8ef5cf8",
+        "InputName": "UseTexture"
+      },
+      {
+        "OutputExpression": "1a1822336829ec16aba3aa26f8ef5cf8",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "OpacityMask"
+      },
+      {
+        "OutputExpression": "7c73ffd1f4dbca9b4f6cc2d4d0073386",
+        "OutputIndex": 0,
+        "InputExpression": "bcc295ef8568125afdb1f19c605ad858",
+        "InputName": "Base"
+      },
+      {
+        "OutputExpression": "5acb536a23a0c43752e1e5ac71f64d70",
+        "OutputIndex": 0,
+        "InputExpression": "bcc295ef8568125afdb1f19c605ad858",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "77e6914fbb965c7257123f56d7bb2688",
+        "OutputIndex": 0,
+        "InputExpression": "bcc295ef8568125afdb1f19c605ad858",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "0fb3f434d2224747ecf45a207b96dd8d",
+        "OutputIndex": 0,
+        "InputExpression": "bcc295ef8568125afdb1f19c605ad858",
+        "InputName": "Sun"
+      },
+      {
+        "OutputExpression": "e7f2c1db2d51b8be2fc9a764ad86551e",
+        "OutputIndex": 0,
+        "InputExpression": "bcc295ef8568125afdb1f19c605ad858",
+        "InputName": "SunColor"
+      },
+      {
+        "OutputExpression": "23237e42cba1fa8a7e4aeed0f071d837",
+        "OutputIndex": 0,
+        "InputExpression": "bcc295ef8568125afdb1f19c605ad858",
+        "InputName": "Rim"
+      },
+      {
+        "OutputExpression": "bcc295ef8568125afdb1f19c605ad858",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "64ce8fe7291da7fea4d922886f518793",
+        "OutputIndex": 0,
+        "InputExpression": "ada6e7d937e2bf90882286730dabedf6",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "103550e7e90f6609b60f71e31c33832a",
+        "OutputIndex": 0,
+        "InputExpression": "ada6e7d937e2bf90882286730dabedf6",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "18554dadf75cfde41342562ba400758b",
+        "OutputIndex": 0,
+        "InputExpression": "ada6e7d937e2bf90882286730dabedf6",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "a50b1b0230feec1b08d09e59289ad22a",
+        "OutputIndex": 0,
+        "InputExpression": "ada6e7d937e2bf90882286730dabedf6",
+        "InputName": "Wind"
+      },
+      {
+        "OutputExpression": "900d47d25f80bcde262804c7132c9983",
+        "OutputIndex": 0,
+        "InputExpression": "ada6e7d937e2bf90882286730dabedf6",
+        "InputName": "Amount"
+      },
+      {
+        "OutputExpression": "a69ddee3b0f166f9bba3994e2b0e682f",
+        "OutputIndex": 0,
+        "InputExpression": "ada6e7d937e2bf90882286730dabedf6",
+        "InputName": "Free"
+      },
+      {
+        "OutputExpression": "ada6e7d937e2bf90882286730dabedf6",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "WorldPositionOffset"
+      },
+      {
+        "OutputExpression": "ce4f3a6ebc258961eef6296f90979f60",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData0"
+      },
+      {
+        "OutputExpression": "d41034443202cfeaad9a6860994b3989",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData1"
+      }
+    ]
+  }
+}

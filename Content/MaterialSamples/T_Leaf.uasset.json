@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "12cb353225387a73f7c73ad00894cdfe",
+  "Payload": "T_Leaf.png",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 128,
+    "ImportedSizeY": 128
+  }
+}

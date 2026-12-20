@@ -1,0 +1,114 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "431b190ab73479c22fe186a5e4223bef",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "darkstone",
+        "MaterialInterface": "1fffc8b8e94d2f602e14e5a674b8a225"
+      },
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "stoneLight",
+        "MaterialInterface": "ed8a1511c6a8d9d705e229bec4402169"
+      },
+      {
+        "MaterialSlotName": "roofDark",
+        "MaterialInterface": "89018715a5cab782735d05443b43169c"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "trim",
+        "MaterialInterface": "669923b6a8ce6d9a8f42a1c3db1eb81b"
+      },
+      {
+        "MaterialSlotName": "glass",
+        "MaterialInterface": "05c1eab6e59c1d366a7464bd83955fb7"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0.209396,
+        0,
+        905.343849
+      ],
+      "BoxExtent": [
+        760.549173,
+        370.339778,
+        1110.343849
+      ],
+      "SphereRadius": 1395.868926
+    },
+    "NumTriangles": 5824,
+    "NumVertices": 11460,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            -390,
+            0,
+            650
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 420,
+          "Y": 600,
+          "Z": 1300
+        },
+        {
+          "Center": [
+            390,
+            0,
+            650
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 420,
+          "Y": 600,
+          "Z": 1300
+        },
+        {
+          "Center": [
+            0,
+            0,
+            900
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 360,
+          "Y": 600,
+          "Z": 500
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Gatehouse.glb"
+}

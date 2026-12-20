@@ -1,0 +1,29 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "ae692d39d4250b90bfc9c8fab3514ce5",
+  "Properties": {
+    "Parent": "99d9dc8d0520a3f2aa0850eba742722a",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Rim",
+        "ParameterValue": 0.7
+      },
+      {
+        "ParameterName": "SnowSettles",
+        "ParameterValue": 0.5
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          0.073239,
+          0.420033,
+          0.063724,
+          1
+        ]
+      }
+    ]
+  }
+}

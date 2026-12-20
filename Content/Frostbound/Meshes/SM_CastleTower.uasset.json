@@ -1,0 +1,80 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "832e34bcdbe710724bad95fe9c66e19e",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "darkstone",
+        "MaterialInterface": "1fffc8b8e94d2f602e14e5a674b8a225"
+      },
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "stoneLight",
+        "MaterialInterface": "ed8a1511c6a8d9d705e229bec4402169"
+      },
+      {
+        "MaterialSlotName": "roofDark",
+        "MaterialInterface": "89018715a5cab782735d05443b43169c"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "glass",
+        "MaterialInterface": "05c1eab6e59c1d366a7464bd83955fb7"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0.169772,
+        0,
+        1126
+      ],
+      "BoxExtent": [
+        457.841007,
+        446.196462,
+        1326
+      ],
+      "SphereRadius": 1472.068501
+    },
+    "NumTriangles": 1336,
+    "NumVertices": 1324,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            650
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 640,
+          "Y": 640,
+          "Z": 1300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_CastleTower.glb"
+}

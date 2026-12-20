@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "72928522a8a64b924b56be78ff6875c8",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "961536a6a979e667f814ec8a91db4a6e"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -12.373903,
+        9.929673,
+        950.386369
+      ],
+      "BoxExtent": [
+        303.583422,
+        335.912801,
+        394.836971
+      ],
+      "SphereRadius": 600.74665
+    },
+    "NumTriangles": 528,
+    "NumVertices": 528,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_BirchA_Leaves.glb"
+}

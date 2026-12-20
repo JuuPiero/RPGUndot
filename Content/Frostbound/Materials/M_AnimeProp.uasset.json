@@ -1,0 +1,579 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "99d9dc8d0520a3f2aa0850eba742722a",
+  "Properties": {
+    "ShadingModel": "MSM_Toon",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "bab55ef8d78bdf4ae897ff02c53daebd",
+        "ParameterName": "Color",
+        "Group": "Surface",
+        "DefaultValue": [
+          0.603827,
+          0.603827,
+          0.603827,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVertexNormalWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "a6bd6a9ecea2a744af6dbc6a47dd6f6a"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "6b799e4f084240fe15658672b2b62a6e"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "4947eed1f827211a749fcdfb34c9e678"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "ca1d29a43f4e14fc0011ec1cc6f943b5",
+        "Texture": "9f7d1a6c5b02b59c38f44957f0cb478d",
+        "ParameterName": "PaintNoise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "bc6ff207623c05d0385535a0ad33ba8a",
+        "ParameterName": "PaintAmount",
+        "Group": "Surface",
+        "DefaultValue": 0.1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "0b614a267760c89c8b5e7be2ac510d4c",
+        "ParameterName": "Gradient",
+        "Group": "Surface"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "35b770efc19f9d1b2c388662920702bc",
+        "ParameterName": "Rows",
+        "Group": "Tiles"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "248d38749e39e00bad82c8e71a941742",
+        "ParameterName": "TileAspect",
+        "Group": "Tiles",
+        "DefaultValue": 0.55
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "afe53a639116ef1adeb6255ae620e6c1",
+        "ParameterName": "Variation",
+        "Group": "Tiles",
+        "DefaultValue": 0.09
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "5eaefb62b350c6967d692e45890302b5",
+        "ParameterName": "Grooves",
+        "Group": "Tiles",
+        "DefaultValue": 0.35
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "44ca3c98d29b1afd8b92bee79a857b90",
+        "ParameterName": "Joints",
+        "Group": "Tiles",
+        "DefaultValue": 0.6
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "244e5bb0db076ef9d4ad8963d05b454e",
+        "ParameterName": "Stained",
+        "Group": "Surface"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1290,
+        "MaterialExpressionGuid": "1e3a62831964503e40981173c0ae298b",
+        "ParameterName": "SnowSettles",
+        "Group": "Weather",
+        "DefaultValue": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1420,
+        "MaterialExpressionGuid": "f02a535e7ec93c6cfcd34a6cd4e0c852",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SnowCover",
+        "ParameterId": "21a5455d594b858e3a9de11f422e875f"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1550,
+        "MaterialExpressionGuid": "6bfd3831fc0c2c34e95c21c167daef2c",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Wet",
+        "ParameterId": "dbabea086ba7a732ad9f136afb0cbb79"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "50895d615645071615d5343a7ed11918",
+        "Code": "float3 c = Color.rgb;\n// soft gouache wash (triplanar paint noise)\nfloat3 w = pow(abs(N), float3(6.0, 6.0, 6.0)); w /= (w.x + w.y + w.z);\nfloat3 q = WP * 0.0035;\nfloat n = Texture2DSample(Paint, PaintSampler, q.yz).r * w.x + Texture2DSample(Paint, PaintSampler, q.xz).r * w.y + Texture2DSample(Paint, PaintSampler, q.xy).r * w.z;\nc *= 1.0 + (n - 0.5) * 2.0 * PaintAmount;\n// gradient: darker at the bottom of tall surfaces (soft ambient occlusion feel)\nc *= lerp(1.0, 0.86, Gradient * saturate(1.0 - UV.y * 0.25));\nif (Rows > 0.0) {\n  // tiles / bricks / planks: rows along v, staggered, a tone per tile, dark grooves\n  float2 tq = float2(UV.x * Rows * TileAspect, UV.y * Rows);\n  float row = floor(tq.y);\n  tq.x += 0.5 * fmod(abs(row), 2.0);\n  float h = frac(sin(dot(float2(floor(tq.x), row), float2(12.9898, 78.233))) * 43758.5453);\n  float2 f = frac(tq);\n  c *= 1.0 - Variation + 2.0 * Variation * h;\n  c *= 1.0 - Grooves * smoothstep(0.12, 0.0, f.y) - Grooves * Joints * smoothstep(0.07, 0.0, min(f.x, 1.0 - f.x));\n}\nif (Stained > 0.0) {\n  // stained glass: leaded cells of jewel colours\n  float2 sq = UV * 4.0;\n  float h2 = frac(sin(dot(floor(sq), float2(41.3, 289.1))) * 43758.5453);\n  float3 jewel = h2 < 0.25 ? float3(0.9, 0.15, 0.2) : h2 < 0.5 ? float3(0.15, 0.35, 0.95) : h2 < 0.75 ? float3(1.0, 0.75, 0.15) : float3(0.2, 0.75, 0.45);\n  float2 sf = frac(sq);\n  float lead = smoothstep(0.1, 0.0, min(min(sf.x, 1.0 - sf.x), min(sf.y, 1.0 - sf.y)));\n  c = lerp(jewel, float3(0.05, 0.04, 0.05), lead);\n}\n\nfloat up = smoothstep(0.35, 0.8, N.z);\nfloat snowy = max(SnowCover, smoothstep(14500.0, 19000.0, WP.x)) * SnowOk;\nfloat snow = smoothstep(0.25, 0.6, up * snowy + (frac(sin(dot(floor(WP.xy * 0.02), float2(12.9898, 78.233))) * 43758.5453) - 0.5) * 0.15);\nc *= lerp(1.0, 0.68, Wet * (1.0 - snow) * saturate(0.4 + up));\nc = lerp(c, float3(0.9, 0.94, 1.0), snow);\nreturn c;",
+        "Description": "Anime surface",
+        "Inputs": [
+          {
+            "InputName": "Color"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Paint"
+          },
+          {
+            "InputName": "PaintAmount"
+          },
+          {
+            "InputName": "Gradient"
+          },
+          {
+            "InputName": "Rows"
+          },
+          {
+            "InputName": "TileAspect"
+          },
+          {
+            "InputName": "Variation"
+          },
+          {
+            "InputName": "Grooves"
+          },
+          {
+            "InputName": "Joints"
+          },
+          {
+            "InputName": "Stained"
+          },
+          {
+            "InputName": "SnowOk"
+          },
+          {
+            "InputName": "SnowCover"
+          },
+          {
+            "InputName": "Wet"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1680,
+        "MaterialExpressionGuid": "619891d6bad438baf85c843b17149b92"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1810,
+        "MaterialExpressionGuid": "6d336435df65abb76f6ae1f8d8626a5e",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunDirection",
+        "ParameterId": "62adcdc363def669dc30b3159390a54b"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1940,
+        "MaterialExpressionGuid": "d456d1ee9ce9cb4230a28c69c52dfd66",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunColor",
+        "ParameterId": "4951e0b5876f9b4cfc5ec4e0f4f3db44"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2070,
+        "MaterialExpressionGuid": "047397fb3cf045238cb11c7c7dad214f",
+        "ParameterName": "Rim",
+        "Group": "Rim",
+        "DefaultValue": 0.45
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "040daf92a2dba9e613bda89da0415f87",
+        "Code": "float f = pow(1.0 - saturate(dot(Cam, N)), 3.0);\nfloat lit = saturate(dot(N, Sun.xyz) * 0.6 + 0.4);\nreturn Base * SunColor.rgb * (f * lit * Rim);",
+        "Description": "Sunlit rim",
+        "Inputs": [
+          {
+            "InputName": "Base"
+          },
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "Sun"
+          },
+          {
+            "InputName": "SunColor"
+          },
+          {
+            "InputName": "Rim"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2200,
+        "MaterialExpressionGuid": "f82711b4b07e9445e746a5b02e800fab",
+        "ParameterName": "GlowColor",
+        "Group": "Glow",
+        "DefaultValue": [
+          1,
+          0.393123,
+          0.083535,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2330,
+        "MaterialExpressionGuid": "721bbcff3934da7dd716e7e51c95532d",
+        "ParameterName": "Glow",
+        "Group": "Glow"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2460,
+        "MaterialExpressionGuid": "82946896d3232bba20d15a610889b290",
+        "ParameterName": "DayGlow",
+        "Group": "Glow",
+        "DefaultValue": 0.05
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2590,
+        "MaterialExpressionGuid": "e64cbf0abc3e6482d09954a2788a30ec",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Night",
+        "ParameterId": "d18cb68ea318399f5d7caa64e677d2ce"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2720,
+        "MaterialExpressionGuid": "1f336fb178b6130a0f77491a6c19c088",
+        "ParameterName": "Stained",
+        "Group": "Surface"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "7a30f9323f24486e85875a5ec779712e",
+        "Code": "return Rim + GlowColor.rgb * Glow * lerp(DayGlow, 1.0, Night) * (Stained > 0.0 ? Base : float3(1.0, 1.0, 1.0));",
+        "Description": "Rim + night glow",
+        "Inputs": [
+          {
+            "InputName": "Rim"
+          },
+          {
+            "InputName": "Base"
+          },
+          {
+            "InputName": "GlowColor"
+          },
+          {
+            "InputName": "Glow"
+          },
+          {
+            "InputName": "DayGlow"
+          },
+          {
+            "InputName": "Night"
+          },
+          {
+            "InputName": "Stained"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2850,
+        "MaterialExpressionGuid": "b6348838a66a6d9b2c3d863af1d81835",
+        "ParameterName": "Roughness",
+        "Group": "Surface",
+        "DefaultValue": 0.7
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 2980,
+        "MaterialExpressionGuid": "1af07a3d116814b55d09cd7ce90d1402",
+        "ParameterName": "ShadeThreshold",
+        "Group": "Toon",
+        "DefaultValue": 0.12
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 3110,
+        "MaterialExpressionGuid": "a68bbd6d6a71acb085a2ee2074f0fd05",
+        "ParameterName": "ShadeSoftness",
+        "Group": "Toon",
+        "DefaultValue": 0.05
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "bab55ef8d78bdf4ae897ff02c53daebd",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "a6bd6a9ecea2a744af6dbc6a47dd6f6a",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "6b799e4f084240fe15658672b2b62a6e",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "4947eed1f827211a749fcdfb34c9e678",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "ca1d29a43f4e14fc0011ec1cc6f943b5",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "Paint"
+      },
+      {
+        "OutputExpression": "bc6ff207623c05d0385535a0ad33ba8a",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "PaintAmount"
+      },
+      {
+        "OutputExpression": "0b614a267760c89c8b5e7be2ac510d4c",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "Gradient"
+      },
+      {
+        "OutputExpression": "35b770efc19f9d1b2c388662920702bc",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "Rows"
+      },
+      {
+        "OutputExpression": "248d38749e39e00bad82c8e71a941742",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "TileAspect"
+      },
+      {
+        "OutputExpression": "afe53a639116ef1adeb6255ae620e6c1",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "Variation"
+      },
+      {
+        "OutputExpression": "5eaefb62b350c6967d692e45890302b5",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "Grooves"
+      },
+      {
+        "OutputExpression": "44ca3c98d29b1afd8b92bee79a857b90",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "Joints"
+      },
+      {
+        "OutputExpression": "244e5bb0db076ef9d4ad8963d05b454e",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "Stained"
+      },
+      {
+        "OutputExpression": "1e3a62831964503e40981173c0ae298b",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "SnowOk"
+      },
+      {
+        "OutputExpression": "f02a535e7ec93c6cfcd34a6cd4e0c852",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "SnowCover"
+      },
+      {
+        "OutputExpression": "6bfd3831fc0c2c34e95c21c167daef2c",
+        "OutputIndex": 0,
+        "InputExpression": "50895d615645071615d5343a7ed11918",
+        "InputName": "Wet"
+      },
+      {
+        "OutputExpression": "50895d615645071615d5343a7ed11918",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "50895d615645071615d5343a7ed11918",
+        "OutputIndex": 0,
+        "InputExpression": "040daf92a2dba9e613bda89da0415f87",
+        "InputName": "Base"
+      },
+      {
+        "OutputExpression": "619891d6bad438baf85c843b17149b92",
+        "OutputIndex": 0,
+        "InputExpression": "040daf92a2dba9e613bda89da0415f87",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "a6bd6a9ecea2a744af6dbc6a47dd6f6a",
+        "OutputIndex": 0,
+        "InputExpression": "040daf92a2dba9e613bda89da0415f87",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "6d336435df65abb76f6ae1f8d8626a5e",
+        "OutputIndex": 0,
+        "InputExpression": "040daf92a2dba9e613bda89da0415f87",
+        "InputName": "Sun"
+      },
+      {
+        "OutputExpression": "d456d1ee9ce9cb4230a28c69c52dfd66",
+        "OutputIndex": 0,
+        "InputExpression": "040daf92a2dba9e613bda89da0415f87",
+        "InputName": "SunColor"
+      },
+      {
+        "OutputExpression": "047397fb3cf045238cb11c7c7dad214f",
+        "OutputIndex": 0,
+        "InputExpression": "040daf92a2dba9e613bda89da0415f87",
+        "InputName": "Rim"
+      },
+      {
+        "OutputExpression": "040daf92a2dba9e613bda89da0415f87",
+        "OutputIndex": 0,
+        "InputExpression": "7a30f9323f24486e85875a5ec779712e",
+        "InputName": "Rim"
+      },
+      {
+        "OutputExpression": "50895d615645071615d5343a7ed11918",
+        "OutputIndex": 0,
+        "InputExpression": "7a30f9323f24486e85875a5ec779712e",
+        "InputName": "Base"
+      },
+      {
+        "OutputExpression": "f82711b4b07e9445e746a5b02e800fab",
+        "OutputIndex": 0,
+        "InputExpression": "7a30f9323f24486e85875a5ec779712e",
+        "InputName": "GlowColor"
+      },
+      {
+        "OutputExpression": "721bbcff3934da7dd716e7e51c95532d",
+        "OutputIndex": 0,
+        "InputExpression": "7a30f9323f24486e85875a5ec779712e",
+        "InputName": "Glow"
+      },
+      {
+        "OutputExpression": "82946896d3232bba20d15a610889b290",
+        "OutputIndex": 0,
+        "InputExpression": "7a30f9323f24486e85875a5ec779712e",
+        "InputName": "DayGlow"
+      },
+      {
+        "OutputExpression": "e64cbf0abc3e6482d09954a2788a30ec",
+        "OutputIndex": 0,
+        "InputExpression": "7a30f9323f24486e85875a5ec779712e",
+        "InputName": "Night"
+      },
+      {
+        "OutputExpression": "1f336fb178b6130a0f77491a6c19c088",
+        "OutputIndex": 0,
+        "InputExpression": "7a30f9323f24486e85875a5ec779712e",
+        "InputName": "Stained"
+      },
+      {
+        "OutputExpression": "7a30f9323f24486e85875a5ec779712e",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "b6348838a66a6d9b2c3d863af1d81835",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      },
+      {
+        "OutputExpression": "1af07a3d116814b55d09cd7ce90d1402",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData0"
+      },
+      {
+        "OutputExpression": "a68bbd6d6a71acb085a2ee2074f0fd05",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData1"
+      }
+    ]
+  }
+}

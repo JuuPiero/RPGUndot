@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "LandscapeLayerInfoObject",
+  "Guid": "7068ee786f6440dd64b1cd96f476402a",
+  "Properties": {
+    "LayerName": "Rock",
+    "LayerUsageDebugColor": [
+      0.3,
+      0.5,
+      0.2,
+      1
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "be2da5e7515d354abefac2eaf060dc3f",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_MeadowGrass.png"
+}

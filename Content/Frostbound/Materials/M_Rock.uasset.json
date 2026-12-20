@@ -1,0 +1,325 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "b34d55663a2985adb883553857563850",
+  "Properties": {
+    "bTangentSpaceNormal": false,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "edb3d3a12cb44cab2c91070360eef889"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVertexNormalWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "3f62f4e53da156e93cd9e928002d63b6"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "d66b6828fd08185745a6ac6c68afb1d9",
+        "ParameterName": "RockSize",
+        "Group": "Rock",
+        "DefaultValue": 5
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "ced2474d57866edbd04e043f4bf7a8cd",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SnowCover",
+        "ParameterId": "21a5455d594b858e3a9de11f422e875f"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "1eb4ba032c3baa2b75af5cafccf080bd",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Wet",
+        "ParameterId": "dbabea086ba7a732ad9f136afb0cbb79"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "42c0e9830003d9552a081846bff62ee8",
+        "Texture": "09cf0aa63bed44feb6fae5728afccbb5",
+        "ParameterName": "Rock",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "2a258237a2ce7570a0cbf61da253e331",
+        "Texture": "37b47659735133b9dfe862a1609e2924",
+        "ParameterName": "Noise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "5c29064dc0f33a1d1fae174afd3f34cd",
+        "Texture": "5036a14ddce710b185b25b004ed7b46e",
+        "ParameterName": "Strata",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "93664a9b05834c8a408924b1860fc1a3",
+        "ParameterName": "StrataAmount",
+        "Group": "Rock",
+        "DefaultValue": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "822b1d51d0b02f723d18ebb0ccff991b",
+        "ParameterName": "RockTint",
+        "Group": "Rock",
+        "DefaultValue": [
+          0.342392,
+          0.318547,
+          0.284647,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "95160e885d21d2394d623393c724bd73",
+        "ParameterName": "TopColor",
+        "Group": "Rock",
+        "DefaultValue": [
+          0.603827,
+          0.273838,
+          0.132868,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "7d282892fa122db2abf800667ad3a8fb",
+        "ParameterName": "TopAmount",
+        "Group": "Rock",
+        "DefaultValue": 0.6
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "42c5fe6b7960c6f41ab582c56a72b326",
+        "Code": "float3 rw = pow(abs(N), float3(4.0, 4.0, 4.0)); rw /= (rw.x + rw.y + rw.z);\nfloat3 rp = WP * 0.01 / RockSize;\nfloat3 rock = Texture2DSample(TRock, TRockSampler, float2(rp.y, -rp.z)).rgb * rw.x + Texture2DSample(TRock, TRockSampler, float2(rp.x, -rp.z)).rgb * rw.y + Texture2DSample(TRock, TRockSampler, rp.xy).rgb * rw.z;\nfloat3 rock2 = Texture2DSample(TRock, TRockSampler, float2(rp.y, -rp.z) * 0.23 + 0.37).rgb * rw.x + Texture2DSample(TRock, TRockSampler, float2(rp.x, -rp.z) * 0.23 + 0.37).rgb * rw.y + Texture2DSample(TRock, TRockSampler, rp.yx * 0.23).rgb * rw.z;\nrock *= 0.45 + 0.75 * rock2;\n\nfloat warp = Texture2DSample(Noise, NoiseSampler, WP.xy * 0.00004).r * 5.0;\nrock *= lerp(RockTint.rgb, Texture2DSample(Strata, StrataSampler, float2((WP.x + WP.y) * 0.0002, (WP.z * 0.01 + warp) / 42.0)).rgb * 1.25, StrataAmount);\nfloat dust = smoothstep(0.55, 0.95, N.z + (rock2.r - 0.6) * 0.6) * TopAmount;\nrock = lerp(rock, TopColor.rgb * (0.7 + 0.5 * rock2.r), dust) * lerp(1.0, 0.6, Wet);\nfloat sn = smoothstep(0.5, 0.85, N.z + (rock2.r - 0.6) * 0.5) * SnowCover;\nreturn lerp(rock, float3(0.86, 0.89, 0.95), sn);",
+        "Description": "Rock, strata, dust on top",
+        "Inputs": [
+          {
+            "InputName": "SnowCover"
+          },
+          {
+            "InputName": "Wet"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "RockSize"
+          },
+          {
+            "InputName": "TRock"
+          },
+          {
+            "InputName": "Noise"
+          },
+          {
+            "InputName": "Strata"
+          },
+          {
+            "InputName": "StrataAmount"
+          },
+          {
+            "InputName": "RockTint"
+          },
+          {
+            "InputName": "TopColor"
+          },
+          {
+            "InputName": "TopAmount"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "e462046e9a9fbc9af9ec464e8901cb9a",
+        "Texture": "bf671dbc8b6ad62add933a65b759689a",
+        "ParameterName": "Rock Normal",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "4597b1c26b17a0aee6331f3d633f1ebe",
+        "Code": "float3 rw = pow(abs(N), float3(4.0, 4.0, 4.0)); rw /= (rw.x + rw.y + rw.z);\nfloat3 rp = WP * 0.01 / RockSize;\nfloat3 nx = Texture2DSample(NRock, NRockSampler, float2(rp.y, -rp.z)).rgb * 2.0 - 1.0;\nfloat3 ny = Texture2DSample(NRock, NRockSampler, float2(rp.x, -rp.z)).rgb * 2.0 - 1.0;\nfloat3 nz = Texture2DSample(NRock, NRockSampler, rp.xy).rgb * 2.0 - 1.0;\nfloat3 rn = float3(0.0, nx.x, nx.y) * rw.x + float3(ny.x, 0.0, ny.y) * rw.y + float3(nz.x, -nz.y, 0.0) * rw.z;\nreturn normalize(N + rn * 0.9);",
+        "Description": "World normal",
+        "Inputs": [
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "RockSize"
+          },
+          {
+            "InputName": "NRock"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1290,
+        "MaterialExpressionGuid": "af2eb67a152008ba7fac4b31564e0029",
+        "ParameterName": "Roughness",
+        "Group": "Rock",
+        "DefaultValue": 0.92
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "ced2474d57866edbd04e043f4bf7a8cd",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "SnowCover"
+      },
+      {
+        "OutputExpression": "1eb4ba032c3baa2b75af5cafccf080bd",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "Wet"
+      },
+      {
+        "OutputExpression": "edb3d3a12cb44cab2c91070360eef889",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "3f62f4e53da156e93cd9e928002d63b6",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "d66b6828fd08185745a6ac6c68afb1d9",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "RockSize"
+      },
+      {
+        "OutputExpression": "42c0e9830003d9552a081846bff62ee8",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "TRock"
+      },
+      {
+        "OutputExpression": "2a258237a2ce7570a0cbf61da253e331",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "Noise"
+      },
+      {
+        "OutputExpression": "5c29064dc0f33a1d1fae174afd3f34cd",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "Strata"
+      },
+      {
+        "OutputExpression": "93664a9b05834c8a408924b1860fc1a3",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "StrataAmount"
+      },
+      {
+        "OutputExpression": "822b1d51d0b02f723d18ebb0ccff991b",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "RockTint"
+      },
+      {
+        "OutputExpression": "95160e885d21d2394d623393c724bd73",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "TopColor"
+      },
+      {
+        "OutputExpression": "7d282892fa122db2abf800667ad3a8fb",
+        "OutputIndex": 0,
+        "InputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "InputName": "TopAmount"
+      },
+      {
+        "OutputExpression": "42c5fe6b7960c6f41ab582c56a72b326",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "edb3d3a12cb44cab2c91070360eef889",
+        "OutputIndex": 0,
+        "InputExpression": "4597b1c26b17a0aee6331f3d633f1ebe",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "3f62f4e53da156e93cd9e928002d63b6",
+        "OutputIndex": 0,
+        "InputExpression": "4597b1c26b17a0aee6331f3d633f1ebe",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "d66b6828fd08185745a6ac6c68afb1d9",
+        "OutputIndex": 0,
+        "InputExpression": "4597b1c26b17a0aee6331f3d633f1ebe",
+        "InputName": "RockSize"
+      },
+      {
+        "OutputExpression": "e462046e9a9fbc9af9ec464e8901cb9a",
+        "OutputIndex": 0,
+        "InputExpression": "4597b1c26b17a0aee6331f3d633f1ebe",
+        "InputName": "NRock"
+      },
+      {
+        "OutputExpression": "4597b1c26b17a0aee6331f3d633f1ebe",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Normal"
+      },
+      {
+        "OutputExpression": "af2eb67a152008ba7fac4b31564e0029",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      }
+    ]
+  }
+}

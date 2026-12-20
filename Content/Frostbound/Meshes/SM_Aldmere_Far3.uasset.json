@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "dd42e50574a6219e1b1cb2b0f532d7e0",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "terrain",
+        "MaterialInterface": "832c7047292c95c1ae087173b66b5fe9"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        100800,
+        100800,
+        18969.270353
+      ],
+      "BoxExtent": [
+        100800,
+        100800,
+        15855.940046
+      ],
+      "SphereRadius": 143431.833408
+    },
+    "NumTriangles": 23736,
+    "NumVertices": 12093,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Aldmere_Far3.glb"
+}

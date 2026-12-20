@@ -1,0 +1,281 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "5c0cb558b74ea3d6b3dae8740bce3db8",
+  "Properties": {
+    "BlendMode": "BLEND_Masked",
+    "ShadingModel": "MSM_Toon",
+    "OpacityMaskClipValue": 0.4,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "f4e104e791192066b9290151dd960cbf",
+        "Texture": "154452608522a43c37090236c083d2a0",
+        "ParameterName": "Blades",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "1af23c482b1375314ef3ac1b896b4b28"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "acff6452e3f17228ffcab8a5cc5e208b"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "cb7ee48396397fb956c5fc8d0de2d0b6",
+        "Texture": "4bae43327e5dc8ad3cf5f4b539aa1fe2",
+        "ParameterName": "PaintNoise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "f5396a56d0fefd489bc1f7d5e800725c",
+        "ParameterName": "RootColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.132868,
+          0.367246,
+          0.046964,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "56ee5361c4dbbb74f15e5812e4504a07",
+        "ParameterName": "Color",
+        "Group": "Toon",
+        "DefaultValue": [
+          1.75,
+          1.7,
+          1.5,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "51b07aca4494f04e5fd4611f05e4574c",
+        "Code": "float3 c = Texture2DSample(Tex, TexSampler, UV).rgb;\n\nfloat m = Texture2DSample(Paint, PaintSampler, WP.xy * 0.00011).r * 0.6 + Texture2DSample(Paint, PaintSampler, WP.yx * 0.00043).r * 0.4;\nfloat3 macro = lerp(float3(0.80, 0.95, 0.90), float3(1.20, 1.07, 0.72), smoothstep(0.38, 0.62, m));\nc = lerp(c, Root.rgb, smoothstep(0.35, 1.0, UV.y) * 0.85);\nreturn c * macro * Color.rgb;",
+        "Description": "Blades: ground colour at the root",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Paint"
+          },
+          {
+            "InputName": "Root"
+          },
+          {
+            "InputName": "Color"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "ea88169c877cc988c1cd1d032695688b",
+        "Code": "return Texture2DSample(Tex, TexSampler, UV).a;",
+        "OutputType": "CMOT_Float1",
+        "Description": "Mask",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "3b731b5f3032dc615bc7ec81274662c2"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "609ab3a40a9c860d9cb6cb244ec21a09",
+        "Texture": "4bae43327e5dc8ad3cf5f4b539aa1fe2",
+        "ParameterName": "WindNoise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "bbb122715a8464c557fc84aec4ceecb1",
+        "ParameterName": "WindSpeed",
+        "Group": "Wind",
+        "DefaultValue": 2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "637b4f252b7c153bb5d714879c090390",
+        "ParameterName": "WindSway",
+        "Group": "Wind",
+        "DefaultValue": 16
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "988890ab4e8babb8babccae24ff33b38",
+        "Code": "float t = Time * Speed + WP.x * 0.0013 + WP.y * 0.0009;\nfloat gust = sin(t) * 0.7 + sin(t * 2.31 + 1.7) * 0.3;\nfloat h = 1.0 - UV.y;\nfloat wave = Texture2DSampleLevel(Paint, PaintSampler, WP.xy * 0.00035 - float2(Time * 0.045, Time * 0.02), 0.0).r - 0.5;\nfloat k = h * h * Sway;\nreturn float3((gust * 0.35 + wave * 3.0) * k, (gust * 0.2 + wave * 1.4) * k, -abs(wave) * k * 0.8);",
+        "Description": "Wind waves",
+        "Inputs": [
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Paint"
+          },
+          {
+            "InputName": "Speed"
+          },
+          {
+            "InputName": "Sway"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "f4e104e791192066b9290151dd960cbf",
+        "OutputIndex": 0,
+        "InputExpression": "51b07aca4494f04e5fd4611f05e4574c",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "1af23c482b1375314ef3ac1b896b4b28",
+        "OutputIndex": 0,
+        "InputExpression": "51b07aca4494f04e5fd4611f05e4574c",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "acff6452e3f17228ffcab8a5cc5e208b",
+        "OutputIndex": 0,
+        "InputExpression": "51b07aca4494f04e5fd4611f05e4574c",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "cb7ee48396397fb956c5fc8d0de2d0b6",
+        "OutputIndex": 0,
+        "InputExpression": "51b07aca4494f04e5fd4611f05e4574c",
+        "InputName": "Paint"
+      },
+      {
+        "OutputExpression": "f5396a56d0fefd489bc1f7d5e800725c",
+        "OutputIndex": 0,
+        "InputExpression": "51b07aca4494f04e5fd4611f05e4574c",
+        "InputName": "Root"
+      },
+      {
+        "OutputExpression": "56ee5361c4dbbb74f15e5812e4504a07",
+        "OutputIndex": 0,
+        "InputExpression": "51b07aca4494f04e5fd4611f05e4574c",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "51b07aca4494f04e5fd4611f05e4574c",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "f4e104e791192066b9290151dd960cbf",
+        "OutputIndex": 0,
+        "InputExpression": "ea88169c877cc988c1cd1d032695688b",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "1af23c482b1375314ef3ac1b896b4b28",
+        "OutputIndex": 0,
+        "InputExpression": "ea88169c877cc988c1cd1d032695688b",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "ea88169c877cc988c1cd1d032695688b",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "OpacityMask"
+      },
+      {
+        "OutputExpression": "3b731b5f3032dc615bc7ec81274662c2",
+        "OutputIndex": 0,
+        "InputExpression": "988890ab4e8babb8babccae24ff33b38",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "acff6452e3f17228ffcab8a5cc5e208b",
+        "OutputIndex": 0,
+        "InputExpression": "988890ab4e8babb8babccae24ff33b38",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "1af23c482b1375314ef3ac1b896b4b28",
+        "OutputIndex": 0,
+        "InputExpression": "988890ab4e8babb8babccae24ff33b38",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "609ab3a40a9c860d9cb6cb244ec21a09",
+        "OutputIndex": 0,
+        "InputExpression": "988890ab4e8babb8babccae24ff33b38",
+        "InputName": "Paint"
+      },
+      {
+        "OutputExpression": "bbb122715a8464c557fc84aec4ceecb1",
+        "OutputIndex": 0,
+        "InputExpression": "988890ab4e8babb8babccae24ff33b38",
+        "InputName": "Speed"
+      },
+      {
+        "OutputExpression": "637b4f252b7c153bb5d714879c090390",
+        "OutputIndex": 0,
+        "InputExpression": "988890ab4e8babb8babccae24ff33b38",
+        "InputName": "Sway"
+      },
+      {
+        "OutputExpression": "988890ab4e8babb8babccae24ff33b38",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "WorldPositionOffset"
+      }
+    ]
+  }
+}

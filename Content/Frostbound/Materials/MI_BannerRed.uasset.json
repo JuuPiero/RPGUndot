@@ -1,0 +1,35 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "96c0863c434343d2ae885812da775dc0",
+  "Properties": {
+    "Parent": "0e91b4b7dda7e61aab3fc41733e7fdaf",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "UseTexture",
+        "ParameterValue": 1
+      },
+      {
+        "ParameterName": "Ripple",
+        "ParameterValue": 14
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "TextureParameterValues": [
+      {
+        "ParameterName": "Cloth",
+        "ParameterValue": "2e4626397625cef8c392367766d67fea"
+      }
+    ]
+  }
+}

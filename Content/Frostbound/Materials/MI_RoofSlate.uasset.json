@@ -1,0 +1,45 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "00378ed256c09274f2153b9fbe85e843",
+  "Properties": {
+    "Parent": "99d9dc8d0520a3f2aa0850eba742722a",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Rows",
+        "ParameterValue": 3.6
+      },
+      {
+        "ParameterName": "TileAspect",
+        "ParameterValue": 0.6
+      },
+      {
+        "ParameterName": "Variation",
+        "ParameterValue": 0.07
+      },
+      {
+        "ParameterName": "Grooves",
+        "ParameterValue": 0.42
+      },
+      {
+        "ParameterName": "Joints",
+        "ParameterValue": 0.5
+      },
+      {
+        "ParameterName": "Rim",
+        "ParameterValue": 0.5
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          0.083535,
+          0.106539,
+          0.233022,
+          1
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "bc8d7337f65808cf726ba017a2625824",
+  "Properties": {
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 512
+  },
+  "Payload": "T_Sand.png"
+}

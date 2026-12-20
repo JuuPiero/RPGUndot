@@ -1,0 +1,11 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "c29659490eaf5e88374193963a74a619",
+  "Properties": {
+    "SRGB": false,
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_WaterNoise.png"
+}

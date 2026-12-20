@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "5be049de325a0c2742f901cc320e20a5",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "water",
+        "MaterialInterface": "d26e18b868144b059e715360d55e3264"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        29600,
+        -14800,
+        0
+      ],
+      "BoxExtent": [
+        5600,
+        4000,
+        0
+      ],
+      "SphereRadius": 6881.860214
+    },
+    "NumTriangles": 914,
+    "NumVertices": 506,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Aldmere_Tarn.glb"
+}

@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "31242204d0724f5ab44d414b92d05c5a",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_DryGrass.png"
+}

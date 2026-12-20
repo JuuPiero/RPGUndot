@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "3355f6f61ecbb16337c97dcf40422de9",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "6f220e41b4f1e9b304ea8d494a11ad77"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        20.5
+      ],
+      "BoxExtent": [
+        50,
+        43.30127,
+        24.5
+      ],
+      "SphereRadius": 70.535452
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AnimeHeather.glb"
+}

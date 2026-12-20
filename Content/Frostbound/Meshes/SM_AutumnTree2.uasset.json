@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "d25b9ba5496dce35b61f38feac8feffc",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "36c31f3d5a38aaa945edbcfa7175e906"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "38b1089088161da9a218078098ba75f1"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        34.673112,
+        -75.663699,
+        613.864083
+      ],
+      "BoxExtent": [
+        608.576021,
+        595.991733,
+        663.864083
+      ],
+      "SphereRadius": 1079.947424
+    },
+    "NumTriangles": 1512,
+    "NumVertices": 1072,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AutumnTree2.glb"
+}

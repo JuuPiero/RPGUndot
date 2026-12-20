@@ -1,0 +1,11 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "e9a95545a12c9b5ac2eb3a566d144c67",
+  "Properties": {
+    "SRGB": false,
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 512
+  },
+  "Payload": "T_Pebbles_N.png"
+}

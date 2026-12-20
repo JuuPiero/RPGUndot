@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "6e2cfbd42d89182c6c34a8051bd3fba2",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "d8f69f92bf9a08acf9e76ba6517b71b4"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -2.127745,
+        1.59653,
+        20
+      ],
+      "BoxExtent": [
+        34.855274,
+        35.193055,
+        20
+      ],
+      "SphereRadius": 53.417612
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_SnowTufts.glb"
+}

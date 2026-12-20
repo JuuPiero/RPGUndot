@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "f4e7dfd3f51b20d54ac6b0059157682f",
+  "Properties": {
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 512
+  },
+  "Payload": "T_AnimeGrass.png"
+}

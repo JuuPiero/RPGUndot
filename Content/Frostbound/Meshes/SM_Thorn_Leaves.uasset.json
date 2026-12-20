@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "93a188d07c38d983a82bf574eaf98ef5",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "7a5355f347e06157aed72f41d1c61f27"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        23.89704,
+        -20.555695,
+        392.732783
+      ],
+      "BoxExtent": [
+        320.963709,
+        316.844982,
+        246.575616
+      ],
+      "SphereRadius": 514.011653
+    },
+    "NumTriangles": 396,
+    "NumVertices": 396,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Thorn_Leaves.glb"
+}

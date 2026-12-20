@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "64219531824f8b4d00f63886000ffae7",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "f20ba2f79260692f4c3ab483556fb838"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        17.75
+      ],
+      "BoxExtent": [
+        71.966452,
+        200,
+        39.75
+      ],
+      "SphereRadius": 216.238833
+    },
+    "NumTriangles": 360,
+    "NumVertices": 720,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Boat.glb"
+}

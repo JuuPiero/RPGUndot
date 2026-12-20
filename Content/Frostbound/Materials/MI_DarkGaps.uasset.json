@@ -1,0 +1,35 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "6320f2f19943d9eb5bdc2eaf9120232f",
+  "Properties": {
+    "Parent": "05ef3329a69b9ad1a734865132a57bba",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Roughness",
+        "ParameterValue": 0.8
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          0.003096,
+          0.002709,
+          0.002322,
+          1
+        ]
+      }
+    ],
+    "TextureParameterValues": [
+      {
+        "ParameterName": "Color Map",
+        "ParameterValue": "946b0e9de91e979a0d29e331c8c3c2c9"
+      },
+      {
+        "ParameterName": "Normal Map",
+        "ParameterValue": "6c87ac549e6f9d5eba49cc76c4ed18cb"
+      }
+    ]
+  }
+}

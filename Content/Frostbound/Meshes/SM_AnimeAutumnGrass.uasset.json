@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "4dacd1a606e069d8bbd60745527094bd",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "a12862c79205a5b2701387d6b9b5b99f"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        20.5
+      ],
+      "BoxExtent": [
+        50,
+        43.30127,
+        24.5
+      ],
+      "SphereRadius": 70.535452
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AnimeAutumnGrass.glb"
+}

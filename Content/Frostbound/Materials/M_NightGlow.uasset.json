@@ -1,0 +1,140 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "6a865ff98975d97ff4ebe50c573eb872",
+  "Properties": {
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "1a429d90d4593f9d000727011774c78e",
+        "ParameterName": "Color",
+        "Group": "Glow",
+        "DefaultValue": [
+          0.027212,
+          0.015325,
+          0.00854,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "09b21a4be4ea358554a531b47eb8d5b3",
+        "ParameterName": "GlowColor",
+        "Group": "Glow",
+        "DefaultValue": [
+          1,
+          0.342392,
+          0.073239,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "87fdc9aaec1ea4826fa8236d93bbe2fe",
+        "ParameterName": "Glow",
+        "Group": "Glow",
+        "DefaultValue": 4
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "cbf0dde7fd7bb711c018acab0f6f1725",
+        "ParameterName": "DayGlow",
+        "Group": "Glow",
+        "DefaultValue": 0.08
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "47260f993cc10f14b72a0192b48a6b53",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Night",
+        "ParameterId": "d18cb68ea318399f5d7caa64e677d2ce"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "1fdad455f778c42137b6979075cd26d4",
+        "Code": "return GlowColor.rgb * Glow * lerp(DayGlow, 1.0, Night);",
+        "Description": "Glow by night",
+        "Inputs": [
+          {
+            "InputName": "GlowColor"
+          },
+          {
+            "InputName": "Glow"
+          },
+          {
+            "InputName": "DayGlow"
+          },
+          {
+            "InputName": "Night"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "6e72eddf0b8860a8f97a566a367e8330",
+        "ParameterName": "Roughness",
+        "Group": "Glow",
+        "DefaultValue": 0.25
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "1a429d90d4593f9d000727011774c78e",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "09b21a4be4ea358554a531b47eb8d5b3",
+        "OutputIndex": 0,
+        "InputExpression": "1fdad455f778c42137b6979075cd26d4",
+        "InputName": "GlowColor"
+      },
+      {
+        "OutputExpression": "87fdc9aaec1ea4826fa8236d93bbe2fe",
+        "OutputIndex": 0,
+        "InputExpression": "1fdad455f778c42137b6979075cd26d4",
+        "InputName": "Glow"
+      },
+      {
+        "OutputExpression": "cbf0dde7fd7bb711c018acab0f6f1725",
+        "OutputIndex": 0,
+        "InputExpression": "1fdad455f778c42137b6979075cd26d4",
+        "InputName": "DayGlow"
+      },
+      {
+        "OutputExpression": "47260f993cc10f14b72a0192b48a6b53",
+        "OutputIndex": 0,
+        "InputExpression": "1fdad455f778c42137b6979075cd26d4",
+        "InputName": "Night"
+      },
+      {
+        "OutputExpression": "1fdad455f778c42137b6979075cd26d4",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "6e72eddf0b8860a8f97a566a367e8330",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      }
+    ]
+  }
+}

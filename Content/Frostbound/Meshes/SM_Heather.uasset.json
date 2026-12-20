@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "40307c6afbb99d4393c20d84880b8817",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "18f026cbb42f8da8a35f9da4520bc877"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -2.659682,
+        -0.665496,
+        25
+      ],
+      "BoxExtent": [
+        54.316628,
+        56.310814,
+        25
+      ],
+      "SphereRadius": 82.135278
+    },
+    "NumTriangles": 16,
+    "NumVertices": 16,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Heather.glb"
+}

@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "fc4d94d52c3294264f1a00f009ecf372",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "edf1e7830988ce853e639e7aa05a3deb"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        4.395071,
+        -12.127675,
+        98.282039
+      ],
+      "BoxExtent": [
+        169.829272,
+        146.715187,
+        140.786301
+      ],
+      "SphereRadius": 264.930388
+    },
+    "NumTriangles": 820,
+    "NumVertices": 560,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_BushAutumn.glb"
+}

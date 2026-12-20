@@ -1,0 +1,60 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "ed1770cef8d3edcbdabe2e65534732f4",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stoneLight",
+        "MaterialInterface": "ed8a1511c6a8d9d705e229bec4402169"
+      },
+      {
+        "MaterialSlotName": "rune",
+        "MaterialInterface": "4cb8fc9cef14855ea329947136c85e68"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        1.25,
+        187.5
+      ],
+      "BoxExtent": [
+        87.904536,
+        49.75,
+        351
+      ],
+      "SphereRadius": 365.244124
+    },
+    "NumTriangles": 396,
+    "NumVertices": 864,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            270
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 160,
+          "Y": 100,
+          "Z": 540
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Monolith2.glb"
+}

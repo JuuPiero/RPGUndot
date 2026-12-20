@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "35c977bfb26fe49c48efccc6aca56f35",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "water",
+        "MaterialInterface": "fc65aadf096f3f1a571a0a720c4ed903"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -42000,
+        0,
+        0
+      ],
+      "BoxExtent": [
+        8400,
+        50400,
+        0
+      ],
+      "SphereRadius": 51095.205255
+    },
+    "NumTriangles": 4470,
+    "NumVertices": 2397,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Aldmere_Sea.glb"
+}

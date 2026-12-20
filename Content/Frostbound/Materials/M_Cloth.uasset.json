@@ -1,0 +1,222 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "1a13de443ee868b98b689a44b88f5ebe",
+  "Properties": {
+    "BlendMode": "BLEND_Masked",
+    "TwoSided": true,
+    "OpacityMaskClipValue": 0.5,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "bc635c38c225a02bbaa2ccb46649e654",
+        "Texture": "946b0e9de91e979a0d29e331c8c3c2c9",
+        "ParameterName": "Cloth",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "1b5f7f532eebadc5d9f967adac9f6849"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "8fceec9cee1d23861254ef6627ba78fc",
+        "ParameterName": "Tint",
+        "Group": "Cloth"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "3befac8f4b1daae0bf1c941657e73c58",
+        "Code": "return Texture2DSample(Tex, TexSampler, UV).rgb * Tint.rgb;",
+        "Description": "Cloth",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Tint"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "bf0b0eeef80237d404291db0a5ff9e61",
+        "Code": "return Texture2DSample(Tex, TexSampler, UV).a;",
+        "OutputType": "CMOT_Float1",
+        "Description": "Mask",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "d69e4b5f4156bb8349d7499d40a4ecb4",
+        "ParameterName": "Roughness",
+        "Group": "Cloth",
+        "DefaultValue": 0.9
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "e45fbe79fb54afa026db72c7eea786c3"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "26e780f73ff5d19ecccad89945e3ba6e"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "008c27fd244e63e3d193e6dfb01f0b36",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Wind",
+        "ParameterId": "93adb88cdcc5203651be8323eb1e63db"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "97bc76e9d9199932a5e3cc09a3b8ceb7",
+        "ParameterName": "Ripple",
+        "Group": "Cloth",
+        "DefaultValue": 14
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "acb6ce27edf1ca153e458c1b13b963a4",
+        "Code": "float free = saturate(1.0 - UV.y);\nfloat t = Time * (2.2 + Wind * 3.0) + WP.x * 0.004 + WP.y * 0.003;\nfloat w = sin(t + UV.x * 3.0 - UV.y * 4.0) * 0.6 + sin(t * 1.7 + UV.y * 7.0) * 0.4;\nreturn float3(w * 0.7, w, 0.0) * free * Amount * (0.4 + Wind);",
+        "Description": "Wind ripple",
+        "Inputs": [
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "Wind"
+          },
+          {
+            "InputName": "Amount"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "bc635c38c225a02bbaa2ccb46649e654",
+        "OutputIndex": 0,
+        "InputExpression": "3befac8f4b1daae0bf1c941657e73c58",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "1b5f7f532eebadc5d9f967adac9f6849",
+        "OutputIndex": 0,
+        "InputExpression": "3befac8f4b1daae0bf1c941657e73c58",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "8fceec9cee1d23861254ef6627ba78fc",
+        "OutputIndex": 0,
+        "InputExpression": "3befac8f4b1daae0bf1c941657e73c58",
+        "InputName": "Tint"
+      },
+      {
+        "OutputExpression": "3befac8f4b1daae0bf1c941657e73c58",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "bc635c38c225a02bbaa2ccb46649e654",
+        "OutputIndex": 0,
+        "InputExpression": "bf0b0eeef80237d404291db0a5ff9e61",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "1b5f7f532eebadc5d9f967adac9f6849",
+        "OutputIndex": 0,
+        "InputExpression": "bf0b0eeef80237d404291db0a5ff9e61",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "bf0b0eeef80237d404291db0a5ff9e61",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "OpacityMask"
+      },
+      {
+        "OutputExpression": "d69e4b5f4156bb8349d7499d40a4ecb4",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      },
+      {
+        "OutputExpression": "1b5f7f532eebadc5d9f967adac9f6849",
+        "OutputIndex": 0,
+        "InputExpression": "acb6ce27edf1ca153e458c1b13b963a4",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "e45fbe79fb54afa026db72c7eea786c3",
+        "OutputIndex": 0,
+        "InputExpression": "acb6ce27edf1ca153e458c1b13b963a4",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "26e780f73ff5d19ecccad89945e3ba6e",
+        "OutputIndex": 0,
+        "InputExpression": "acb6ce27edf1ca153e458c1b13b963a4",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "008c27fd244e63e3d193e6dfb01f0b36",
+        "OutputIndex": 0,
+        "InputExpression": "acb6ce27edf1ca153e458c1b13b963a4",
+        "InputName": "Wind"
+      },
+      {
+        "OutputExpression": "97bc76e9d9199932a5e3cc09a3b8ceb7",
+        "OutputIndex": 0,
+        "InputExpression": "acb6ce27edf1ca153e458c1b13b963a4",
+        "InputName": "Amount"
+      },
+      {
+        "OutputExpression": "acb6ce27edf1ca153e458c1b13b963a4",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "WorldPositionOffset"
+      }
+    ]
+  }
+}

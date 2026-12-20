@@ -1,0 +1,52 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "5a8612a3b7b99c2cb8e55c7342941f3a",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "rock",
+        "MaterialInterface": "e1d6ea5b24a088e3933858187cadcdef"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        1.120392,
+        0.706001,
+        12.60862
+      ],
+      "BoxExtent": [
+        98.065532,
+        91.924977,
+        90.138117
+      ],
+      "SphereRadius": 161.83921
+    },
+    "NumTriangles": 616,
+    "NumVertices": 345,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 140,
+          "Y": 140,
+          "Z": 150
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Boulder1.glb"
+}

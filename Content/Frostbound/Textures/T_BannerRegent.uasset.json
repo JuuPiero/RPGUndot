@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "499baa6d49d50bf727b714cc5708c53f",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 128,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_BannerRegent.png"
+}

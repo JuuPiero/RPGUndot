@@ -1,0 +1,465 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "ef4e21c67679bbde43b928a08dc2c9be",
+  "Properties": {
+    "BlendMode": "BLEND_Masked",
+    "ShadingModel": "MSM_Toon",
+    "TwoSided": true,
+    "OpacityMaskClipValue": 0.5,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "b5a7ee1689977027e01cc9de8aeab87f",
+        "Texture": "9f7d1a6c5b02b59c38f44957f0cb478d",
+        "ParameterName": "Sheet",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "1c0a7f8c98ae6f057e24a7752ecc0303"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "05f9914d792ffd2562244f115112c870",
+        "ParameterName": "Cell",
+        "Group": "Sprite",
+        "DefaultValue": [
+          0,
+          0,
+          0.083333,
+          0.125
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "1a801ad82fd52728364744eb526fd68c",
+        "ParameterName": "Flip",
+        "Group": "Sprite"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "83ae255c34ecf653359eed9d3ecaf925",
+        "Code": "float2 uv = float2(Flip > 0.5 ? 1.0 - UV.x : UV.x, UV.y);\nreturn (float2(Cell.x, Cell.y) + uv) * float2(Cell.z, Cell.w);",
+        "OutputType": "CMOT_Float2",
+        "Description": "Frame uv",
+        "Inputs": [
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Cell"
+          },
+          {
+            "InputName": "Flip"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "ce00b67faa64091b9ea461c80161402a",
+        "Code": "return Texture2DSampleLevel(Tex, TexSampler, F, 0.0);",
+        "OutputType": "CMOT_Float4",
+        "Description": "Texel",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "F"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "d4402e88b9795e717826b6f0f5143d68",
+        "ParameterName": "Tint",
+        "Group": "Sprite"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "f1bcf4e4e33c60e5f9e33c1627ab50e3",
+        "ParameterName": "Flash",
+        "Group": "Sprite"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "cf629af7011a56521dd970518d8d1d4a",
+        "ParameterName": "FlashColor",
+        "Group": "Sprite"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "dc0a4c9976fa7813ae5bb9b959507f63",
+        "Code": "return lerp(Tx.rgb * Tint.rgb, FlashColor.rgb, Flash);",
+        "Description": "Sprite colour",
+        "Inputs": [
+          {
+            "InputName": "Tx"
+          },
+          {
+            "InputName": "Tint"
+          },
+          {
+            "InputName": "Flash"
+          },
+          {
+            "InputName": "FlashColor"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "351a8a0f7068ef5942365d4d54615f1d",
+        "ParameterName": "Glow",
+        "Group": "Sprite",
+        "DefaultValue": 0.12
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "89b131228c17addec6dec8e07ba2867d",
+        "ParameterName": "Flash",
+        "Group": "Sprite"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "1b151a25e1599b49cd385d7705020b14"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVertexNormalWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "ed7070a9b6c42e1d5ee1cdb136add6b2"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "76d3e530a67b86bb68ded8add66a390a",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunDirection",
+        "ParameterId": "62adcdc363def669dc30b3159390a54b"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "344d27ca2d419e5d5ef1eef4ecc57dce",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunColor",
+        "ParameterId": "4951e0b5876f9b4cfc5ec4e0f4f3db44"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1290,
+        "MaterialExpressionGuid": "c210982ae39378d4b801752cc5dfc599",
+        "ParameterName": "Rim",
+        "Group": "Sprite",
+        "DefaultValue": 0.25
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": 290,
+        "MaterialExpressionGuid": "885e082fe00011fa13c2b6cf15b3a21d",
+        "Code": "float f = pow(1.0 - saturate(dot(Cam, N)), 3.0);\nfloat lit = saturate(dot(N, Sun.xyz) * 0.6 + 0.4);\nreturn Base * SunColor.rgb * (f * lit * Rim);",
+        "Description": "Sunlit rim",
+        "Inputs": [
+          {
+            "InputName": "Base"
+          },
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "Sun"
+          },
+          {
+            "InputName": "SunColor"
+          },
+          {
+            "InputName": "Rim"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 520,
+        "MaterialExpressionGuid": "d94d0f7f6c369a2770c7684cf9ef638b",
+        "Code": "return Base * (Glow + Flash * 1.5) + Rim;",
+        "Description": "Sprite glow",
+        "Inputs": [
+          {
+            "InputName": "Base"
+          },
+          {
+            "InputName": "Glow"
+          },
+          {
+            "InputName": "Flash"
+          },
+          {
+            "InputName": "Rim"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1420,
+        "MaterialExpressionGuid": "6cbfa17c715f669e4def00f473d7a6ab",
+        "ParameterName": "Fade",
+        "Group": "Sprite"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": 750,
+        "MaterialExpressionGuid": "14a3d66a29455f9eab0b5c4b60c4925f",
+        "Code": "float n = frac(sin(dot(floor(F * 512.0), float2(12.9898, 78.233))) * 43758.5453); return Tx.a * step(Fade, n * 0.999 + 0.0005);",
+        "OutputType": "CMOT_Float1",
+        "Description": "Mask + dissolve",
+        "Inputs": [
+          {
+            "InputName": "Tx"
+          },
+          {
+            "InputName": "F"
+          },
+          {
+            "InputName": "Fade"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1550,
+        "MaterialExpressionGuid": "d1298a54ea7b6bcf6f986d668b59d1f9",
+        "ParameterName": "ShadeThreshold",
+        "Group": "Toon",
+        "DefaultValue": -0.15
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1680,
+        "MaterialExpressionGuid": "8a17134cc5e07ea17087fd066b5dc196",
+        "ParameterName": "ShadeSoftness",
+        "Group": "Toon",
+        "DefaultValue": 0.2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1810,
+        "MaterialExpressionGuid": "76f4770b38c8efbbde4c59ee389e5504",
+        "ParameterName": "Roughness",
+        "Group": "Sprite",
+        "DefaultValue": 1
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "1c0a7f8c98ae6f057e24a7752ecc0303",
+        "OutputIndex": 0,
+        "InputExpression": "83ae255c34ecf653359eed9d3ecaf925",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "05f9914d792ffd2562244f115112c870",
+        "OutputIndex": 0,
+        "InputExpression": "83ae255c34ecf653359eed9d3ecaf925",
+        "InputName": "Cell"
+      },
+      {
+        "OutputExpression": "1a801ad82fd52728364744eb526fd68c",
+        "OutputIndex": 0,
+        "InputExpression": "83ae255c34ecf653359eed9d3ecaf925",
+        "InputName": "Flip"
+      },
+      {
+        "OutputExpression": "b5a7ee1689977027e01cc9de8aeab87f",
+        "OutputIndex": 0,
+        "InputExpression": "ce00b67faa64091b9ea461c80161402a",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "83ae255c34ecf653359eed9d3ecaf925",
+        "OutputIndex": 0,
+        "InputExpression": "ce00b67faa64091b9ea461c80161402a",
+        "InputName": "F"
+      },
+      {
+        "OutputExpression": "ce00b67faa64091b9ea461c80161402a",
+        "OutputIndex": 0,
+        "InputExpression": "dc0a4c9976fa7813ae5bb9b959507f63",
+        "InputName": "Tx"
+      },
+      {
+        "OutputExpression": "d4402e88b9795e717826b6f0f5143d68",
+        "OutputIndex": 0,
+        "InputExpression": "dc0a4c9976fa7813ae5bb9b959507f63",
+        "InputName": "Tint"
+      },
+      {
+        "OutputExpression": "f1bcf4e4e33c60e5f9e33c1627ab50e3",
+        "OutputIndex": 0,
+        "InputExpression": "dc0a4c9976fa7813ae5bb9b959507f63",
+        "InputName": "Flash"
+      },
+      {
+        "OutputExpression": "cf629af7011a56521dd970518d8d1d4a",
+        "OutputIndex": 0,
+        "InputExpression": "dc0a4c9976fa7813ae5bb9b959507f63",
+        "InputName": "FlashColor"
+      },
+      {
+        "OutputExpression": "dc0a4c9976fa7813ae5bb9b959507f63",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "dc0a4c9976fa7813ae5bb9b959507f63",
+        "OutputIndex": 0,
+        "InputExpression": "885e082fe00011fa13c2b6cf15b3a21d",
+        "InputName": "Base"
+      },
+      {
+        "OutputExpression": "1b151a25e1599b49cd385d7705020b14",
+        "OutputIndex": 0,
+        "InputExpression": "885e082fe00011fa13c2b6cf15b3a21d",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "ed7070a9b6c42e1d5ee1cdb136add6b2",
+        "OutputIndex": 0,
+        "InputExpression": "885e082fe00011fa13c2b6cf15b3a21d",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "76d3e530a67b86bb68ded8add66a390a",
+        "OutputIndex": 0,
+        "InputExpression": "885e082fe00011fa13c2b6cf15b3a21d",
+        "InputName": "Sun"
+      },
+      {
+        "OutputExpression": "344d27ca2d419e5d5ef1eef4ecc57dce",
+        "OutputIndex": 0,
+        "InputExpression": "885e082fe00011fa13c2b6cf15b3a21d",
+        "InputName": "SunColor"
+      },
+      {
+        "OutputExpression": "c210982ae39378d4b801752cc5dfc599",
+        "OutputIndex": 0,
+        "InputExpression": "885e082fe00011fa13c2b6cf15b3a21d",
+        "InputName": "Rim"
+      },
+      {
+        "OutputExpression": "dc0a4c9976fa7813ae5bb9b959507f63",
+        "OutputIndex": 0,
+        "InputExpression": "d94d0f7f6c369a2770c7684cf9ef638b",
+        "InputName": "Base"
+      },
+      {
+        "OutputExpression": "351a8a0f7068ef5942365d4d54615f1d",
+        "OutputIndex": 0,
+        "InputExpression": "d94d0f7f6c369a2770c7684cf9ef638b",
+        "InputName": "Glow"
+      },
+      {
+        "OutputExpression": "89b131228c17addec6dec8e07ba2867d",
+        "OutputIndex": 0,
+        "InputExpression": "d94d0f7f6c369a2770c7684cf9ef638b",
+        "InputName": "Flash"
+      },
+      {
+        "OutputExpression": "885e082fe00011fa13c2b6cf15b3a21d",
+        "OutputIndex": 0,
+        "InputExpression": "d94d0f7f6c369a2770c7684cf9ef638b",
+        "InputName": "Rim"
+      },
+      {
+        "OutputExpression": "d94d0f7f6c369a2770c7684cf9ef638b",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "ce00b67faa64091b9ea461c80161402a",
+        "OutputIndex": 0,
+        "InputExpression": "14a3d66a29455f9eab0b5c4b60c4925f",
+        "InputName": "Tx"
+      },
+      {
+        "OutputExpression": "83ae255c34ecf653359eed9d3ecaf925",
+        "OutputIndex": 0,
+        "InputExpression": "14a3d66a29455f9eab0b5c4b60c4925f",
+        "InputName": "F"
+      },
+      {
+        "OutputExpression": "6cbfa17c715f669e4def00f473d7a6ab",
+        "OutputIndex": 0,
+        "InputExpression": "14a3d66a29455f9eab0b5c4b60c4925f",
+        "InputName": "Fade"
+      },
+      {
+        "OutputExpression": "14a3d66a29455f9eab0b5c4b60c4925f",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "OpacityMask"
+      },
+      {
+        "OutputExpression": "d1298a54ea7b6bcf6f986d668b59d1f9",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData0"
+      },
+      {
+        "OutputExpression": "8a17134cc5e07ea17087fd066b5dc196",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "CustomData1"
+      },
+      {
+        "OutputExpression": "76f4770b38c8efbbde4c59ee389e5504",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "3cf9b39ee9b292ab3aa580fac89d3559",
+  "Payload": "T_FireFlipbook.png",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  }
+}

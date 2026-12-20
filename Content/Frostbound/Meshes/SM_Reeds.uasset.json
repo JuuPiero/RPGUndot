@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "294db78f21386b66a3285f51c4351bfa",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "ba919b1c84e5eeaea6cc7a3454c5e896"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -4.787427,
+        3.433151,
+        90
+      ],
+      "BoxExtent": [
+        70.065172,
+        70.811239,
+        90
+      ],
+      "SphereRadius": 134.251108
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Reeds.glb"
+}

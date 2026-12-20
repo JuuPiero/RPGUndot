@@ -1,0 +1,34 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "edfbf06c86aa4ec8698af2026ddc8b02",
+  "Properties": {
+    "Parent": "ac170ad231a9e31a7ef03741300e9e79",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "EmissiveStrength",
+        "ParameterValue": 6
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "BaseColor",
+        "ParameterValue": [
+          0.05,
+          0.05,
+          0.05,
+          1
+        ]
+      },
+      {
+        "ParameterName": "EmissiveColor",
+        "ParameterValue": [
+          1,
+          0.35,
+          0.05,
+          1
+        ]
+      }
+    ]
+  }
+}

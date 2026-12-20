@@ -1,0 +1,11 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "37b47659735133b9dfe862a1609e2924",
+  "Properties": {
+    "SRGB": false,
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 512
+  },
+  "Payload": "T_CloudNoise.png"
+}

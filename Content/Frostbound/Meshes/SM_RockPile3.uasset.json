@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "0e6b1179ed37db57ba337096d765327c",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "rock",
+        "MaterialInterface": "a18bcb16ca43bbf470759860a11dfdf0"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        -8.490977,
+        11.500625
+      ],
+      "BoxExtent": [
+        97.555241,
+        108.485364,
+        72.118424
+      ],
+      "SphereRadius": 162.748783
+    },
+    "NumTriangles": 176,
+    "NumVertices": 384,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 160,
+          "Y": 160,
+          "Z": 100
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_RockPile3.glb"
+}

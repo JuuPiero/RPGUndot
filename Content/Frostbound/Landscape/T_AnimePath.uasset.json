@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "3f8e5c63c74d77032ddb9aedf6e7efcc",
+  "Properties": {
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 512
+  },
+  "Payload": "T_AnimePath.png"
+}

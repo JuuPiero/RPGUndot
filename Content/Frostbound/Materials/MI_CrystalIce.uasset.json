@@ -1,0 +1,25 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "d9b1c4f210e88411d39432ed2b2fbffc",
+  "Properties": {
+    "Parent": "fe3059fb2516665d55da7328f09f0fa6",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Glow",
+        "ParameterValue": 1.4
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          0.318547,
+          0.827571,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

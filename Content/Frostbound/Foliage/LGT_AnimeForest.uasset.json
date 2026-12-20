@@ -1,0 +1,57 @@
+{
+  "FileVersion": 1,
+  "Class": "LandscapeGrassType",
+  "Guid": "b22107bce2e4551ce2582ab9f0cd0a02",
+  "Properties": {
+    "GrassVarieties": [
+      {
+        "GrassMesh": "52c82eab656349b207b3e4323033a112",
+        "GrassDensity": 18,
+        "bUseGrid": true,
+        "PlacementJitter": 1,
+        "StartCullDistance": 3000,
+        "EndCullDistance": 5000,
+        "Scaling": "LockXY",
+        "ScaleX": {
+          "Min": 0.8,
+          "Max": 1.3
+        },
+        "ScaleY": {
+          "Min": 1,
+          "Max": 1
+        },
+        "ScaleZ": {
+          "Min": 0.75,
+          "Max": 1.3
+        },
+        "RandomRotation": true,
+        "AlignToSurface": true,
+        "bCastDynamicShadow": false
+      },
+      {
+        "GrassMesh": "4dacd1a606e069d8bbd60745527094bd",
+        "GrassDensity": 90,
+        "bUseGrid": true,
+        "PlacementJitter": 1,
+        "StartCullDistance": 2700,
+        "EndCullDistance": 4500,
+        "Scaling": "LockXY",
+        "ScaleX": {
+          "Min": 0.8,
+          "Max": 1.3
+        },
+        "ScaleY": {
+          "Min": 1,
+          "Max": 1
+        },
+        "ScaleZ": {
+          "Min": 0.75,
+          "Max": 1.3
+        },
+        "RandomRotation": true,
+        "AlignToSurface": true,
+        "bCastDynamicShadow": false
+      }
+    ]
+  }
+}

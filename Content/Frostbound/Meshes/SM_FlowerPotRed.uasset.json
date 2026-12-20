@@ -1,0 +1,42 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "85dc853fa2f10c9d138b367966ce37c4",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "clay",
+        "MaterialInterface": "6ecf6808e78f213a5e60925c9f15b06e"
+      },
+      {
+        "MaterialSlotName": "leaf",
+        "MaterialInterface": "ae692d39d4250b90bfc9c8fab3514ce5"
+      },
+      {
+        "MaterialSlotName": "flowerRed",
+        "MaterialInterface": "3ce016953935a795226f93dab691fdfa"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        46.962974
+      ],
+      "BoxExtent": [
+        33.5,
+        33.5,
+        48.462974
+      ],
+      "SphereRadius": 67.772855
+    },
+    "NumTriangles": 656,
+    "NumVertices": 512,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_FlowerPotRed.glb"
+}

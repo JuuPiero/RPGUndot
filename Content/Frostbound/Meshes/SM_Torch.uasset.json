@@ -1,0 +1,64 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "7ca2269ee87af21f73316dcbdc0fc353",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "flame",
+        "MaterialInterface": "8185d59632eaf48cac822e3c76392c01"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        1.060773,
+        0,
+        115
+      ],
+      "BoxExtent": [
+        20.362252,
+        20.885905,
+        145
+      ],
+      "SphereRadius": 147.904842
+    },
+    "NumTriangles": 114,
+    "NumVertices": 138,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            100
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 20,
+          "Y": 20,
+          "Z": 200
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Torch.glb"
+}

@@ -1,0 +1,60 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "ab3a2a4d0b7e35461bfb2d16a45efd3f",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "woodLight",
+        "MaterialInterface": "c345af33bfdb79384f352147fe48407a"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        1.169895,
+        45.514496
+      ],
+      "BoxExtent": [
+        209.999949,
+        9.830105,
+        75.514496
+      ],
+      "SphereRadius": 223.38095
+    },
+    "NumTriangles": 368,
+    "NumVertices": 552,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            70
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 400,
+          "Y": 20,
+          "Z": 140
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Fence.glb"
+}

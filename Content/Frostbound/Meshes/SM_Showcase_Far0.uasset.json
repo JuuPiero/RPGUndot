@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "516130d18e1e3529e40698076755200d",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "terrain",
+        "MaterialInterface": "832c7047292c95c1ae087173b66b5fe9"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -100800,
+        -100800,
+        43442.537869
+      ],
+      "BoxExtent": [
+        100800,
+        100800,
+        37285.318173
+      ],
+      "SphereRadius": 147348.142001
+    },
+    "NumTriangles": 23736,
+    "NumVertices": 12093,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Showcase_Far0.glb"
+}

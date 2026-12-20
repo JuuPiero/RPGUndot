@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "52c82eab656349b207b3e4323033a112",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "7ef8a21e7f971f4412c90b54370eab51"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        35.5
+      ],
+      "BoxExtent": [
+        65,
+        65,
+        39.5
+      ],
+      "SphereRadius": 100.051237
+    },
+    "NumTriangles": 16,
+    "NumVertices": 16,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AnimeFern.glb"
+}

@@ -1,0 +1,60 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "f1e93ff43809f4c78795d9f993ba5e6f",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        48.284158
+      ],
+      "BoxExtent": [
+        43,
+        43,
+        48.715842
+      ],
+      "SphereRadius": 77.918119
+    },
+    "NumTriangles": 404,
+    "NumVertices": 310,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            47.5
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 80,
+          "Y": 80,
+          "Z": 95
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_BarrelDark.glb"
+}

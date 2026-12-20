@@ -1,0 +1,348 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "05ef3329a69b9ad1a734865132a57bba",
+  "Properties": {
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionVertexNormalWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "bb8cac9f3b8eb654ba5472176bcdc1b6"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "e1f0f172f233c99ba74b76ef70267803",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SnowCover",
+        "ParameterId": "21a5455d594b858e3a9de11f422e875f"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "60792f3f1900f7972cb25311cc567f8d",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Wet",
+        "ParameterId": "dbabea086ba7a732ad9f136afb0cbb79"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "24189b7fe7a23d5782e103c52b9f4feb",
+        "ParameterName": "Outdoor",
+        "Group": "Surface",
+        "DefaultValue": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "8f3312fe07dd7be9cc88f12418d91054",
+        "Texture": "09cf0aa63bed44feb6fae5728afccbb5",
+        "ParameterName": "Color Map",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "bd102e31570ac67eb9d0ba10579b0744",
+        "Texture": "37b47659735133b9dfe862a1609e2924",
+        "ParameterName": "Noise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "c8c21246b85fb54878861398d8d748f7"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "8302193328c7358295751cb51f4bf0cf"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "38cf66b05f3b3ff5b8e2d7a9e2fa1860",
+        "ParameterName": "Tiling",
+        "Group": "Surface",
+        "DefaultValue": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "5106996b274b1369a18d5afd7e271d1c",
+        "ParameterName": "Color",
+        "Group": "Surface"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "fba4d51bf37339e067d6147c4977e607",
+        "Code": "float n = Texture2DSample(Noise, NoiseSampler, (WP.xy + WP.zx) * 0.0011).r;\nfloat3 c = Texture2DSample(Tex, TexSampler, UV * Tiling).rgb * Color.rgb * (0.82 + 0.36 * n);\nfloat s = smoothstep(0.62, 0.86, N.z + (n - 0.5) * 0.3) * SnowCover * Outdoor;\nc *= lerp(1.0, 0.62, Wet * Outdoor);\nreturn lerp(c, float3(0.86, 0.89, 0.95), s);",
+        "Description": "Texture x colour, uneven",
+        "Inputs": [
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "SnowCover"
+          },
+          {
+            "InputName": "Wet"
+          },
+          {
+            "InputName": "Outdoor"
+          },
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "Noise"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Tiling"
+          },
+          {
+            "InputName": "Color"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "6ca013c2db80b50852d14c0588bb2f87",
+        "Texture": "bf671dbc8b6ad62add933a65b759689a",
+        "ParameterName": "Normal Map",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "37f1e790bc312a7d9ebef1fbe0f62839",
+        "ParameterName": "Tiling",
+        "Group": "Surface",
+        "DefaultValue": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "01cfdec53bb886f2883eb7e951576236",
+        "ParameterName": "NormalStrength",
+        "Group": "Surface",
+        "DefaultValue": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "1c7514b4454f57c59a24093b93385188",
+        "Code": "float3 n = Texture2DSample(Tex, TexSampler, UV * Tiling).rgb * 2.0 - 1.0;\nreturn normalize(float3(n.xy * Strength, n.z));",
+        "Description": "Normal",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Tiling"
+          },
+          {
+            "InputName": "Strength"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1290,
+        "MaterialExpressionGuid": "a69d435710713166a8cd3cac3bf40914",
+        "ParameterName": "Roughness",
+        "Group": "Surface",
+        "DefaultValue": 0.9
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1420,
+        "MaterialExpressionGuid": "284365f6a8bbbb6defe5d7befd89e5ef",
+        "ParameterName": "GlowColor",
+        "Group": "Glow",
+        "DefaultValue": [
+          1,
+          0.318547,
+          0.050876,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1550,
+        "MaterialExpressionGuid": "4fff3d6bf775123dbb4c9a20fb6f5ca0",
+        "ParameterName": "Glow",
+        "Group": "Glow"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "07750655a9a8019ea46e4ce615db1f8a",
+        "Code": "return Color.rgb * Glow;",
+        "Description": "Glow",
+        "Inputs": [
+          {
+            "InputName": "Color"
+          },
+          {
+            "InputName": "Glow"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "bb8cac9f3b8eb654ba5472176bcdc1b6",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "e1f0f172f233c99ba74b76ef70267803",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "SnowCover"
+      },
+      {
+        "OutputExpression": "60792f3f1900f7972cb25311cc567f8d",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "Wet"
+      },
+      {
+        "OutputExpression": "24189b7fe7a23d5782e103c52b9f4feb",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "Outdoor"
+      },
+      {
+        "OutputExpression": "8f3312fe07dd7be9cc88f12418d91054",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "bd102e31570ac67eb9d0ba10579b0744",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "Noise"
+      },
+      {
+        "OutputExpression": "c8c21246b85fb54878861398d8d748f7",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "8302193328c7358295751cb51f4bf0cf",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "38cf66b05f3b3ff5b8e2d7a9e2fa1860",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "Tiling"
+      },
+      {
+        "OutputExpression": "5106996b274b1369a18d5afd7e271d1c",
+        "OutputIndex": 0,
+        "InputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "fba4d51bf37339e067d6147c4977e607",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "6ca013c2db80b50852d14c0588bb2f87",
+        "OutputIndex": 0,
+        "InputExpression": "1c7514b4454f57c59a24093b93385188",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "c8c21246b85fb54878861398d8d748f7",
+        "OutputIndex": 0,
+        "InputExpression": "1c7514b4454f57c59a24093b93385188",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "37f1e790bc312a7d9ebef1fbe0f62839",
+        "OutputIndex": 0,
+        "InputExpression": "1c7514b4454f57c59a24093b93385188",
+        "InputName": "Tiling"
+      },
+      {
+        "OutputExpression": "01cfdec53bb886f2883eb7e951576236",
+        "OutputIndex": 0,
+        "InputExpression": "1c7514b4454f57c59a24093b93385188",
+        "InputName": "Strength"
+      },
+      {
+        "OutputExpression": "1c7514b4454f57c59a24093b93385188",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Normal"
+      },
+      {
+        "OutputExpression": "a69d435710713166a8cd3cac3bf40914",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      },
+      {
+        "OutputExpression": "284365f6a8bbbb6defe5d7befd89e5ef",
+        "OutputIndex": 0,
+        "InputExpression": "07750655a9a8019ea46e4ce615db1f8a",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "4fff3d6bf775123dbb4c9a20fb6f5ca0",
+        "OutputIndex": 0,
+        "InputExpression": "07750655a9a8019ea46e4ce615db1f8a",
+        "InputName": "Glow"
+      },
+      {
+        "OutputExpression": "07750655a9a8019ea46e4ce615db1f8a",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

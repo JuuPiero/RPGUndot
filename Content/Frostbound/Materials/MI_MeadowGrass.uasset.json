@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "85b83bb1a24c106d7e3f745672fb6b96",
+  "Properties": {
+    "Parent": "fdd7ff5ef9ba5e1c0de1e62c0230edd6",
+    "TextureParameterValues": [
+      {
+        "ParameterName": "Blades",
+        "ParameterValue": "be2da5e7515d354abefac2eaf060dc3f"
+      }
+    ]
+  }
+}

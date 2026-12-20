@@ -1,0 +1,211 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "f90ec60731fb3cdde9aae745979ce765",
+  "Properties": {
+    "ShadingModel": "MSM_Toon",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "7916e6afb111c5d5cd6b8ae88e1127f7",
+        "ParameterName": "Color",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.787412,
+          0.787412,
+          0.748414,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "f19e634f9530d26c9e6ebc86ed9739ce"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVertexNormalWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "ccc49b98b2f8341415b4ebaa247a82d5"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "c93c9016832dff4ba4a2c911806dbd7d",
+        "ParameterName": "SunDirection",
+        "Group": "Rim",
+        "DefaultValue": [
+          0.698328,
+          0.25417,
+          0.669131,
+          0
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "07e983ceab74a4496868addbf45d12b7",
+        "ParameterName": "RimColor",
+        "Group": "Rim",
+        "DefaultValue": [
+          1,
+          0.890005,
+          0.603827,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "31a8af2e472847ec70a3123bde31fd05",
+        "ParameterName": "Rim",
+        "Group": "Rim",
+        "DefaultValue": 0.5
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "a05b4b29c3c294a26134961ba076849f",
+        "Code": "float rim = pow(1.0 - saturate(dot(Cam, N)), 3.0) * saturate(dot(N, Sun.xyz));\nreturn Base * RimColor.rgb * (rim * Rim);",
+        "Description": "Sunlit rim",
+        "Inputs": [
+          {
+            "InputName": "Base"
+          },
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "Sun"
+          },
+          {
+            "InputName": "RimColor"
+          },
+          {
+            "InputName": "Rim"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "8617ca08ac8715bfd7c2b87fcb8b3e2c",
+        "ParameterName": "GlowColor",
+        "Group": "Glow",
+        "DefaultValue": [
+          0.033105,
+          0.522522,
+          1,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "19b83de051969bd9a9f84e3572d6307a",
+        "ParameterName": "Glow",
+        "Group": "Glow"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "177f847ebdfa81929b45b2a4bed8f544",
+        "Code": "return Rim + Color.rgb * Glow;",
+        "Description": "Rim + glow",
+        "Inputs": [
+          {
+            "InputName": "Rim"
+          },
+          {
+            "InputName": "Color"
+          },
+          {
+            "InputName": "Glow"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "7916e6afb111c5d5cd6b8ae88e1127f7",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "7916e6afb111c5d5cd6b8ae88e1127f7",
+        "OutputIndex": 0,
+        "InputExpression": "a05b4b29c3c294a26134961ba076849f",
+        "InputName": "Base"
+      },
+      {
+        "OutputExpression": "f19e634f9530d26c9e6ebc86ed9739ce",
+        "OutputIndex": 0,
+        "InputExpression": "a05b4b29c3c294a26134961ba076849f",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "ccc49b98b2f8341415b4ebaa247a82d5",
+        "OutputIndex": 0,
+        "InputExpression": "a05b4b29c3c294a26134961ba076849f",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "c93c9016832dff4ba4a2c911806dbd7d",
+        "OutputIndex": 0,
+        "InputExpression": "a05b4b29c3c294a26134961ba076849f",
+        "InputName": "Sun"
+      },
+      {
+        "OutputExpression": "07e983ceab74a4496868addbf45d12b7",
+        "OutputIndex": 0,
+        "InputExpression": "a05b4b29c3c294a26134961ba076849f",
+        "InputName": "RimColor"
+      },
+      {
+        "OutputExpression": "31a8af2e472847ec70a3123bde31fd05",
+        "OutputIndex": 0,
+        "InputExpression": "a05b4b29c3c294a26134961ba076849f",
+        "InputName": "Rim"
+      },
+      {
+        "OutputExpression": "a05b4b29c3c294a26134961ba076849f",
+        "OutputIndex": 0,
+        "InputExpression": "177f847ebdfa81929b45b2a4bed8f544",
+        "InputName": "Rim"
+      },
+      {
+        "OutputExpression": "8617ca08ac8715bfd7c2b87fcb8b3e2c",
+        "OutputIndex": 0,
+        "InputExpression": "177f847ebdfa81929b45b2a4bed8f544",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "19b83de051969bd9a9f84e3572d6307a",
+        "OutputIndex": 0,
+        "InputExpression": "177f847ebdfa81929b45b2a4bed8f544",
+        "InputName": "Glow"
+      },
+      {
+        "OutputExpression": "177f847ebdfa81929b45b2a4bed8f544",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

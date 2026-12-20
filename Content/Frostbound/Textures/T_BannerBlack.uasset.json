@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "f09976ca8b47001802a787db793ffaca",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 128,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_BannerBlack.png"
+}

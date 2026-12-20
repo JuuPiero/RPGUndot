@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "785f3090b05dfd3573b5b23a53b94053",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "crystal",
+        "MaterialInterface": "982760abc3a0b37b820b747bde1ec0e8"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        32.744164,
+        -3.229468,
+        97.834089
+      ],
+      "BoxExtent": [
+        76.271413,
+        113.193484,
+        125.885969
+      ],
+      "SphereRadius": 185.680829
+    },
+    "NumTriangles": 204,
+    "NumVertices": 432,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_CrystalPurple.glb"
+}

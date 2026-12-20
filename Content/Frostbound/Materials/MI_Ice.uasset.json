@@ -1,0 +1,53 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "d26e18b868144b059e715360d55e3264",
+  "Properties": {
+    "Parent": "99d9dc8d0520a3f2aa0850eba742722a",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Roughness",
+        "ParameterValue": 0.1
+      },
+      {
+        "ParameterName": "Rim",
+        "ParameterValue": 1.2
+      },
+      {
+        "ParameterName": "SnowSettles",
+        "ParameterValue": 0.3
+      },
+      {
+        "ParameterName": "Rows",
+        "ParameterValue": 0.3
+      },
+      {
+        "ParameterName": "TileAspect",
+        "ParameterValue": 1
+      },
+      {
+        "ParameterName": "Grooves",
+        "ParameterValue": 0.15
+      },
+      {
+        "ParameterName": "Joints",
+        "ParameterValue": 1
+      },
+      {
+        "ParameterName": "Variation",
+        "ParameterValue": 0.05
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          0.477,
+          0.748414,
+          0.955105,
+          1
+        ]
+      }
+    ]
+  }
+}

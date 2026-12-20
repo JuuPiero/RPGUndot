@@ -1,0 +1,42 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "93d29acd2d065172b5675b003df196d4",
+  "Properties": {
+    "Parent": "b34d55663a2985adb883553857563850",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "StrataAmount",
+        "ParameterValue": 0
+      },
+      {
+        "ParameterName": "RockSize",
+        "ParameterValue": 3
+      },
+      {
+        "ParameterName": "TopAmount",
+        "ParameterValue": 1
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "TopColor",
+        "ParameterValue": [
+          0.787412,
+          0.827571,
+          0.911408,
+          1
+        ]
+      },
+      {
+        "ParameterName": "RockTint",
+        "ParameterValue": [
+          0.318547,
+          0.318547,
+          0.342392,
+          1
+        ]
+      }
+    ]
+  }
+}

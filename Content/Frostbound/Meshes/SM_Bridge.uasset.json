@@ -1,0 +1,169 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "3550074f22d7f0976024b763df346dfb",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "stoneLight",
+        "MaterialInterface": "ed8a1511c6a8d9d705e229bec4402169"
+      },
+      {
+        "MaterialSlotName": "cobble",
+        "MaterialInterface": "36b2a07ff257de96fb7e5fbf0d62b639"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        149.18561
+      ],
+      "BoxExtent": [
+        948.5,
+        228.5,
+        302.68561
+      ],
+      "SphereRadius": 1021.510195
+    },
+    "NumTriangles": 7024,
+    "NumVertices": 15232,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            -800,
+            0,
+            262.364818
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 340,
+          "Y": 290,
+          "Z": 30
+        },
+        {
+          "Center": [
+            -480,
+            0,
+            311.913061
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 340,
+          "Y": 290,
+          "Z": 30
+        },
+        {
+          "Center": [
+            -160,
+            0,
+            341.12617
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 340,
+          "Y": 290,
+          "Z": 30
+        },
+        {
+          "Center": [
+            160,
+            0,
+            341.12617
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 340,
+          "Y": 290,
+          "Z": 30
+        },
+        {
+          "Center": [
+            480,
+            0,
+            311.913061
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 340,
+          "Y": 290,
+          "Z": 30
+        },
+        {
+          "Center": [
+            800,
+            0,
+            262.364818
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 340,
+          "Y": 290,
+          "Z": 30
+        },
+        {
+          "Center": [
+            0,
+            165,
+            300
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 2000,
+          "Y": 30,
+          "Z": 300
+        },
+        {
+          "Center": [
+            0,
+            -165,
+            300
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 2000,
+          "Y": 30,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Bridge.glb"
+}

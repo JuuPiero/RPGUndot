@@ -1,0 +1,207 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialFunction",
+  "Guid": "1959775fbc2ae7d2b38df1d33f06ee98",
+  "Properties": {
+    "Description": "Triplanar rock surface: WorldAlignedTexture + CheapContrast + world-space noise. Works on any mesh without UVs.",
+    "bExposeToLibrary": true,
+    "LibraryCategoriesText": [
+      "Samples"
+    ],
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionFunctionInput",
+        "MaterialExpressionEditorX": -1400,
+        "MaterialExpressionEditorY": -200,
+        "MaterialExpressionGuid": "580d1b46be25db018b2a54d5a0301c8f",
+        "InputName": "Tint",
+        "PreviewValue": [
+          0.8,
+          0.74,
+          0.66,
+          0
+        ],
+        "bUsePreviewValueAsDefault": true
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionFunctionInput",
+        "MaterialExpressionEditorX": -1400,
+        "MaterialExpressionGuid": "07cb56703d7e9c5f7608b0c3124c97a1",
+        "InputName": "TextureSize",
+        "Description": "World size (cm) of one texture repeat.",
+        "InputType": "FunctionInput_Scalar",
+        "PreviewValue": [
+          150,
+          0,
+          0,
+          0
+        ],
+        "bUsePreviewValueAsDefault": true,
+        "SortPriority": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionFunctionInput",
+        "MaterialExpressionEditorX": -1400,
+        "MaterialExpressionEditorY": 200,
+        "MaterialExpressionGuid": "5aeca7c31805489e7b18b402384bdc9d",
+        "InputName": "Contrast",
+        "InputType": "FunctionInput_Scalar",
+        "PreviewValue": [
+          0.1,
+          0,
+          0,
+          0
+        ],
+        "bUsePreviewValueAsDefault": true,
+        "SortPriority": 2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObject",
+        "MaterialExpressionEditorX": -1400,
+        "MaterialExpressionEditorY": 400,
+        "MaterialExpressionGuid": "e94132e91fd3713f6ad3084282a75d76",
+        "Texture": "7b62df1b5575502258e005bde61dfffa"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMaterialFunctionCall",
+        "MaterialExpressionEditorX": -1150,
+        "MaterialExpressionEditorY": 200,
+        "MaterialExpressionGuid": "129cde312e2b3b1f55a29bfadb4f0123",
+        "MaterialFunction": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionComponentMask",
+        "MaterialExpressionEditorX": -760,
+        "MaterialExpressionEditorY": 200,
+        "MaterialExpressionGuid": "6b30ead6efa79c38855fe92fd8fca636",
+        "R": true
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMaterialFunctionCall",
+        "MaterialExpressionEditorX": -580,
+        "MaterialExpressionEditorY": 220,
+        "MaterialExpressionGuid": "14e7981d645c35130f6c5ba225d5b509",
+        "MaterialFunction": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionNoise",
+        "MaterialExpressionEditorX": -760,
+        "MaterialExpressionEditorY": -60,
+        "MaterialExpressionGuid": "74e94520ff73fd171988c51a15c010f6",
+        "Scale": 0.004,
+        "NoiseFunction": "NOISEFUNCTION_GradientALU",
+        "bTurbulence": false,
+        "Levels": 3,
+        "OutputMin": 0.75,
+        "OutputMax": 1.15
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -520,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "5d780fd58ae4f0114abfedcb885f0865"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -300,
+        "MaterialExpressionGuid": "42ea6b8ad1b4bf1f830640d674a4b079"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionLinearInterpolate",
+        "MaterialExpressionEditorX": -300,
+        "MaterialExpressionEditorY": 260,
+        "MaterialExpressionGuid": "ea718a9049415b9f5798c97b0be6d0bc",
+        "ConstA": 0.95,
+        "ConstB": 0.62
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionFunctionOutput",
+        "MaterialExpressionEditorX": -100,
+        "MaterialExpressionGuid": "20df5a196f6a6db090d988218b440a13",
+        "OutputName": "BaseColor"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionFunctionOutput",
+        "MaterialExpressionEditorX": -100,
+        "MaterialExpressionEditorY": 260,
+        "MaterialExpressionGuid": "653b207af943273f127533f53baba63a",
+        "OutputName": "Roughness",
+        "SortPriority": 1
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "e94132e91fd3713f6ad3084282a75d76",
+        "OutputIndex": 0,
+        "InputExpression": "129cde312e2b3b1f55a29bfadb4f0123",
+        "InputName": "TextureObject"
+      },
+      {
+        "OutputExpression": "07cb56703d7e9c5f7608b0c3124c97a1",
+        "OutputIndex": 0,
+        "InputExpression": "129cde312e2b3b1f55a29bfadb4f0123",
+        "InputName": "TextureSize"
+      },
+      {
+        "OutputExpression": "129cde312e2b3b1f55a29bfadb4f0123",
+        "OutputIndex": 0,
+        "InputExpression": "6b30ead6efa79c38855fe92fd8fca636",
+        "InputName": "Input"
+      },
+      {
+        "OutputExpression": "6b30ead6efa79c38855fe92fd8fca636",
+        "OutputIndex": 0,
+        "InputExpression": "14e7981d645c35130f6c5ba225d5b509",
+        "InputName": "In"
+      },
+      {
+        "OutputExpression": "5aeca7c31805489e7b18b402384bdc9d",
+        "OutputIndex": 0,
+        "InputExpression": "14e7981d645c35130f6c5ba225d5b509",
+        "InputName": "Contrast"
+      },
+      {
+        "OutputExpression": "580d1b46be25db018b2a54d5a0301c8f",
+        "OutputIndex": 0,
+        "InputExpression": "5d780fd58ae4f0114abfedcb885f0865",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "74e94520ff73fd171988c51a15c010f6",
+        "OutputIndex": 0,
+        "InputExpression": "5d780fd58ae4f0114abfedcb885f0865",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "5d780fd58ae4f0114abfedcb885f0865",
+        "OutputIndex": 0,
+        "InputExpression": "42ea6b8ad1b4bf1f830640d674a4b079",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "14e7981d645c35130f6c5ba225d5b509",
+        "OutputIndex": 0,
+        "InputExpression": "42ea6b8ad1b4bf1f830640d674a4b079",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "14e7981d645c35130f6c5ba225d5b509",
+        "OutputIndex": 0,
+        "InputExpression": "ea718a9049415b9f5798c97b0be6d0bc",
+        "InputName": "Alpha"
+      },
+      {
+        "OutputExpression": "42ea6b8ad1b4bf1f830640d674a4b079",
+        "OutputIndex": 0,
+        "InputExpression": "20df5a196f6a6db090d988218b440a13",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "ea718a9049415b9f5798c97b0be6d0bc",
+        "OutputIndex": 0,
+        "InputExpression": "653b207af943273f127533f53baba63a",
+        "InputName": "A"
+      }
+    ]
+  }
+}

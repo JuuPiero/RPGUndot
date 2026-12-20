@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "946b0e9de91e979a0d29e331c8c3c2c9",
+  "Properties": {
+    "ImportedSizeX": 4,
+    "ImportedSizeY": 4
+  },
+  "Payload": "T_White.png"
+}

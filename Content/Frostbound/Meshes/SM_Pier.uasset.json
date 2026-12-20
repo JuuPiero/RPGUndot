@@ -1,0 +1,64 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "7d2c4b19604b33850eafc85c09b386b6",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "woodLight",
+        "MaterialInterface": "c345af33bfdb79384f352147fe48407a"
+      },
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        1.038854,
+        800,
+        -48.75
+      ],
+      "BoxExtent": [
+        143.538854,
+        802.5,
+        251.25
+      ],
+      "SphereRadius": 853.074566
+    },
+    "NumTriangles": 644,
+    "NumVertices": 1036,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            800,
+            120
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 280,
+          "Y": 1600,
+          "Z": 20
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Pier.glb"
+}

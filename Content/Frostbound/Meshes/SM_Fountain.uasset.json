@@ -1,0 +1,60 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "81d6508c83ac3c23ca75da75b00c73c4",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "pool",
+        "MaterialInterface": "73de44fe7f6cd9fb23fd32ecf69bbd7e"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        132.466016
+      ],
+      "BoxExtent": [
+        387.568162,
+        387.568162,
+        195.966016
+      ],
+      "SphereRadius": 582.08319
+    },
+    "NumTriangles": 1164,
+    "NumVertices": 742,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            75
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 760,
+          "Y": 760,
+          "Z": 150
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Fountain.glb"
+}

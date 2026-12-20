@@ -1,0 +1,64 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "a3da38c3b6e7fbbb3f493be0fb853f7b",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "woodRed",
+        "MaterialInterface": "7b7555b3495e2b1924301147fbc9834f"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "treasure",
+        "MaterialInterface": "239b038bae9a703404400ca9c689e70b"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        -7.012081,
+        16.503089
+      ],
+      "BoxExtent": [
+        46.883712,
+        43.512081,
+        32.611764
+      ],
+      "SphereRadius": 71.797708
+    },
+    "NumTriangles": 732,
+    "NumVertices": 1536,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 90,
+          "Y": 60,
+          "Z": 50
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_ChestOpen.glb"
+}

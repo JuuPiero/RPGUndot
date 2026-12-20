@@ -1,0 +1,51 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "7a5355f347e06157aed72f41d1c61f27",
+  "Properties": {
+    "Parent": "2bd0af9edf3e527c6575874b4edd49bd",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Translucency",
+        "ParameterValue": 1
+      },
+      {
+        "ParameterName": "WindSway",
+        "ParameterValue": 4
+      },
+      {
+        "ParameterName": "WindFlutter",
+        "ParameterValue": 2
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "TintA",
+        "ParameterValue": [
+          0.342392,
+          0.263273,
+          0.033105,
+          1
+        ]
+      },
+      {
+        "ParameterName": "TintB",
+        "ParameterValue": [
+          0.477,
+          0.342392,
+          0.046964,
+          1
+        ]
+      },
+      {
+        "ParameterName": "TintC",
+        "ParameterValue": [
+          0.603827,
+          0.147319,
+          0.021981,
+          1
+        ]
+      }
+    ]
+  }
+}

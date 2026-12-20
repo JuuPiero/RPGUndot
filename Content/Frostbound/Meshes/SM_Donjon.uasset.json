@@ -1,0 +1,107 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "0b9c1df2b47b0286a569806060380741",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "darkstone",
+        "MaterialInterface": "1fffc8b8e94d2f602e14e5a674b8a225"
+      },
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "stoneLight",
+        "MaterialInterface": "ed8a1511c6a8d9d705e229bec4402169"
+      },
+      {
+        "MaterialSlotName": "trim",
+        "MaterialInterface": "669923b6a8ce6d9a8f42a1c3db1eb81b"
+      },
+      {
+        "MaterialSlotName": "glass",
+        "MaterialInterface": "05c1eab6e59c1d366a7464bd83955fb7"
+      },
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "roofDark",
+        "MaterialInterface": "89018715a5cab782735d05443b43169c"
+      },
+      {
+        "MaterialSlotName": "stained",
+        "MaterialInterface": "ff22b8477a5c2e6f3ec313da545be913"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0.363673,
+        -148.160961,
+        2075.552619
+      ],
+      "BoxExtent": [
+        951.269058,
+        1099.066346,
+        2281.552619
+      ],
+      "SphereRadius": 2705.243428
+    },
+    "NumTriangles": 14712,
+    "NumVertices": 25262,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            1000
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 1500,
+          "Y": 1500,
+          "Z": 2000
+        },
+        {
+          "Center": [
+            300,
+            -850,
+            1600
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 600,
+          "Y": 600,
+          "Z": 3200
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Donjon.glb"
+}

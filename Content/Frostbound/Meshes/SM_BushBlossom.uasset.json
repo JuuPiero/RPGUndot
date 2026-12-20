@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "354feee0db744b44788f254bf1850619",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "368236f584bbb09b7abaea430d6fd5ff"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -2.549102,
+        23.834752,
+        92.249315
+      ],
+      "BoxExtent": [
+        177.394537,
+        167.751185,
+        134.466167
+      ],
+      "SphereRadius": 278.730034
+    },
+    "NumTriangles": 820,
+    "NumVertices": 560,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_BushBlossom.glb"
+}

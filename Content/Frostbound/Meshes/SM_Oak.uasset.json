@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "42c225c95d5f43f06c9395a81245348b",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "22b0e8f7ec2caf9efda625d97a551f97"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "7a5355f347e06157aed72f41d1c61f27"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -2.172525,
+        -46.776826,
+        606.399416
+      ],
+      "BoxExtent": [
+        501.939394,
+        550.503084,
+        656.399416
+      ],
+      "SphereRadius": 992.903316
+    },
+    "NumTriangles": 500,
+    "NumVertices": 475,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Oak.glb"
+}

@@ -1,0 +1,18 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "22b0e8f7ec2caf9efda625d97a551f97",
+  "Properties": {
+    "Parent": "05ef3329a69b9ad1a734865132a57bba",
+    "TextureParameterValues": [
+      {
+        "ParameterName": "Color Map",
+        "ParameterValue": "7ec0edd874dff874713a8a827f92cdb7"
+      },
+      {
+        "ParameterName": "Normal Map",
+        "ParameterValue": "7cb0d71e6590f294196f6a02260907f2"
+      }
+    ]
+  }
+}

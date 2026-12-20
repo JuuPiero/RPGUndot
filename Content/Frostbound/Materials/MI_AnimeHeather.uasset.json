@@ -1,0 +1,25 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "6f220e41b4f1e9b304ea8d494a11ad77",
+  "Properties": {
+    "Parent": "5c0cb558b74ea3d6b3dae8740bce3db8",
+    "VectorParameterValues": [
+      {
+        "ParameterName": "RootColor",
+        "ParameterValue": [
+          0.147319,
+          0.132868,
+          0.073239,
+          1
+        ]
+      }
+    ],
+    "TextureParameterValues": [
+      {
+        "ParameterName": "Blades",
+        "ParameterValue": "d4eaedc3ef59a321368331ba5d61dc8b"
+      }
+    ]
+  }
+}

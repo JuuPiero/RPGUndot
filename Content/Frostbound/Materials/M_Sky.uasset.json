@@ -1,0 +1,283 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "1bb6f714c66f19d398a0524c5c73e981",
+  "Properties": {
+    "ShadingModel": "MSM_Unlit",
+    "TwoSided": true,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "5f6002e81a12313cd18a41a7ae33629e"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "df4e482b2b9aca9666571f0db1398176"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "b31e07c78f68fe47c9c464a94c987882",
+        "Texture": "37b47659735133b9dfe862a1609e2924",
+        "ParameterName": "Noise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "6bf8ef075415b154e111a65b2976f5c3",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunDirection",
+        "ParameterId": "62adcdc363def669dc30b3159390a54b"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "742a3ca102503418922edc60266e60a0",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunColor",
+        "ParameterId": "4951e0b5876f9b4cfc5ec4e0f4f3db44"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "89856b23d5ada8900ab6680df8ac7490",
+        "ParameterName": "HorizonColor",
+        "Group": "Sky",
+        "DefaultValue": [
+          0.603827,
+          0.710566,
+          0.787412,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "a363c36e3e3cf65e5b509f2ada62f12c",
+        "ParameterName": "MiddleColor",
+        "Group": "Sky",
+        "DefaultValue": [
+          0.170645,
+          0.367246,
+          0.67386,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "39e9d90ecdcc06191b874542afd01c10",
+        "ParameterName": "ZenithColor",
+        "Group": "Sky",
+        "DefaultValue": [
+          0.021981,
+          0.09463,
+          0.342392,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "ee630fa2bf36d0335becbc03335b07b0",
+        "ParameterName": "CloudLight",
+        "Group": "Clouds",
+        "DefaultValue": [
+          1,
+          0.933107,
+          0.827571,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "3237af40af509184c026c0dc4a0da255",
+        "ParameterName": "CloudShade",
+        "Group": "Clouds",
+        "DefaultValue": [
+          0.318547,
+          0.367246,
+          0.477,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "0e18a50dc0336c933730ecddacf256e1",
+        "ParameterName": "CloudCover",
+        "Group": "Clouds",
+        "DefaultValue": 0.5
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "663e803867f8de68dfd7507ef88d28ce",
+        "ParameterName": "HighClouds",
+        "Group": "Clouds",
+        "DefaultValue": 0.5
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "0bde807fa17c12173cec266c05e35851",
+        "ParameterName": "Brightness",
+        "Group": "Sky",
+        "DefaultValue": 1.2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "Code": "float3 d = -Cam;\nfloat h = max(d.z, 0.0), s = saturate(dot(d, Sun.xyz));\nfloat3 c = lerp(Horizon.rgb, Middle.rgb, smoothstep(0.0, 0.28, h));\nc = lerp(c, Zenith.rgb, smoothstep(0.15, 0.85, h));\n// haze lit by the sun, stronger near the horizon\nfloat3 glow = SunColor.rgb * (pow(s, 5.0) * 0.22 + pow(s, 40.0) * 0.35) * lerp(1.3, 0.6, saturate(h * 2.5));\nc += glow + SunColor.rgb * smoothstep(0.99965, 0.99985, s) * 14.0;\n// high streaks, then billowy clouds lit from the sun's side\nfloat2 p = d.xy / (h + 0.11);\nfloat2 w = float2(Time * 0.0011, Time * 0.0004);\nfloat high = Texture2DSampleLevel(Noise, NoiseSampler, p * 0.045 + w, 0.0).g;\nhigh = smoothstep(1.0 - HighClouds * 0.75, 1.15, high + 0.25 * Texture2DSampleLevel(Noise, NoiseSampler, p * 0.21 + w, 0.0).b);\nfloat2 q = p * 0.085 + w * 1.7;\nfloat n = Texture2DSampleLevel(Noise, NoiseSampler, q, 0.0).r + (Texture2DSampleLevel(Noise, NoiseSampler, q * 3.7, 0.0).b - 0.5) * 0.3;\nfloat toSun = Texture2DSampleLevel(Noise, NoiseSampler, q + normalize(Sun.xy) * 0.022, 0.0).r + (Texture2DSampleLevel(Noise, NoiseSampler, q * 3.7 + normalize(Sun.xy) * 0.05, 0.0).b - 0.5) * 0.3;\nfloat cover = 1.0 - Clouds;\nfloat a = smoothstep(cover, cover + 0.22, n);\nfloat lit = saturate(0.55 + (n - toSun) * 4.5 - smoothstep(cover + 0.1, cover + 0.6, n) * 0.35);\nfloat3 cc = lerp(CloudShade.rgb, CloudLight.rgb, lit) + SunColor.rgb * pow(s, 8.0) * (1.0 - a) * 0.8;\nfloat edge = smoothstep(0.02, 0.2, h);\nc = lerp(c, lerp(c, CloudLight.rgb, 0.75), high * edge * 0.7);\nc = lerp(c, cc, a * edge * 0.94);\nreturn c * Brightness;",
+        "Description": "Sky, sun, two cloud layers",
+        "Inputs": [
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "Noise"
+          },
+          {
+            "InputName": "Sun"
+          },
+          {
+            "InputName": "SunColor"
+          },
+          {
+            "InputName": "Horizon"
+          },
+          {
+            "InputName": "Middle"
+          },
+          {
+            "InputName": "Zenith"
+          },
+          {
+            "InputName": "CloudLight"
+          },
+          {
+            "InputName": "CloudShade"
+          },
+          {
+            "InputName": "Clouds"
+          },
+          {
+            "InputName": "HighClouds"
+          },
+          {
+            "InputName": "Brightness"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "5f6002e81a12313cd18a41a7ae33629e",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "df4e482b2b9aca9666571f0db1398176",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "b31e07c78f68fe47c9c464a94c987882",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "Noise"
+      },
+      {
+        "OutputExpression": "6bf8ef075415b154e111a65b2976f5c3",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "Sun"
+      },
+      {
+        "OutputExpression": "742a3ca102503418922edc60266e60a0",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "SunColor"
+      },
+      {
+        "OutputExpression": "89856b23d5ada8900ab6680df8ac7490",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "Horizon"
+      },
+      {
+        "OutputExpression": "a363c36e3e3cf65e5b509f2ada62f12c",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "Middle"
+      },
+      {
+        "OutputExpression": "39e9d90ecdcc06191b874542afd01c10",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "Zenith"
+      },
+      {
+        "OutputExpression": "ee630fa2bf36d0335becbc03335b07b0",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "CloudLight"
+      },
+      {
+        "OutputExpression": "3237af40af509184c026c0dc4a0da255",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "CloudShade"
+      },
+      {
+        "OutputExpression": "0e18a50dc0336c933730ecddacf256e1",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "Clouds"
+      },
+      {
+        "OutputExpression": "663e803867f8de68dfd7507ef88d28ce",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "HighClouds"
+      },
+      {
+        "OutputExpression": "0bde807fa17c12173cec266c05e35851",
+        "OutputIndex": 0,
+        "InputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "InputName": "Brightness"
+      },
+      {
+        "OutputExpression": "5c8bb147a9b1d08c1f86d70a86057a71",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

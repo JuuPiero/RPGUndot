@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "32484c59e991e023b182352a721b70d7",
+  "Properties": {
+    "Parent": "1a13de443ee868b98b689a44b88f5ebe",
+    "TextureParameterValues": [
+      {
+        "ParameterName": "Cloth",
+        "ParameterValue": "499baa6d49d50bf727b714cc5708c53f"
+      }
+    ]
+  }
+}

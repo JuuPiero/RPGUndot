@@ -1,0 +1,34 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "065277e59f768d49a2077da15a3cca76",
+  "Properties": {
+    "Parent": "/Engine/EngineMaterials/WorldGridMaterial",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Roughness",
+        "ParameterValue": 0.85
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "BaseColor",
+        "ParameterValue": [
+          0.42,
+          0.42,
+          0.44,
+          1
+        ]
+      },
+      {
+        "ParameterName": "UVTiling",
+        "ParameterValue": [
+          40,
+          40,
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

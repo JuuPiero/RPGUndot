@@ -1,0 +1,329 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "f5bfcfaa096599410b4f1f0c7e8be0cd",
+  "Properties": {
+    "BlendMode": "BLEND_Translucent",
+    "ShadingModel": "MSM_Unlit",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionDepthFade",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "1b27685df52db18f58a09423ac930739",
+        "FadeDistanceDefault": 20000
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "10486b8ea3e74605ed3b1fb220d8b790"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "97bdcce0b125cb7ef769cd3c50281248"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "2e3ec228f4843b99e1a807354cb94332"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "590f2057608b7eaf1f513bdab2ab8430",
+        "Texture": "c29659490eaf5e88374193963a74a619",
+        "ParameterName": "WaterNoise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "83d9b6d292fb49983c42a42aba0b2677",
+        "ParameterName": "ShallowColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.214041,
+          0.787412,
+          0.67386,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "53cf81b02481f3e0a757b341021437b9",
+        "ParameterName": "MiddleColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.027212,
+          0.420033,
+          0.603827,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "01d8cca977a504d1189fa30756233b34",
+        "ParameterName": "DeepColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.010023,
+          0.147319,
+          0.447988,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "0bce41a149eb621039c9830a68f1b281",
+        "ParameterName": "FoamColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          1,
+          1,
+          0.955105,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "7dc0d7535627d48b28ba221593b513f2",
+        "ParameterName": "HazeColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.538236,
+          0.827571,
+          0.955105,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "56bd3bd9552a1dd8512158db2d1eb323",
+        "ParameterName": "SkyColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.318547,
+          0.638283,
+          0.911408,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "dea640abced4cd1e460d7d4f4d21ab31",
+        "ParameterName": "Brightness",
+        "Group": "Toon",
+        "DefaultValue": 1.55
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "223098b7f0cd835fd085c4ece9cc1364",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "Night",
+        "ParameterId": "d18cb68ea318399f5d7caa64e677d2ce"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "64c2e9e63726d8fb16dcc949a0261831",
+        "Code": "float2 p = WP.xy * 0.01;\nfloat2 a = Texture2DSample(Noise, NoiseSampler, p * 0.055 + float2(Time * 0.012, Time * 0.007)).rg;\nfloat2 b = Texture2DSample(Noise, NoiseSampler, p * 0.083 - float2(Time * 0.009, -Time * 0.011)).rg;\nfloat n = (a.x + b.x) * 0.5;\n// water depth below the surface in metres (the view ray's depth x its slope)\nfloat d = Depth * 200.0 * max(abs(Cam.z), 0.06);\nfloat e = d + (n - 0.5) * 1.6;\nfloat3 c = lerp(Shallow.rgb, Middle.rgb, smoothstep(0.9, 1.15, e) * 0.55 + smoothstep(2.0, 2.3, e) * 0.45);\nc = lerp(c, Deep.rgb, smoothstep(4.2, 4.6, e) * 0.5 + smoothstep(8.0, 8.6, e) * 0.5);\n// soft painted ripples: thin lines where two noise layers cross\nfloat ripple = smoothstep(0.035, 0.0, abs(a.y - b.y)) * smoothstep(0.46, 0.6, n);\nc = lerp(c, Foam.rgb, ripple * 0.35);\n// the sky at grazing angles\nc = lerp(c, Sky.rgb, pow(1.0 - saturate(Cam.z), 5.0) * 0.6);\n// foam: the waterline and a ring that rolls in\nfloat line0 = 1.0 - smoothstep(0.16, 0.2, d + (b.y - 0.5) * 0.28);\nfloat ph = frac(d * 0.75 + Time * 0.16 + (a.x - 0.5) * 0.9);\nfloat ring = smoothstep(0.10, 0.06, abs(ph - 0.5)) * (1.0 - smoothstep(0.9, 1.4, d)) * smoothstep(0.35, 0.5, b.x);\nfloat foam = saturate(max(line0, ring * 0.85));\nc = lerp(c, Foam.rgb, foam);\n// far water melts into the haze of the painted sky\nc = lerp(c, Haze.rgb, smoothstep(900.0, 6500.0, length(p)) * 0.95);\nfloat o = lerp(0.5, 0.96, smoothstep(0.1, 3.0, d));\nreturn float4(c * Brightness * lerp(1.0, 0.2, Night), max(o, foam) * smoothstep(0.0, 0.04, d));",
+        "OutputType": "CMOT_Float4",
+        "Description": "Depth bands, foam, glints",
+        "Inputs": [
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "Depth"
+          },
+          {
+            "InputName": "Noise"
+          },
+          {
+            "InputName": "Shallow"
+          },
+          {
+            "InputName": "Middle"
+          },
+          {
+            "InputName": "Deep"
+          },
+          {
+            "InputName": "Foam"
+          },
+          {
+            "InputName": "Haze"
+          },
+          {
+            "InputName": "Sky"
+          },
+          {
+            "InputName": "Brightness"
+          },
+          {
+            "InputName": "Night"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "21214f901739f915d6cb8e91b2b632c4",
+        "Code": "return W.rgb;",
+        "Description": "Colour",
+        "Inputs": [
+          {
+            "InputName": "W"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "fb9b027c024ac0cf4b97df39003fc0a7",
+        "Code": "return W.a;",
+        "OutputType": "CMOT_Float1",
+        "Description": "Opacity",
+        "Inputs": [
+          {
+            "InputName": "W"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "10486b8ea3e74605ed3b1fb220d8b790",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "97bdcce0b125cb7ef769cd3c50281248",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "2e3ec228f4843b99e1a807354cb94332",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "1b27685df52db18f58a09423ac930739",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Depth"
+      },
+      {
+        "OutputExpression": "590f2057608b7eaf1f513bdab2ab8430",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Noise"
+      },
+      {
+        "OutputExpression": "83d9b6d292fb49983c42a42aba0b2677",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Shallow"
+      },
+      {
+        "OutputExpression": "53cf81b02481f3e0a757b341021437b9",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Middle"
+      },
+      {
+        "OutputExpression": "01d8cca977a504d1189fa30756233b34",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Deep"
+      },
+      {
+        "OutputExpression": "0bce41a149eb621039c9830a68f1b281",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Foam"
+      },
+      {
+        "OutputExpression": "7dc0d7535627d48b28ba221593b513f2",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Haze"
+      },
+      {
+        "OutputExpression": "56bd3bd9552a1dd8512158db2d1eb323",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Sky"
+      },
+      {
+        "OutputExpression": "dea640abced4cd1e460d7d4f4d21ab31",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Brightness"
+      },
+      {
+        "OutputExpression": "223098b7f0cd835fd085c4ece9cc1364",
+        "OutputIndex": 0,
+        "InputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "InputName": "Night"
+      },
+      {
+        "OutputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "OutputIndex": 0,
+        "InputExpression": "21214f901739f915d6cb8e91b2b632c4",
+        "InputName": "W"
+      },
+      {
+        "OutputExpression": "21214f901739f915d6cb8e91b2b632c4",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "64c2e9e63726d8fb16dcc949a0261831",
+        "OutputIndex": 0,
+        "InputExpression": "fb9b027c024ac0cf4b97df39003fc0a7",
+        "InputName": "W"
+      },
+      {
+        "OutputExpression": "fb9b027c024ac0cf4b97df39003fc0a7",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Opacity"
+      }
+    ]
+  }
+}

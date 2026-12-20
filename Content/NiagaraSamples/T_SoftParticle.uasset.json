@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "bdb8a5b4c205ad8bfedb5541c7e2cf56",
+  "Payload": "T_SoftParticle.png",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 64,
+    "ImportedSizeY": 64
+  }
+}

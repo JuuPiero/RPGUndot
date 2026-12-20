@@ -1,0 +1,68 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "cd4cc689fb5a0de56c4b4cacb95d494a",
+  "Properties": {
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -700,
+        "MaterialExpressionEditorY": -60,
+        "MaterialExpressionGuid": "fe67d3e46479fea38b1517736664dd2a",
+        "ParameterName": "RockTint",
+        "Group": "Rock",
+        "SortPriority": 0,
+        "DefaultValue": [
+          0.8,
+          0.74,
+          0.66,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -700,
+        "MaterialExpressionEditorY": 160,
+        "MaterialExpressionGuid": "08c68bfe8854aaa272f597111a8ed231",
+        "ParameterName": "TextureSize",
+        "Group": "Rock",
+        "SortPriority": 1,
+        "DefaultValue": 150,
+        "SliderMax": 1000
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMaterialFunctionCall",
+        "MaterialExpressionEditorX": -400,
+        "MaterialExpressionGuid": "0fb30a004a47596d1a34c07c864a221e",
+        "MaterialFunction": "1959775fbc2ae7d2b38df1d33f06ee98"
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "fe67d3e46479fea38b1517736664dd2a",
+        "OutputIndex": 0,
+        "InputExpression": "0fb30a004a47596d1a34c07c864a221e",
+        "InputName": "Tint"
+      },
+      {
+        "OutputExpression": "08c68bfe8854aaa272f597111a8ed231",
+        "OutputIndex": 0,
+        "InputExpression": "0fb30a004a47596d1a34c07c864a221e",
+        "InputName": "TextureSize"
+      },
+      {
+        "OutputExpression": "0fb30a004a47596d1a34c07c864a221e",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "0fb30a004a47596d1a34c07c864a221e",
+        "OutputIndex": 1,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      }
+    ]
+  }
+}

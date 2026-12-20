@@ -1,0 +1,20 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "0f0b10d698d2a6260eefb1bacf27b637",
+  "Properties": {
+    "Parent": "fdd7ff5ef9ba5e1c0de1e62c0230edd6",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "WindSway",
+        "ParameterValue": 4
+      }
+    ],
+    "TextureParameterValues": [
+      {
+        "ParameterName": "Blades",
+        "ParameterValue": "715de8a0a8a9c6aef4136d736a70458a"
+      }
+    ]
+  }
+}

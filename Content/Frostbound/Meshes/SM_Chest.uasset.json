@@ -1,0 +1,60 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "6cb32648e0a85c8d1135e1275f33d1f4",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "woodRed",
+        "MaterialInterface": "7b7555b3495e2b1924301147fbc9834f"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        1.018804,
+        32.456102
+      ],
+      "BoxExtent": [
+        46.955158,
+        35.481196,
+        34.956102
+      ],
+      "SphereRadius": 68.451671
+    },
+    "NumTriangles": 688,
+    "NumVertices": 1440,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            37.5
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 90,
+          "Y": 60,
+          "Z": 75
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Chest.glb"
+}

@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "66bbd26cd3c49fa4342d30fcf96c4a83",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 128,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_BannerMoor.png"
+}

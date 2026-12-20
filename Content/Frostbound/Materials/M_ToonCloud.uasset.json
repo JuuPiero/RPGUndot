@@ -1,0 +1,148 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "98a9ef401e6996e1a0789d55eccaa379",
+  "Properties": {
+    "BlendMode": "BLEND_Translucent",
+    "ShadingModel": "MSM_Unlit",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "8ffc83680c60b99d9abe346c94a4e07c",
+        "Texture": "7461ff7a88987b5a75dc081f852aacb8",
+        "ParameterName": "Clouds",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "563d294567b67fd866bec3f6cc5e75e4"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "0fa004a12206cfff927f51bc262c0384",
+        "ParameterName": "Color",
+        "Group": "Toon"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "8d55abb2cad468f1885537ec9582373a",
+        "ParameterName": "Brightness",
+        "Group": "Toon",
+        "DefaultValue": 1.5
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "66247e881d024a7261b49d2695750d26",
+        "Code": "return Texture2DSample(Tex, TexSampler, UV).rgb * Color.rgb * Brightness;",
+        "Description": "Painted cloud",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Color"
+          },
+          {
+            "InputName": "Brightness"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "946cdb03a512fe8f5bdd4aa886ad8b62"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "6845e02ebce9b2733159301d75f0e30c",
+        "Code": "return Texture2DSample(Tex, TexSampler, UV).a * smoothstep(0.0, 26000.0, WP.z);",
+        "OutputType": "CMOT_Float1",
+        "Description": "Alpha",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "WP"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "8ffc83680c60b99d9abe346c94a4e07c",
+        "OutputIndex": 0,
+        "InputExpression": "66247e881d024a7261b49d2695750d26",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "563d294567b67fd866bec3f6cc5e75e4",
+        "OutputIndex": 0,
+        "InputExpression": "66247e881d024a7261b49d2695750d26",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "0fa004a12206cfff927f51bc262c0384",
+        "OutputIndex": 0,
+        "InputExpression": "66247e881d024a7261b49d2695750d26",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "8d55abb2cad468f1885537ec9582373a",
+        "OutputIndex": 0,
+        "InputExpression": "66247e881d024a7261b49d2695750d26",
+        "InputName": "Brightness"
+      },
+      {
+        "OutputExpression": "66247e881d024a7261b49d2695750d26",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "8ffc83680c60b99d9abe346c94a4e07c",
+        "OutputIndex": 0,
+        "InputExpression": "6845e02ebce9b2733159301d75f0e30c",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "563d294567b67fd866bec3f6cc5e75e4",
+        "OutputIndex": 0,
+        "InputExpression": "6845e02ebce9b2733159301d75f0e30c",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "946cdb03a512fe8f5bdd4aa886ad8b62",
+        "OutputIndex": 0,
+        "InputExpression": "6845e02ebce9b2733159301d75f0e30c",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "6845e02ebce9b2733159301d75f0e30c",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Opacity"
+      }
+    ]
+  }
+}

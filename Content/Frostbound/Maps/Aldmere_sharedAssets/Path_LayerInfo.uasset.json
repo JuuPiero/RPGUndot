@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "LandscapeLayerInfoObject",
+  "Guid": "1bc8d3a234e3d21729b701046b0a6fa6",
+  "Properties": {
+    "LayerName": "Path",
+    "LayerUsageDebugColor": [
+      0.3,
+      0.4,
+      0.6,
+      1
+    ]
+  }
+}

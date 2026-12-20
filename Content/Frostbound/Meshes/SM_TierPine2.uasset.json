@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "7f173798609ba17b42405ae466579df6",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "2434e0985390e742f179b6d204b656be"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "e0a69ae4a304c1af3848dc69cc760e87"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        711.363636
+      ],
+      "BoxExtent": [
+        435.733768,
+        463.183057,
+        761.363636
+      ],
+      "SphereRadius": 992.006577
+    },
+    "NumTriangles": 958,
+    "NumVertices": 675,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_TierPine2.glb"
+}

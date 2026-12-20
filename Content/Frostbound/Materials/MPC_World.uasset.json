@@ -1,0 +1,51 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialParameterCollection",
+  "Guid": "de8537f2e94a4e6a577d59d41c80c8a8",
+  "Properties": {
+    "ScalarParameters": [
+      {
+        "ParameterName": "Night",
+        "Id": "d18cb68ea318399f5d7caa64e677d2ce",
+        "DefaultValue": 0
+      },
+      {
+        "ParameterName": "Wet",
+        "Id": "dbabea086ba7a732ad9f136afb0cbb79",
+        "DefaultValue": 0
+      },
+      {
+        "ParameterName": "SnowCover",
+        "Id": "21a5455d594b858e3a9de11f422e875f",
+        "DefaultValue": 0
+      },
+      {
+        "ParameterName": "Wind",
+        "Id": "93adb88cdcc5203651be8323eb1e63db",
+        "DefaultValue": 0.3
+      }
+    ],
+    "VectorParameters": [
+      {
+        "ParameterName": "SunDirection",
+        "Id": "62adcdc363def669dc30b3159390a54b",
+        "DefaultValue": [
+          0.698328,
+          0.25417,
+          0.669131,
+          0
+        ]
+      },
+      {
+        "ParameterName": "SunColor",
+        "Id": "4951e0b5876f9b4cfc5ec4e0f4f3db44",
+        "DefaultValue": [
+          1,
+          0.827571,
+          0.603827,
+          1
+        ]
+      }
+    ]
+  }
+}

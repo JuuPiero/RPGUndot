@@ -1,0 +1,65 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "experimentalDecorators": true,
+    "useDefineForClassFields": true,
+    "skipLibCheck": true,
+    "types": [],
+    "paths": {
+      "@undot/core": [
+        "../Undot/packages/core/src/index.ts"
+      ],
+      "@undot/runtime": [
+        "../Undot/packages/runtime/src/index.ts"
+      ],
+      "@undot/physics": [
+        "../Undot/packages/physics/src/index.ts"
+      ],
+      "@undot/physics-builtin": [
+        "../Undot/packages/physics-builtin/src/index.ts"
+      ],
+      "@undot/navigation": [
+        "../Undot/packages/navigation/src/index.ts"
+      ],
+      "@undot/net": [
+        "../Undot/packages/net/src/index.ts"
+      ],
+      "@undot/render-playcanvas": [
+        "../Undot/packages/render-playcanvas/src/index.ts"
+      ],
+      "@undot/editor": [
+        "../Undot/packages/editor/src/api.ts"
+      ],
+      "@undot/build": [
+        "../Undot/packages/runtime/vite/buildApi.ts"
+      ],
+      "@undot/plugins/*": [
+        "../Undot/plugins/*"
+      ],
+      "*": [
+        "./node_modules/@types/*",
+        "./node_modules/*",
+        "../Undot/node_modules/@types/*",
+        "../Undot/node_modules/*"
+      ]
+    }
+  },
+  "files": [
+    "../Undot/node_modules/vite/client.d.ts",
+    "../Undot/packages/runtime/src/virtual.d.ts"
+  ],
+  "include": [
+    "Source",
+    "Plugins"
+  ]
+}

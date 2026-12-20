@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "1f83ada40b798aa9738cba6a32276a15",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "cd26e831681ea6a48786acbcbb7dee66"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        -200,
+        75
+      ],
+      "BoxExtent": [
+        300,
+        200,
+        75
+      ],
+      "SphereRadius": 368.272997
+    },
+    "NumTriangles": 60,
+    "NumVertices": 120,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_RuinSteps.glb"
+}

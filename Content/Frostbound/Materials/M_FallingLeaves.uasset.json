@@ -1,0 +1,313 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "bcf57a4dcce29489f7084eac1fd27388",
+  "Properties": {
+    "BlendMode": "BLEND_Masked",
+    "TwoSided": true,
+    "OpacityMaskClipValue": 0.4,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "4ccd6bdb138ad451c2d52882134896b8",
+        "Texture": "fedd328b5a020eb764c195f0e74aeaa7",
+        "ParameterName": "Leaf",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "1132d20011887c6ba09539b0bd9b3328"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "da050d5a945dcc8da53563c7fde70857",
+        "CoordinateIndex": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "59bae27dee99265d2a0ef9ddaebc1aae",
+        "ParameterName": "TintA",
+        "Group": "Leaves",
+        "DefaultValue": [
+          0.890005,
+          0.477,
+          0.033105,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "3b92f93c07e55e09f5fb38c5f64fc153",
+        "ParameterName": "TintB",
+        "Group": "Leaves",
+        "DefaultValue": [
+          0.603827,
+          0.073239,
+          0.010023,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "742849c122c416cb6e6672f359b444bb",
+        "Code": "return Texture2DSample(Tex, TexSampler, UV).rgb * lerp(TintA.rgb, TintB.rgb, frac(Leaf.x * 7.3));",
+        "Description": "Colour per leaf",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Leaf"
+          },
+          {
+            "InputName": "TintA"
+          },
+          {
+            "InputName": "TintB"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "41e922e291053684d612d75efb0db3a7"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "943460781e2375973d209b1135603428",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunDirection",
+        "ParameterId": "62adcdc363def669dc30b3159390a54b"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "b93da3f8bf426436da56ddca27aa21f7",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunColor",
+        "ParameterId": "4951e0b5876f9b4cfc5ec4e0f4f3db44"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "5291b33465805ffa4c4d89daded1aa35",
+        "ParameterName": "Translucency",
+        "Group": "Sun",
+        "DefaultValue": 1.2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "e7cf3baa31b9ea7d3d515f28b236b2ad",
+        "Code": "float s = saturate(dot(-Cam, Sun.xyz));\nreturn Base * SunColor.rgb * (pow(s, 4.0) * 0.8 + 0.2 * s) * Amount;",
+        "Description": "Light through the leaves",
+        "Inputs": [
+          {
+            "InputName": "Base"
+          },
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "Sun"
+          },
+          {
+            "InputName": "SunColor"
+          },
+          {
+            "InputName": "Amount"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "3c9f200cdcdd8f90713ad5cfd74e6196",
+        "Code": "return Texture2DSample(Tex, TexSampler, UV).a;",
+        "OutputType": "CMOT_Float1",
+        "Description": "Mask",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "2efa1a3f1da42451e010a6c38b27f594"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "07ff48422e73334e8fdf00fe9419776c",
+        "ParameterName": "Height",
+        "Group": "Leaves",
+        "DefaultValue": 1400
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": 290,
+        "MaterialExpressionGuid": "ecfe9efbca4dcb20581543ed49f47c1b",
+        "Code": "float z = frac(Leaf.x - Time * (55.0 + 70.0 * Leaf.y) / Height);\nfloat a = Time * (1.1 + Leaf.y) + Leaf.x * 40.0;\nreturn float3(sin(a) * 60.0 - z * 250.0, cos(a * 0.7) * 50.0, (z - Leaf.x) * Height);",
+        "Description": "Fall",
+        "Inputs": [
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "Leaf"
+          },
+          {
+            "InputName": "Height"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "4ccd6bdb138ad451c2d52882134896b8",
+        "OutputIndex": 0,
+        "InputExpression": "742849c122c416cb6e6672f359b444bb",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "1132d20011887c6ba09539b0bd9b3328",
+        "OutputIndex": 0,
+        "InputExpression": "742849c122c416cb6e6672f359b444bb",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "da050d5a945dcc8da53563c7fde70857",
+        "OutputIndex": 0,
+        "InputExpression": "742849c122c416cb6e6672f359b444bb",
+        "InputName": "Leaf"
+      },
+      {
+        "OutputExpression": "59bae27dee99265d2a0ef9ddaebc1aae",
+        "OutputIndex": 0,
+        "InputExpression": "742849c122c416cb6e6672f359b444bb",
+        "InputName": "TintA"
+      },
+      {
+        "OutputExpression": "3b92f93c07e55e09f5fb38c5f64fc153",
+        "OutputIndex": 0,
+        "InputExpression": "742849c122c416cb6e6672f359b444bb",
+        "InputName": "TintB"
+      },
+      {
+        "OutputExpression": "742849c122c416cb6e6672f359b444bb",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "742849c122c416cb6e6672f359b444bb",
+        "OutputIndex": 0,
+        "InputExpression": "e7cf3baa31b9ea7d3d515f28b236b2ad",
+        "InputName": "Base"
+      },
+      {
+        "OutputExpression": "41e922e291053684d612d75efb0db3a7",
+        "OutputIndex": 0,
+        "InputExpression": "e7cf3baa31b9ea7d3d515f28b236b2ad",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "943460781e2375973d209b1135603428",
+        "OutputIndex": 0,
+        "InputExpression": "e7cf3baa31b9ea7d3d515f28b236b2ad",
+        "InputName": "Sun"
+      },
+      {
+        "OutputExpression": "b93da3f8bf426436da56ddca27aa21f7",
+        "OutputIndex": 0,
+        "InputExpression": "e7cf3baa31b9ea7d3d515f28b236b2ad",
+        "InputName": "SunColor"
+      },
+      {
+        "OutputExpression": "5291b33465805ffa4c4d89daded1aa35",
+        "OutputIndex": 0,
+        "InputExpression": "e7cf3baa31b9ea7d3d515f28b236b2ad",
+        "InputName": "Amount"
+      },
+      {
+        "OutputExpression": "e7cf3baa31b9ea7d3d515f28b236b2ad",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "4ccd6bdb138ad451c2d52882134896b8",
+        "OutputIndex": 0,
+        "InputExpression": "3c9f200cdcdd8f90713ad5cfd74e6196",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "1132d20011887c6ba09539b0bd9b3328",
+        "OutputIndex": 0,
+        "InputExpression": "3c9f200cdcdd8f90713ad5cfd74e6196",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "3c9f200cdcdd8f90713ad5cfd74e6196",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "OpacityMask"
+      },
+      {
+        "OutputExpression": "2efa1a3f1da42451e010a6c38b27f594",
+        "OutputIndex": 0,
+        "InputExpression": "ecfe9efbca4dcb20581543ed49f47c1b",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "da050d5a945dcc8da53563c7fde70857",
+        "OutputIndex": 0,
+        "InputExpression": "ecfe9efbca4dcb20581543ed49f47c1b",
+        "InputName": "Leaf"
+      },
+      {
+        "OutputExpression": "07ff48422e73334e8fdf00fe9419776c",
+        "OutputIndex": 0,
+        "InputExpression": "ecfe9efbca4dcb20581543ed49f47c1b",
+        "InputName": "Height"
+      },
+      {
+        "OutputExpression": "ecfe9efbca4dcb20581543ed49f47c1b",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "WorldPositionOffset"
+      }
+    ]
+  }
+}

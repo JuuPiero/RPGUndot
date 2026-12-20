@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "74ac9849f7133444c6c4400367d22261",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "9b002334fccd1b2bba202b4bd571521d"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        11.718562,
+        3.718562,
+        2.75
+      ],
+      "BoxExtent": [
+        64.137736,
+        56.137736,
+        3.75
+      ],
+      "SphereRadius": 85.317976
+    },
+    "NumTriangles": 8,
+    "NumVertices": 8,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_FallenLeaves.glb"
+}

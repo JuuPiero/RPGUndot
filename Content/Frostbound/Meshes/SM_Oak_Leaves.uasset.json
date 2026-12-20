@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "208c30273cf1bde60e349ba5cb72d839",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "7a5355f347e06157aed72f41d1c61f27"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        39.125404,
+        -21.642952,
+        823.499702
+      ],
+      "BoxExtent": [
+        512.895813,
+        580.005587,
+        462.224766
+      ],
+      "SphereRadius": 901.731851
+    },
+    "NumTriangles": 836,
+    "NumVertices": 836,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Oak_Leaves.glb"
+}

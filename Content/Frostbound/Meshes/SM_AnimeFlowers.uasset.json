@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "f17d7da6556559f3fa5e2f565c3fbc1b",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "a7aeaec485a80718137f2b8022d682ac"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        23
+      ],
+      "BoxExtent": [
+        45,
+        38.971143,
+        27
+      ],
+      "SphereRadius": 65.366276
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AnimeFlowers.glb"
+}

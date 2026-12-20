@@ -1,0 +1,50 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "05c1eab6e59c1d366a7464bd83955fb7",
+  "Properties": {
+    "Parent": "99d9dc8d0520a3f2aa0850eba742722a",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Glow",
+        "ParameterValue": 4
+      },
+      {
+        "ParameterName": "DayGlow",
+        "ParameterValue": 0.04
+      },
+      {
+        "ParameterName": "SnowSettles",
+        "ParameterValue": 0
+      },
+      {
+        "ParameterName": "Rim",
+        "ParameterValue": 0.1
+      },
+      {
+        "ParameterName": "Roughness",
+        "ParameterValue": 0.1
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "Color",
+        "ParameterValue": [
+          0.021981,
+          0.046964,
+          0.106539,
+          1
+        ]
+      },
+      {
+        "ParameterName": "GlowColor",
+        "ParameterValue": [
+          1,
+          0.477,
+          0.106539,
+          1
+        ]
+      }
+    ]
+  }
+}

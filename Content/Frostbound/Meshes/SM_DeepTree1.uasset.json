@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "47a9326f683520885d891f68af27298e",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "2434e0985390e742f179b6d204b656be"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "f4f8a6aa61463e5f8b5961381b6a8943"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -24.051539,
+        56.766107,
+        608.740146
+      ],
+      "BoxExtent": [
+        567.241845,
+        623.27278,
+        658.740146
+      ],
+      "SphereRadius": 1069.659221
+    },
+    "NumTriangles": 1680,
+    "NumVertices": 1188,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_DeepTree1.glb"
+}

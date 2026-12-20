@@ -1,0 +1,189 @@
+{
+  "FileVersion": 1,
+  "Class": "NiagaraSystem",
+  "Guid": "1e134d2929f5ab3e6439e78d33020eeb",
+  "Properties": {
+    "NiagaraVersion": 1,
+    "Emitters": [
+      {
+        "$class": "/Script/Engine.NiagaraEmitter",
+        "EmitterGuid": "acfa1fb9b3f626a73be6e805e531da03",
+        "EmitterName": "Flames",
+        "EmitterUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleEmitterState",
+            "ModuleGuid": "53bbd368c796e9aa0e4489b553fd3cc8"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSpawnRate",
+            "ModuleGuid": "856a1cdcc6ebf4f5fbf77a68dbc83848",
+            "SpawnRate": 45
+          }
+        ],
+        "ParticleSpawnModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleInitializeParticle",
+            "ModuleGuid": "a79d4c7be5fda9cdb0d5957ecf5201f0",
+            "LifetimeMin": 0.7,
+            "LifetimeMax": 1.2,
+            "UniformSpriteSizeMin": 30,
+            "UniformSpriteSizeMax": 45
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleShapeLocation",
+            "ModuleGuid": "c857c338ac876dc71f114714f5071fad",
+            "ShapePrimitive": "Cylinder",
+            "CylinderHeight": 5,
+            "CylinderRadius": 18
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleAddVelocity",
+            "ModuleGuid": "6bafffb5b9c7b1defec434e1c92a882d",
+            "Velocity": [
+              0,
+              0,
+              110
+            ],
+            "VelocityRandomness": [
+              12,
+              12,
+              30
+            ]
+          }
+        ],
+        "ParticleUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleParticleState",
+            "ModuleGuid": "52712c48e399c3b00f936c186a308a4f"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleCurlNoiseForce",
+            "ModuleGuid": "cc8dd0ebdea1990a1ac89d9dae2c4f79",
+            "NoiseStrength": 60,
+            "NoiseFrequency": 80,
+            "PanNoiseField": [
+              0,
+              0,
+              -60
+            ]
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleDrag",
+            "ModuleGuid": "0df6ed37c45114e563c46a98d325eb2f",
+            "Drag": 0.6
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleColor",
+            "ModuleGuid": "e870c49ced06a15719a147ad13e2f183",
+            "ColorCurve": {
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": [
+                    2.4,
+                    1,
+                    0.25,
+                    1
+                  ]
+                },
+                {
+                  "Time": 0.45,
+                  "Color": [
+                    1.5,
+                    0.35,
+                    0.06,
+                    1
+                  ]
+                },
+                {
+                  "Time": 1,
+                  "Color": [
+                    0.15,
+                    0.04,
+                    0.02,
+                    1
+                  ]
+                }
+              ],
+              "Alpha": {
+                "Keys": [
+                  {
+                    "Time": 0,
+                    "Value": 0,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 0.12,
+                    "Value": 1,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 0.6,
+                    "Value": 0.7,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 1,
+                    "Value": 0,
+                    "InterpMode": "RCIM_Linear"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleScaleSpriteSize",
+            "ModuleGuid": "e211c755988860ed8aef484518c43408",
+            "ScaleCurve": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0.5,
+                  "InterpMode": "RCIM_Cubic"
+                },
+                {
+                  "Time": 0.35,
+                  "Value": 1,
+                  "InterpMode": "RCIM_Cubic"
+                },
+                {
+                  "Time": 1,
+                  "Value": 0.35,
+                  "InterpMode": "RCIM_Cubic"
+                }
+              ]
+            }
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSpriteRotationRate",
+            "ModuleGuid": "2eb1c2546e93e9b7ec6f18898a357217",
+            "RotationRateMode": "Random",
+            "RotationRate": 40,
+            "RotationRateMax": -40
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSubUVAnimation",
+            "ModuleGuid": "01c4891411adac3ecdc21859a5438d31"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSolveForcesAndVelocity",
+            "ModuleGuid": "fd690d02fc3f48b5c1156584c0f882e9"
+          }
+        ],
+        "Renderers": [
+          {
+            "$class": "/Script/Engine.NiagaraSpriteRendererProperties",
+            "RendererGuid": "3b13635b8588c5f0b5cbd06019165dd7",
+            "Material": "e88d7190321f110e6c44ed604cdf53f7",
+            "SubImageSize": [
+              4,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "WarmupTime": 1,
+    "ThumbnailTime": 1.2
+  }
+}

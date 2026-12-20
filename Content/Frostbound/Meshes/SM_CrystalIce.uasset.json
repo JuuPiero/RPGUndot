@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "6cfef461acdccb20c0639e24930b67e6",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "crystal",
+        "MaterialInterface": "d9b1c4f210e88411d39432ed2b2fbffc"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -6.295056,
+        -37.048256,
+        113.70342
+      ],
+      "BoxExtent": [
+        77.892068,
+        91.534577,
+        141.976647
+      ],
+      "SphereRadius": 186.019143
+    },
+    "NumTriangles": 204,
+    "NumVertices": 432,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_CrystalIce.glb"
+}

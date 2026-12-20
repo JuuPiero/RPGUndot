@@ -1,0 +1,11 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "9f7d1a6c5b02b59c38f44957f0cb478d",
+  "Properties": {
+    "SRGB": false,
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_AnimePaint.png"
+}

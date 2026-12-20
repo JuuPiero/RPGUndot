@@ -1,0 +1,28 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "25eec78323afc083129e900b9c8ef33e",
+  "Properties": {
+    "Parent": "0c9b26442b4dbd5b731e0668475308d6",
+    "VectorParameterValues": [
+      {
+        "ParameterName": "HotColor",
+        "ParameterValue": [
+          0.692071,
+          0.890005,
+          1,
+          1
+        ]
+      },
+      {
+        "ParameterName": "CoolColor",
+        "ParameterValue": [
+          0.050876,
+          0.263273,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

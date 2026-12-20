@@ -1,0 +1,75 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "6106e95ea876227dc64e37be3d9a63a1",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stoneLight",
+        "MaterialInterface": "ed8a1511c6a8d9d705e229bec4402169"
+      },
+      {
+        "MaterialSlotName": "moss",
+        "MaterialInterface": "02d08ea3972d336902619f5c59d831c2"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        50.559607,
+        -7.684617,
+        405.366978
+      ],
+      "BoxExtent": [
+        369.198147,
+        131.985132,
+        465.366978
+      ],
+      "SphereRadius": 608.517683
+    },
+    "NumTriangles": 776,
+    "NumVertices": 1440,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            -240,
+            0,
+            275
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 160,
+          "Y": 120,
+          "Z": 550
+        },
+        {
+          "Center": [
+            240,
+            0,
+            225
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 160,
+          "Y": 120,
+          "Z": 450
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_RuinArch1.glb"
+}

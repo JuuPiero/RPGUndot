@@ -1,0 +1,178 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "810d47ca6d6ccb1fa2b3e29364432374",
+  "Properties": {
+    "ShadingModel": "MSM_Unlit",
+    "TwoSided": true,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "9d8a9e1b759a80234ba1839338390372"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "bf5aa1fd7b2f9888c523ddde25bdb4bb",
+        "ParameterName": "SunDirection",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.698328,
+          0.25417,
+          0.669131,
+          0
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "cc817062fa08f1b868e731636b446de1",
+        "ParameterName": "HorizonColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.538236,
+          0.827571,
+          0.955105,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "c8defe7dd957dcc80c944920c248755e",
+        "ParameterName": "MiddleColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.147319,
+          0.507079,
+          0.890005,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "bc32a6109384488f3116fa14f88d726a",
+        "ParameterName": "ZenithColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          0.015325,
+          0.170645,
+          0.638283,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "64be2df1e7ee7755b104b36c457ae334",
+        "ParameterName": "SunColor",
+        "Group": "Toon",
+        "DefaultValue": [
+          1,
+          0.848088,
+          0.477,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "7de2e11de2e50b824b8e49a1145850e3",
+        "ParameterName": "Brightness",
+        "Group": "Toon",
+        "DefaultValue": 1.55
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "92ca765b53871b6dfb6e81b641a31636",
+        "Code": "float h = saturate(-Cam.z);\nfloat3 c = lerp(Horizon.rgb, Middle.rgb, smoothstep(-0.02, 0.3, h));\nc = lerp(c, Zenith.rgb, smoothstep(0.12, 0.8, h));\nfloat s = saturate(dot(-Cam, Sun.xyz));\nc += SunColor.rgb * (pow(s, 6.0) * 0.12 + pow(s, 60.0) * 0.25 + smoothstep(0.9988, 0.9991, s) * 3.0);\nreturn c * Brightness;",
+        "Description": "Sky gradient",
+        "Inputs": [
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "Sun"
+          },
+          {
+            "InputName": "Horizon"
+          },
+          {
+            "InputName": "Middle"
+          },
+          {
+            "InputName": "Zenith"
+          },
+          {
+            "InputName": "SunColor"
+          },
+          {
+            "InputName": "Brightness"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "9d8a9e1b759a80234ba1839338390372",
+        "OutputIndex": 0,
+        "InputExpression": "92ca765b53871b6dfb6e81b641a31636",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "bf5aa1fd7b2f9888c523ddde25bdb4bb",
+        "OutputIndex": 0,
+        "InputExpression": "92ca765b53871b6dfb6e81b641a31636",
+        "InputName": "Sun"
+      },
+      {
+        "OutputExpression": "cc817062fa08f1b868e731636b446de1",
+        "OutputIndex": 0,
+        "InputExpression": "92ca765b53871b6dfb6e81b641a31636",
+        "InputName": "Horizon"
+      },
+      {
+        "OutputExpression": "c8defe7dd957dcc80c944920c248755e",
+        "OutputIndex": 0,
+        "InputExpression": "92ca765b53871b6dfb6e81b641a31636",
+        "InputName": "Middle"
+      },
+      {
+        "OutputExpression": "bc32a6109384488f3116fa14f88d726a",
+        "OutputIndex": 0,
+        "InputExpression": "92ca765b53871b6dfb6e81b641a31636",
+        "InputName": "Zenith"
+      },
+      {
+        "OutputExpression": "64be2df1e7ee7755b104b36c457ae334",
+        "OutputIndex": 0,
+        "InputExpression": "92ca765b53871b6dfb6e81b641a31636",
+        "InputName": "SunColor"
+      },
+      {
+        "OutputExpression": "7de2e11de2e50b824b8e49a1145850e3",
+        "OutputIndex": 0,
+        "InputExpression": "92ca765b53871b6dfb6e81b641a31636",
+        "InputName": "Brightness"
+      },
+      {
+        "OutputExpression": "92ca765b53871b6dfb6e81b641a31636",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "e91d4bd730a2894fdedbe8bd76836e6d",
+  "Properties": {
+    "ShadingModel": "MSM_Toon",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "1dafe976332ead04a3128eba6a97592a",
+        "Texture": "7ec0edd874dff874713a8a827f92cdb7",
+        "ParameterName": "Texture",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "b09d48c2a5a6a51ec210884db484050f",
+        "ParameterName": "Color",
+        "Group": "Toon"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVertexNormalWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "5a7d76a572abcb124fa00d4ba28236f5"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "7cc5dba7a09c3254c9cc0342fbe14188"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "6698ea77ebd2f8d226606810c1df808e"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "0c361e4c659b5f99f3b0f53ee9f319fa",
+        "Texture": "4bae43327e5dc8ad3cf5f4b539aa1fe2",
+        "ParameterName": "PaintNoise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "7016121081334224601b27e2c63fa580",
+        "ParameterName": "PaintScale",
+        "Group": "Toon",
+        "DefaultValue": 0.35
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "6185214b872a6beb015af04dface4c4d",
+        "ParameterName": "PaintAmount",
+        "Group": "Toon",
+        "DefaultValue": 0.05
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "0452fa8ee0066a20bb3f52ae0d682126",
+        "Code": "float3 c = Texture2DSample(Tex, TexSampler, UV).rgb * Color.rgb;\n\nfloat3 w = pow(abs(N), float3(6.0, 6.0, 6.0)); w /= (w.x + w.y + w.z);\nfloat3 q = WP * (PaintScale * 0.01);\nfloat n = Texture2DSample(Paint, PaintSampler, q.yz).r * w.x + Texture2DSample(Paint, PaintSampler, q.xz).r * w.y + Texture2DSample(Paint, PaintSampler, q.xy).r * w.z;\nc *= 1.0 + (n - 0.5) * 2.0 * PaintAmount;\nreturn c;",
+        "Description": "Texture x colour + paint",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "Color"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Paint"
+          },
+          {
+            "InputName": "PaintScale"
+          },
+          {
+            "InputName": "PaintAmount"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "239fdcd98cb9eac3e986a322e66e9fd7"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "25e34b296d237fd37ff00d5b9f116324",
+        "ParameterName": "SunDirection",
+        "Group": "Rim",
+        "DefaultValue": [
+          0.698328,
+          0.25417,
+          0.669131,
+          0
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "137cef84ef9a26221059c6e8e6b9c67b",
+        "ParameterName": "RimColor",
+        "Group": "Rim",
+        "DefaultValue": [
+          1,
+          0.890005,
+          0.603827,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "722812038859f40b9ad1057503639690",
+        "ParameterName": "Rim",
+        "Group": "Rim",
+        "DefaultValue": 0.2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "a18f48b9a861e6f87b85df2792fdf742",
+        "Code": "float rim = pow(1.0 - saturate(dot(Cam, N)), 3.0) * saturate(dot(N, Sun.xyz));\nreturn Base * RimColor.rgb * (rim * Rim);",
+        "Description": "Sunlit rim",
+        "Inputs": [
+          {
+            "InputName": "Base"
+          },
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "N"
+          },
+          {
+            "InputName": "Sun"
+          },
+          {
+            "InputName": "RimColor"
+          },
+          {
+            "InputName": "Rim"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "1dafe976332ead04a3128eba6a97592a",
+        "OutputIndex": 0,
+        "InputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "b09d48c2a5a6a51ec210884db484050f",
+        "OutputIndex": 0,
+        "InputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "5a7d76a572abcb124fa00d4ba28236f5",
+        "OutputIndex": 0,
+        "InputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "7cc5dba7a09c3254c9cc0342fbe14188",
+        "OutputIndex": 0,
+        "InputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "6698ea77ebd2f8d226606810c1df808e",
+        "OutputIndex": 0,
+        "InputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "0c361e4c659b5f99f3b0f53ee9f319fa",
+        "OutputIndex": 0,
+        "InputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "InputName": "Paint"
+      },
+      {
+        "OutputExpression": "7016121081334224601b27e2c63fa580",
+        "OutputIndex": 0,
+        "InputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "InputName": "PaintScale"
+      },
+      {
+        "OutputExpression": "6185214b872a6beb015af04dface4c4d",
+        "OutputIndex": 0,
+        "InputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "InputName": "PaintAmount"
+      },
+      {
+        "OutputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "0452fa8ee0066a20bb3f52ae0d682126",
+        "OutputIndex": 0,
+        "InputExpression": "a18f48b9a861e6f87b85df2792fdf742",
+        "InputName": "Base"
+      },
+      {
+        "OutputExpression": "239fdcd98cb9eac3e986a322e66e9fd7",
+        "OutputIndex": 0,
+        "InputExpression": "a18f48b9a861e6f87b85df2792fdf742",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "5a7d76a572abcb124fa00d4ba28236f5",
+        "OutputIndex": 0,
+        "InputExpression": "a18f48b9a861e6f87b85df2792fdf742",
+        "InputName": "N"
+      },
+      {
+        "OutputExpression": "25e34b296d237fd37ff00d5b9f116324",
+        "OutputIndex": 0,
+        "InputExpression": "a18f48b9a861e6f87b85df2792fdf742",
+        "InputName": "Sun"
+      },
+      {
+        "OutputExpression": "137cef84ef9a26221059c6e8e6b9c67b",
+        "OutputIndex": 0,
+        "InputExpression": "a18f48b9a861e6f87b85df2792fdf742",
+        "InputName": "RimColor"
+      },
+      {
+        "OutputExpression": "722812038859f40b9ad1057503639690",
+        "OutputIndex": 0,
+        "InputExpression": "a18f48b9a861e6f87b85df2792fdf742",
+        "InputName": "Rim"
+      },
+      {
+        "OutputExpression": "a18f48b9a861e6f87b85df2792fdf742",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

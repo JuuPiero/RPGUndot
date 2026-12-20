@@ -1,0 +1,80 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "f633ff1b58ab3008147838d5a29d0e06",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "clothBlue",
+        "MaterialInterface": "1a2f3e89e01d927c9e438d83a07a84a1"
+      },
+      {
+        "MaterialSlotName": "clothCream",
+        "MaterialInterface": "b67dc428e000778ce165b67315084b0e"
+      },
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "fruitGreen",
+        "MaterialInterface": "240f047a4a3b6fb8d2c5b323b1f3c125"
+      },
+      {
+        "MaterialSlotName": "fruitRed",
+        "MaterialInterface": "1da96eb637c3abb3ed408cfb0b703695"
+      },
+      {
+        "MaterialSlotName": "fruitOrange",
+        "MaterialInterface": "2a65914219e90a7a92af4cc818ba377b"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        15.25,
+        144.7
+      ],
+      "BoxExtent": [
+        185,
+        125.75,
+        150.3
+      ],
+      "SphereRadius": 269.496109
+    },
+    "NumTriangles": 3080,
+    "NumVertices": 3424,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            75,
+            50
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 340,
+          "Y": 200,
+          "Z": 100
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_MarketBlue.glb"
+}

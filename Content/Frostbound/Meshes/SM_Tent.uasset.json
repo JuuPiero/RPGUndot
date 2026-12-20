@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "c45e5a6e264c92fc30ce937282c0f6af",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "clothRed",
+        "MaterialInterface": "f3125f6ceaf19e5cd98e1148f68b5b2b"
+      },
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        85.540668
+      ],
+      "BoxExtent": [
+        174,
+        137.591719,
+        89.459332
+      ],
+      "SphereRadius": 239.187068
+    },
+    "NumTriangles": 176,
+    "NumVertices": 384,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            90
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 320,
+          "Y": 260,
+          "Z": 180
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Tent.glb"
+}

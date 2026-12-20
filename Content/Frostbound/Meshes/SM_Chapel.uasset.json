@@ -1,0 +1,99 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "110f1ab71627034153674bf221e96c71",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "trim",
+        "MaterialInterface": "669923b6a8ce6d9a8f42a1c3db1eb81b"
+      },
+      {
+        "MaterialSlotName": "stained",
+        "MaterialInterface": "ff22b8477a5c2e6f3ec313da545be913"
+      },
+      {
+        "MaterialSlotName": "roofSlate",
+        "MaterialInterface": "00378ed256c09274f2153b9fbe85e843"
+      },
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "dark",
+        "MaterialInterface": "3f2cdef45f2dcd270a2db58fdca75de4"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        -149.887002,
+        932.955695
+      ],
+      "BoxExtent": [
+        385.616496,
+        808.387002,
+        1056.455695
+      ],
+      "SphereRadius": 1385.022838
+    },
+    "NumTriangles": 12760,
+    "NumVertices": 26822,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            450
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 700,
+          "Y": 1150,
+          "Z": 900
+        },
+        {
+          "Center": [
+            0,
+            -670,
+            650
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 340,
+          "Y": 340,
+          "Z": 1300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Chapel.glb"
+}

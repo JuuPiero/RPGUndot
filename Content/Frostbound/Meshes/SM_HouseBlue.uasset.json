@@ -1,0 +1,112 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "3553b1e0819fd8057bfafe204b810e3a",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "plaster",
+        "MaterialInterface": "50ac5d58420d8ca67219340f77279c67"
+      },
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "trim",
+        "MaterialInterface": "669923b6a8ce6d9a8f42a1c3db1eb81b"
+      },
+      {
+        "MaterialSlotName": "glass",
+        "MaterialInterface": "05c1eab6e59c1d366a7464bd83955fb7"
+      },
+      {
+        "MaterialSlotName": "shutterRed",
+        "MaterialInterface": "38514dd9b1814241bee46c1620b0207f"
+      },
+      {
+        "MaterialSlotName": "leaf",
+        "MaterialInterface": "ae692d39d4250b90bfc9c8fab3514ce5"
+      },
+      {
+        "MaterialSlotName": "flowerPink",
+        "MaterialInterface": "9d2533c58626240394884c27328ce562"
+      },
+      {
+        "MaterialSlotName": "flowerRed",
+        "MaterialInterface": "3ce016953935a795226f93dab691fdfa"
+      },
+      {
+        "MaterialSlotName": "timber",
+        "MaterialInterface": "448b6aae18bc4f84b7cf96e00c19ba1f"
+      },
+      {
+        "MaterialSlotName": "flowerYellow",
+        "MaterialInterface": "197a83559ffc2f7b1537e0ca9bc72743"
+      },
+      {
+        "MaterialSlotName": "roofBlue",
+        "MaterialInterface": "08a27a575381fc273fc5ad1e0688ec73"
+      },
+      {
+        "MaterialSlotName": "darkstone",
+        "MaterialInterface": "1fffc8b8e94d2f602e14e5a674b8a225"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -53.073043,
+        48.073284,
+        545.683987
+      ],
+      "BoxExtent": [
+        473.573043,
+        408.572803,
+        669.183987
+      ],
+      "SphereRadius": 915.975093
+    },
+    "NumTriangles": 24108,
+    "NumVertices": 45596,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            350
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 720,
+          "Y": 580,
+          "Z": 700
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_HouseBlue.glb"
+}

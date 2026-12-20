@@ -1,0 +1,221 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "ac170ad231a9e31a7ef03741300e9e79",
+  "Properties": {
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -700,
+        "MaterialExpressionEditorY": -200,
+        "MaterialExpressionGuid": "58fdd43b46944f2dfa40b5d2e47ad1c3",
+        "ParameterName": "BaseColor",
+        "Group": "Surface",
+        "SortPriority": 0,
+        "DefaultValue": [
+          0.6,
+          0.6,
+          0.6,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionComment",
+        "MaterialExpressionEditorX": -1200,
+        "MaterialExpressionEditorY": -20,
+        "MaterialExpressionGuid": "995edf19433283bbb0a46574d75acab7",
+        "Text": "Optional texture (static switch UseTexture)",
+        "SizeX": 820,
+        "SizeY": 340,
+        "CommentColor": [
+          0.2,
+          0.45,
+          1,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1160,
+        "MaterialExpressionEditorY": 30,
+        "MaterialExpressionGuid": "013829661fbecc3fdc894084ce659cd1"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1160,
+        "MaterialExpressionEditorY": 190,
+        "MaterialExpressionGuid": "7205d21b6937e71344c4940287341f73",
+        "ParameterName": "Tiling",
+        "Group": "Texture",
+        "SortPriority": 1,
+        "DefaultValue": 1,
+        "SliderMax": 16
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -960,
+        "MaterialExpressionEditorY": 110,
+        "MaterialExpressionGuid": "7366e329d4e8a20d99ec55f5d4e38d09"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureSampleParameter2D",
+        "MaterialExpressionEditorX": -760,
+        "MaterialExpressionEditorY": 30,
+        "MaterialExpressionGuid": "661d9abcfa4bd7f6790eb55ba8750826",
+        "Texture": "/Engine/EngineMaterials/T_WorldGrid",
+        "ParameterName": "BaseTexture",
+        "Group": "Texture",
+        "SortPriority": 0
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -460,
+        "MaterialExpressionEditorY": 20,
+        "MaterialExpressionGuid": "a55e683fb7828a7b784c1b99d2723e04"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionStaticSwitchParameter",
+        "MaterialExpressionEditorX": -260,
+        "MaterialExpressionEditorY": -100,
+        "MaterialExpressionGuid": "555a4ab45277b330b0aab12b6d4a6d2f",
+        "ParameterName": "UseTexture",
+        "Group": "Texture",
+        "SortPriority": -1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -260,
+        "MaterialExpressionEditorY": 110,
+        "MaterialExpressionGuid": "8e6502f01f1bc28391ce46ffc3f87a27",
+        "ParameterName": "Metallic",
+        "Group": "Surface",
+        "SortPriority": 1,
+        "SliderMax": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -260,
+        "MaterialExpressionEditorY": 210,
+        "MaterialExpressionGuid": "a6f76270c92761cc4cdacfdea0859928",
+        "ParameterName": "Roughness",
+        "Group": "Surface",
+        "SortPriority": 2,
+        "DefaultValue": 0.5,
+        "SliderMax": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -560,
+        "MaterialExpressionEditorY": 340,
+        "MaterialExpressionGuid": "0c0d6cf86ead76ea83fb08159f8e51d7",
+        "ParameterName": "EmissiveColor",
+        "Group": "Emissive",
+        "SortPriority": 0,
+        "DefaultValue": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -560,
+        "MaterialExpressionEditorY": 560,
+        "MaterialExpressionGuid": "ffac84f93ade3c686de6b71e4955e0c4",
+        "ParameterName": "EmissiveStrength",
+        "Group": "Emissive",
+        "SortPriority": 1,
+        "DefaultValue": 1,
+        "SliderMax": 20
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -300,
+        "MaterialExpressionEditorY": 420,
+        "MaterialExpressionGuid": "5ba111210ceae0e20a579cb0075eafa7"
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "013829661fbecc3fdc894084ce659cd1",
+        "OutputIndex": 0,
+        "InputExpression": "7366e329d4e8a20d99ec55f5d4e38d09",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "7205d21b6937e71344c4940287341f73",
+        "OutputIndex": 0,
+        "InputExpression": "7366e329d4e8a20d99ec55f5d4e38d09",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "7366e329d4e8a20d99ec55f5d4e38d09",
+        "OutputIndex": 0,
+        "InputExpression": "661d9abcfa4bd7f6790eb55ba8750826",
+        "InputName": "Coordinates"
+      },
+      {
+        "OutputExpression": "58fdd43b46944f2dfa40b5d2e47ad1c3",
+        "OutputIndex": 0,
+        "InputExpression": "a55e683fb7828a7b784c1b99d2723e04",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "661d9abcfa4bd7f6790eb55ba8750826",
+        "OutputIndex": 0,
+        "InputExpression": "a55e683fb7828a7b784c1b99d2723e04",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "a55e683fb7828a7b784c1b99d2723e04",
+        "OutputIndex": 0,
+        "InputExpression": "555a4ab45277b330b0aab12b6d4a6d2f",
+        "InputName": "True"
+      },
+      {
+        "OutputExpression": "58fdd43b46944f2dfa40b5d2e47ad1c3",
+        "OutputIndex": 0,
+        "InputExpression": "555a4ab45277b330b0aab12b6d4a6d2f",
+        "InputName": "False"
+      },
+      {
+        "OutputExpression": "555a4ab45277b330b0aab12b6d4a6d2f",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "8e6502f01f1bc28391ce46ffc3f87a27",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Metallic"
+      },
+      {
+        "OutputExpression": "a6f76270c92761cc4cdacfdea0859928",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      },
+      {
+        "OutputExpression": "0c0d6cf86ead76ea83fb08159f8e51d7",
+        "OutputIndex": 0,
+        "InputExpression": "5ba111210ceae0e20a579cb0075eafa7",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "ffac84f93ade3c686de6b71e4955e0c4",
+        "OutputIndex": 0,
+        "InputExpression": "5ba111210ceae0e20a579cb0075eafa7",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "5ba111210ceae0e20a579cb0075eafa7",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

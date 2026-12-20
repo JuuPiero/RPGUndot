@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "7b62df1b5575502258e005bde61dfffa",
+  "Payload": "T_Rock.png",
+  "Properties": {
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  }
+}

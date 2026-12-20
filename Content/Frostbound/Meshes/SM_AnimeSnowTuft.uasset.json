@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "4da8b619a15d2354567a5c9ddd99e837",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "427fecfd7b773c5419523dfaa0589f25"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        13
+      ],
+      "BoxExtent": [
+        40,
+        34.641016,
+        17
+      ],
+      "SphereRadius": 55.578773
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AnimeSnowTuft.glb"
+}

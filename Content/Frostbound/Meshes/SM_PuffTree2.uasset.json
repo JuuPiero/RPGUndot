@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "8fa49f98c26243798ea555d532d6628c",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "2434e0985390e742f179b6d204b656be"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "1cba6d75e4db1c287b342cc30eb7b762"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -13.86751,
+        -6.319958,
+        632.30166
+      ],
+      "BoxExtent": [
+        647.896224,
+        703.376025,
+        682.30166
+      ],
+      "SphereRadius": 1174.752274
+    },
+    "NumTriangles": 1680,
+    "NumVertices": 1188,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_PuffTree2.glb"
+}

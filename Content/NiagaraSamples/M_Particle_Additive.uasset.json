@@ -1,0 +1,88 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "421f4826ec525a9195aacf6c963c48ce",
+  "Properties": {
+    "BlendMode": "BLEND_Additive",
+    "ShadingModel": "MSM_Unlit",
+    "TwoSided": true,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureSample",
+        "MaterialExpressionEditorX": -640,
+        "MaterialExpressionEditorY": -40,
+        "MaterialExpressionGuid": "0a4c8256905bc0675bf29e26f25d1b8c",
+        "Texture": "bdb8a5b4c205ad8bfedb5541c7e2cf56"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionParticleColor",
+        "MaterialExpressionEditorX": -640,
+        "MaterialExpressionEditorY": 200,
+        "MaterialExpressionGuid": "0def9c67481839a03c9ceda9a2a3fce7"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -320,
+        "MaterialExpressionEditorY": -40,
+        "MaterialExpressionGuid": "60ec5576d9997ba960ec29c7e39a962e"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -320,
+        "MaterialExpressionEditorY": 160,
+        "MaterialExpressionGuid": "8bbaccad6476d41d91156b4f3e58a553"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -120,
+        "MaterialExpressionEditorY": 40,
+        "MaterialExpressionGuid": "8055a3486ffc8ff2ea9a5318df285506"
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "0a4c8256905bc0675bf29e26f25d1b8c",
+        "OutputIndex": 0,
+        "InputExpression": "60ec5576d9997ba960ec29c7e39a962e",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "0def9c67481839a03c9ceda9a2a3fce7",
+        "OutputIndex": 0,
+        "InputExpression": "60ec5576d9997ba960ec29c7e39a962e",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "0a4c8256905bc0675bf29e26f25d1b8c",
+        "OutputIndex": 4,
+        "InputExpression": "8bbaccad6476d41d91156b4f3e58a553",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "0def9c67481839a03c9ceda9a2a3fce7",
+        "OutputIndex": 4,
+        "InputExpression": "8bbaccad6476d41d91156b4f3e58a553",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "60ec5576d9997ba960ec29c7e39a962e",
+        "OutputIndex": 0,
+        "InputExpression": "8055a3486ffc8ff2ea9a5318df285506",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "8bbaccad6476d41d91156b4f3e58a553",
+        "OutputIndex": 0,
+        "InputExpression": "8055a3486ffc8ff2ea9a5318df285506",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "8055a3486ffc8ff2ea9a5318df285506",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

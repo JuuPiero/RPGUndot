@@ -1,0 +1,38 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "384979e08b784d18805ccf11bc0589ff",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "timber",
+        "MaterialInterface": "448b6aae18bc4f84b7cf96e00c19ba1f"
+      },
+      {
+        "MaterialSlotName": "sailcloth",
+        "MaterialInterface": "4dfbf2080a4e295b1203ac962b5e5308"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        10,
+        0
+      ],
+      "BoxExtent": [
+        636.26866,
+        48,
+        636.26866
+      ],
+      "SphereRadius": 901.099115
+    },
+    "NumTriangles": 2960,
+    "NumVertices": 6250,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_WindmillSails.glb"
+}

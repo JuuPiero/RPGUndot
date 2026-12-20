@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "161962557218472a2175c44ba4de0c3d",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "2434e0985390e742f179b6d204b656be"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "3856f39170477f5b66c72227dccfff92"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -5.085353,
+        -25.458276,
+        516.785131
+      ],
+      "BoxExtent": [
+        504.382544,
+        536.066354,
+        566.785131
+      ],
+      "SphereRadius": 928.985615
+    },
+    "NumTriangles": 1704,
+    "NumVertices": 1209,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_WitchTree0.glb"
+}

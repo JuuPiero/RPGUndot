@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "5036a14ddce710b185b25b004ed7b46e",
+  "Properties": {
+    "ImportedSizeX": 128,
+    "ImportedSizeY": 1024
+  },
+  "Payload": "T_Strata.png"
+}

@@ -1,0 +1,64 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "121abfb5d27881ae620b4d24189eda13",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "lamp",
+        "MaterialInterface": "dd34e1f7baf83395b4b9386191dcefbf"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        24.654941,
+        164.712436
+      ],
+      "BoxExtent": [
+        34.162865,
+        58.817805,
+        204.712436
+      ],
+      "SphereRadius": 215.716983
+    },
+    "NumTriangles": 888,
+    "NumVertices": 1720,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 40,
+          "Y": 40,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_LampPost.glb"
+}

@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "528bda1b9ee2897081fac78d807d1a9e",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "2a417fa68d9476f06a287f61107190aa"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -3.723555,
+        1.274717,
+        35
+      ],
+      "BoxExtent": [
+        45.472512,
+        47.261588,
+        35
+      ],
+      "SphereRadius": 74.339808
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_DuneGrass.glb"
+}

@@ -1,0 +1,72 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "ca403c3b07ce7a638deaec8896c421c5",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "woodRed",
+        "MaterialInterface": "7b7555b3495e2b1924301147fbc9834f"
+      },
+      {
+        "MaterialSlotName": "trimWhite",
+        "MaterialInterface": "eb10ab612a2bfe0f3be77dd86e55a367"
+      },
+      {
+        "MaterialSlotName": "roofThatch",
+        "MaterialInterface": "790a7a02397b68ff838bea2ac074ad17"
+      },
+      {
+        "MaterialSlotName": "woodDark",
+        "MaterialInterface": "1dceab86864b137df3fd79a38f070367"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        357.264433
+      ],
+      "BoxExtent": [
+        508.5,
+        401.835503,
+        480.764433
+      ],
+      "SphereRadius": 806.956294
+    },
+    "NumTriangles": 972,
+    "NumVertices": 2124,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            350
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 920,
+          "Y": 670,
+          "Z": 700
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Barn.glb"
+}

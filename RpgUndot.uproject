@@ -1,0 +1,17 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "0.1",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "RpgUndot",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [],
+	"TargetPlatforms": [
+		"Web"
+	]
+}

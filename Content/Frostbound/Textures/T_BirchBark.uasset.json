@@ -1,0 +1,10 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "d98a5903fa25800d82d5433a8b7a3c8d",
+  "Properties": {
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_BirchBark.png"
+}

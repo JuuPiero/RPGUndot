@@ -1,0 +1,11 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "f87541052e67fdbdc98d3af966dd2415",
+  "Properties": {
+    "SRGB": false,
+    "ImportedSizeX": 256,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_Water_N.png"
+}

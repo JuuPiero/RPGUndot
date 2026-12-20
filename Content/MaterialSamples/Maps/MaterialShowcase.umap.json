@@ -1,0 +1,696 @@
+{
+  "FileVersion": 1,
+  "Class": "World",
+  "Actors": [
+    {
+      "Name": "DirectionalLight_0",
+      "Class": "/Script/Engine.DirectionalLight",
+      "Label": "DirectionalLight",
+      "Folder": "Lighting",
+      "Components": {
+        "LightComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              0,
+              600
+            ],
+            "RelativeRotation": [
+              -35,
+              25,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "Name": "SkyAtmosphere_0",
+      "Class": "/Script/Engine.SkyAtmosphere",
+      "Label": "SkyAtmosphere",
+      "Folder": "Lighting"
+    },
+    {
+      "Name": "SkyLight_0",
+      "Class": "/Script/Engine.SkyLight",
+      "Label": "SkyLight",
+      "Folder": "Lighting",
+      "Components": {
+        "SkyLightComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              0,
+              700
+            ]
+          }
+        }
+      }
+    },
+    {
+      "Name": "ExponentialHeightFog_0",
+      "Class": "/Script/Engine.ExponentialHeightFog",
+      "Label": "ExponentialHeightFog",
+      "Folder": "Lighting",
+      "Components": {
+        "HeightFogComponent": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              0,
+              -100
+            ]
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_0",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Floor",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              0,
+              -50
+            ],
+            "RelativeScale3D": [
+              20,
+              20,
+              1
+            ],
+            "OverrideMaterials": [
+              "/Engine/EngineMaterials/WorldGridMaterial"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cube"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_1",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Pedestal_M_Master",
+      "Folder": "Pedestals",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              -600,
+              25
+            ],
+            "RelativeScale3D": [
+              1.4,
+              1.4,
+              0.5
+            ],
+            "OverrideMaterials": [
+              "/Engine/EngineMaterials/WorldGridMaterial"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cylinder"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_2",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "M_Master",
+      "Folder": "Samples",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              -600,
+              110
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1.2
+            ],
+            "OverrideMaterials": [
+              "ac170ad231a9e31a7ef03741300e9e79"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Sphere"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_3",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Pedestal_MI_Master_Red",
+      "Folder": "Pedestals",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              -360,
+              25
+            ],
+            "RelativeScale3D": [
+              1.4,
+              1.4,
+              0.5
+            ],
+            "OverrideMaterials": [
+              "/Engine/EngineMaterials/WorldGridMaterial"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cylinder"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_4",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "MI_Master_Red",
+      "Folder": "Samples",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              -360,
+              110
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1.2
+            ],
+            "OverrideMaterials": [
+              "7d3736dc5ad12ea04d8acb446a7cb520"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Sphere"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_5",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Pedestal_MI_Master_Gold",
+      "Folder": "Pedestals",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              -120,
+              25
+            ],
+            "RelativeScale3D": [
+              1.4,
+              1.4,
+              0.5
+            ],
+            "OverrideMaterials": [
+              "/Engine/EngineMaterials/WorldGridMaterial"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cylinder"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_6",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "MI_Master_Gold",
+      "Folder": "Samples",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              -120,
+              110
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1.2
+            ],
+            "OverrideMaterials": [
+              "0bda52c29d59643459372f0038aaaba7"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Sphere"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_7",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Pedestal_MI_Master_Textured",
+      "Folder": "Pedestals",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              120,
+              25
+            ],
+            "RelativeScale3D": [
+              1.4,
+              1.4,
+              0.5
+            ],
+            "OverrideMaterials": [
+              "/Engine/EngineMaterials/WorldGridMaterial"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cylinder"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_8",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "MI_Master_Textured",
+      "Folder": "Samples",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              120,
+              110
+            ],
+            "RelativeRotation": [
+              0,
+              45,
+              0
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1.2
+            ],
+            "OverrideMaterials": [
+              "b6f0f0a185e4bcf72e1b217391a7c684"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cube"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_9",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Pedestal_MI_Master_Glowing",
+      "Folder": "Pedestals",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              360,
+              25
+            ],
+            "RelativeScale3D": [
+              1.4,
+              1.4,
+              0.5
+            ],
+            "OverrideMaterials": [
+              "/Engine/EngineMaterials/WorldGridMaterial"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cylinder"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_10",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "MI_Master_Glowing",
+      "Folder": "Samples",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              360,
+              110
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1.2
+            ],
+            "OverrideMaterials": [
+              "edfbf06c86aa4ec8698af2026ddc8b02"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Sphere"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_11",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Pedestal_M_PanningEmissive",
+      "Folder": "Pedestals",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              600,
+              25
+            ],
+            "RelativeScale3D": [
+              1.4,
+              1.4,
+              0.5
+            ],
+            "OverrideMaterials": [
+              "/Engine/EngineMaterials/WorldGridMaterial"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cylinder"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_12",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "M_PanningEmissive",
+      "Folder": "Samples",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              0,
+              600,
+              110
+            ],
+            "RelativeRotation": [
+              0,
+              45,
+              0
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1.2
+            ],
+            "OverrideMaterials": [
+              "e79fbf9b92c77e786fdfc901b1834af0"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cube"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_13",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "GlowCore",
+      "Folder": "Samples",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              -450,
+              -380,
+              130
+            ],
+            "OverrideMaterials": [
+              "7d3736dc5ad12ea04d8acb446a7cb520"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Sphere"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_14",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "M_FresnelGlow",
+      "Folder": "Samples",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              -450,
+              -380,
+              130
+            ],
+            "RelativeScale3D": [
+              1.35,
+              1.35,
+              1.35
+            ],
+            "OverrideMaterials": [
+              "dbc6053e102c2c4b85b10bdb9f83206b"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Sphere"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_15",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Leaf_1",
+      "Folder": "Foliage",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              -450,
+              380,
+              90
+            ],
+            "RelativeRotation": [
+              90,
+              0,
+              0
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1
+            ],
+            "OverrideMaterials": [
+              "6e5239ec554672ca99718e2fb0481a26"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Plane"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_16",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Leaf_2",
+      "Folder": "Foliage",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              -450,
+              380,
+              110
+            ],
+            "RelativeRotation": [
+              90,
+              26.565051,
+              -9.434949
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1
+            ],
+            "OverrideMaterials": [
+              "6e5239ec554672ca99718e2fb0481a26"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Plane"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_17",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Leaf_3",
+      "Folder": "Foliage",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              -450,
+              380,
+              90
+            ],
+            "RelativeRotation": [
+              90,
+              90,
+              18
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1
+            ],
+            "OverrideMaterials": [
+              "6e5239ec554672ca99718e2fb0481a26"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Plane"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_18",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Leaf_4",
+      "Folder": "Foliage",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              -450,
+              380,
+              110
+            ],
+            "RelativeRotation": [
+              90,
+              90,
+              -18
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1
+            ],
+            "OverrideMaterials": [
+              "6e5239ec554672ca99718e2fb0481a26"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Plane"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_19",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Leaf_5",
+      "Folder": "Foliage",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              -450,
+              380,
+              90
+            ],
+            "RelativeRotation": [
+              90,
+              165.963757,
+              21.963757
+            ],
+            "RelativeScale3D": [
+              1.2,
+              1.2,
+              1
+            ],
+            "OverrideMaterials": [
+              "6e5239ec554672ca99718e2fb0481a26"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Plane"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_20",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Rock_Boulder",
+      "Folder": "Rocks",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              -470,
+              -60,
+              80
+            ],
+            "RelativeRotation": [
+              10,
+              30,
+              15
+            ],
+            "RelativeScale3D": [
+              1.6,
+              1.3,
+              1.1
+            ],
+            "OverrideMaterials": [
+              "cd4cc689fb5a0de56c4b4cacb95d494a"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Sphere"
+          }
+        }
+      }
+    },
+    {
+      "Name": "StaticMeshActor_21",
+      "Class": "/Script/Engine.StaticMeshActor",
+      "Label": "Rock_Slab",
+      "Folder": "Rocks",
+      "Components": {
+        "StaticMeshComponent0": {
+          "Properties": {
+            "RelativeLocation": [
+              -420,
+              110,
+              40
+            ],
+            "RelativeRotation": [
+              -8,
+              55,
+              6
+            ],
+            "RelativeScale3D": [
+              1.4,
+              0.9,
+              0.7
+            ],
+            "OverrideMaterials": [
+              "cd4cc689fb5a0de56c4b4cacb95d494a"
+            ],
+            "StaticMesh": "/Engine/BasicShapes/Cube"
+          }
+        }
+      }
+    },
+    {
+      "Name": "PlayerStart_0",
+      "Class": "/Script/Engine.PlayerStart",
+      "Label": "PlayerStart",
+      "Components": {
+        "CollisionCapsule": {
+          "Properties": {
+            "RelativeLocation": [
+              -1100,
+              0,
+              120
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "Guid": "3d2ae9005be8bb94fb94f190d117efed"
+}

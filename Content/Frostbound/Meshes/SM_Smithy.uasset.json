@@ -1,0 +1,72 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "df56608a56cb4209f52b110d094688d4",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "plaster",
+        "MaterialInterface": "50ac5d58420d8ca67219340f77279c67"
+      },
+      {
+        "MaterialSlotName": "timber",
+        "MaterialInterface": "448b6aae18bc4f84b7cf96e00c19ba1f"
+      },
+      {
+        "MaterialSlotName": "thatch",
+        "MaterialInterface": "bfb85f8911b155710f8bef51a2448382"
+      },
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "cd26e831681ea6a48786acbcbb7dee66"
+      },
+      {
+        "MaterialSlotName": "glass",
+        "MaterialInterface": "d42e0613b5d47fd14b577f217bfe4180"
+      },
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "f20ba2f79260692f4c3ab483556fb838"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        35.35,
+        339.8
+      ],
+      "BoxExtent": [
+        463.5,
+        438.65,
+        419.8
+      ],
+      "SphereRadius": 763.85739
+    },
+    "NumTriangles": 1218,
+    "NumVertices": 2043,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            200
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 770,
+          "Y": 620,
+          "Z": 400
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Smithy.glb"
+}

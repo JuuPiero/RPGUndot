@@ -1,0 +1,68 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "07cac6a623b9adcc84e17fa7585890bb",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "darkstone",
+        "MaterialInterface": "1fffc8b8e94d2f602e14e5a674b8a225"
+      },
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "stoneLight",
+        "MaterialInterface": "ed8a1511c6a8d9d705e229bec4402169"
+      },
+      {
+        "MaterialSlotName": "dark",
+        "MaterialInterface": "3f2cdef45f2dcd270a2db58fdca75de4"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        322.5
+      ],
+      "BoxExtent": [
+        605,
+        175,
+        527.5
+      ],
+      "SphereRadius": 821.52678
+    },
+    "NumTriangles": 1584,
+    "NumVertices": 3456,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            425
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 1200,
+          "Y": 260,
+          "Z": 850
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_CastleWall.glb"
+}

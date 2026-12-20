@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "LandscapeLayerInfoObject",
+  "Guid": "ae42f6caa99b8a551b0fbefcf0a9c676",
+  "Properties": {
+    "LayerName": "Heath",
+    "LayerUsageDebugColor": [
+      0.3,
+      0.5,
+      0.2,
+      1
+    ]
+  }
+}

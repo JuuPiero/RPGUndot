@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "061e2e6ba164acd7ff0fdea59d8fdb6d",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 128,
+    "ImportedSizeY": 256
+  },
+  "Payload": "T_BannerAldmere.png"
+}

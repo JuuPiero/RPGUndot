@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "LandscapeLayerInfoObject",
+  "Guid": "08f36829a367e08b5def044bedd2c0d3",
+  "Properties": {
+    "LayerName": "Snow",
+    "LayerUsageDebugColor": [
+      0.7,
+      0.6,
+      0.3,
+      1
+    ]
+  }
+}

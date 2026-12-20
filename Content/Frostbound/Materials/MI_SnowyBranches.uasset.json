@@ -1,0 +1,65 @@
+{
+  "FileVersion": 1,
+  "Class": "MaterialInstanceConstant",
+  "Guid": "75db6289aec16d342494511282310895",
+  "Properties": {
+    "Parent": "2bd0af9edf3e527c6575874b4edd49bd",
+    "ScalarParameterValues": [
+      {
+        "ParameterName": "Roughness",
+        "ParameterValue": 0.85
+      },
+      {
+        "ParameterName": "Specular",
+        "ParameterValue": 0.2
+      },
+      {
+        "ParameterName": "Translucency",
+        "ParameterValue": 0.25
+      },
+      {
+        "ParameterName": "WindSway",
+        "ParameterValue": 0.6
+      },
+      {
+        "ParameterName": "WindFlutter",
+        "ParameterValue": 0.15
+      }
+    ],
+    "VectorParameterValues": [
+      {
+        "ParameterName": "TintA",
+        "ParameterValue": [
+          0.84,
+          0.86,
+          0.9,
+          1
+        ]
+      },
+      {
+        "ParameterName": "TintB",
+        "ParameterValue": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "ParameterName": "TintC",
+        "ParameterValue": [
+          0.92,
+          0.95,
+          1,
+          1
+        ]
+      }
+    ],
+    "TextureParameterValues": [
+      {
+        "ParameterName": "Leaves",
+        "ParameterValue": "93d5d9a0d742cc6edbdf993235e0cc7c"
+      }
+    ]
+  }
+}

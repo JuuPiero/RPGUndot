@@ -1,0 +1,400 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "2bd0af9edf3e527c6575874b4edd49bd",
+  "Properties": {
+    "BlendMode": "BLEND_Masked",
+    "OpacityMaskClipValue": 0.4,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "53bd4323ffff9ed4fa3f27ed15091d44",
+        "Texture": "6331eec866cc2927a22f18d3fb4b35d9",
+        "ParameterName": "Leaves",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "2186bfb0dd05e5ca3282efca9a7be92d",
+        "Texture": "37b47659735133b9dfe862a1609e2924",
+        "ParameterName": "Noise",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "71a2bb8c2cf660040d6f226ecbc65319"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionWorldPosition",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "fd113c6cdb25ac241a7a6d058e894047"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "09a1dce899ea92ee4d7c0adfdad6c3a2",
+        "ParameterName": "TintA",
+        "Group": "Leaves"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "62fcacb8dc1c83451b84d10d8c4abc7f",
+        "ParameterName": "TintB",
+        "Group": "Leaves"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "d528d6ba2e068243a5e42eb854f59102",
+        "ParameterName": "TintC",
+        "Group": "Leaves"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "fd52be96148f0c9ab9c1c6816d69346d",
+        "Code": "float4 c = Texture2DSample(Tex, TexSampler, UV);\n// (the noise is wider than a crown: neighbouring trees differ, a crown varies a little)\nfloat a = Texture2DSample(Noise, NoiseSampler, WP.xy * 0.00031).r, b = Texture2DSample(Noise, NoiseSampler, WP.yx * 0.00107 + 0.3).g;\nfloat k = saturate((a - 0.5) * 2.2 + 0.5 + (b - 0.5) * 0.7);\nfloat3 tint = lerp(lerp(TintA.rgb, TintB.rgb, smoothstep(0.0, 0.5, k)), TintC.rgb, smoothstep(0.5, 1.0, k));\nreturn c.rgb * tint;",
+        "Description": "Leaves tinted tree by tree",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "Noise"
+          },
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "TintA"
+          },
+          {
+            "InputName": "TintB"
+          },
+          {
+            "InputName": "TintC"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "5a4c23b902dded74674d080707142bf9",
+        "Code": "return Texture2DSample(Tex, TexSampler, UV).a;",
+        "OutputType": "CMOT_Float1",
+        "Description": "Mask",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "UV"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 510,
+        "MaterialExpressionGuid": "e67cf840bd158a345d62056c3f522b33",
+        "ParameterName": "Roughness",
+        "Group": "Leaves",
+        "DefaultValue": 0.75
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 640,
+        "MaterialExpressionGuid": "33fd218beb5fe86bce99feee3c4a55a7",
+        "ParameterName": "Specular",
+        "Group": "Leaves",
+        "DefaultValue": 0.25
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCameraVectorWS",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 770,
+        "MaterialExpressionGuid": "cac564b6840913cec5274737ff7fcc5e"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 900,
+        "MaterialExpressionGuid": "c5025788ed033acf49cac431896c5c2c",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunDirection",
+        "ParameterId": "62adcdc363def669dc30b3159390a54b"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCollectionParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1030,
+        "MaterialExpressionGuid": "9eb33647c273ac45dc04858ac8e2159f",
+        "Collection": "de8537f2e94a4e6a577d59d41c80c8a8",
+        "ParameterName": "SunColor",
+        "ParameterId": "4951e0b5876f9b4cfc5ec4e0f4f3db44"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1160,
+        "MaterialExpressionGuid": "222f287d70e215c7456520fc2face2f4",
+        "ParameterName": "Translucency",
+        "Group": "Sun",
+        "DefaultValue": 0.9
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "d3e4bce7d48464506f57dee0ac05394e",
+        "Code": "float s = saturate(dot(-Cam, Sun.xyz));\nreturn Base * SunColor.rgb * (pow(s, 4.0) * 0.8 + 0.2 * s) * Amount;",
+        "Description": "Light through the leaves",
+        "Inputs": [
+          {
+            "InputName": "Base"
+          },
+          {
+            "InputName": "Cam"
+          },
+          {
+            "InputName": "Sun"
+          },
+          {
+            "InputName": "SunColor"
+          },
+          {
+            "InputName": "Amount"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1290,
+        "MaterialExpressionGuid": "d027be70f01f87f4ee3b1482f96b6b8a"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1420,
+        "MaterialExpressionGuid": "e999d77af4f2ace97df90a7777b4177f",
+        "ParameterName": "WindSpeed",
+        "Group": "Wind",
+        "DefaultValue": 1.1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1550,
+        "MaterialExpressionGuid": "ad90f0d8bf39d75b5b4fe320b499b32e",
+        "ParameterName": "WindSway",
+        "Group": "Wind",
+        "DefaultValue": 3.5
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 1680,
+        "MaterialExpressionGuid": "cb176af325fb16c2487aaf5641c2eb84",
+        "ParameterName": "WindFlutter",
+        "Group": "Wind",
+        "DefaultValue": 1.6
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": 290,
+        "MaterialExpressionGuid": "17b2abadd15d86692215d9ad1b1d9f29",
+        "Code": "float t = Time * Speed + WP.x * 0.0011 + WP.y * 0.0008;\nfloat gust = sin(t) * 0.6 + sin(t * 2.31 + 1.7) * 0.3 + 0.25;\nfloat f = sin(Time * 6.1 + dot(WP, float3(0.031, 0.027, 0.019)));\nreturn float3(gust * Sway + f * Flutter, gust * Sway * 0.5 - f * Flutter, f * Flutter * 0.7);",
+        "Description": "Wind",
+        "Inputs": [
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "WP"
+          },
+          {
+            "InputName": "Speed"
+          },
+          {
+            "InputName": "Sway"
+          },
+          {
+            "InputName": "Flutter"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "53bd4323ffff9ed4fa3f27ed15091d44",
+        "OutputIndex": 0,
+        "InputExpression": "fd52be96148f0c9ab9c1c6816d69346d",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "2186bfb0dd05e5ca3282efca9a7be92d",
+        "OutputIndex": 0,
+        "InputExpression": "fd52be96148f0c9ab9c1c6816d69346d",
+        "InputName": "Noise"
+      },
+      {
+        "OutputExpression": "71a2bb8c2cf660040d6f226ecbc65319",
+        "OutputIndex": 0,
+        "InputExpression": "fd52be96148f0c9ab9c1c6816d69346d",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "fd113c6cdb25ac241a7a6d058e894047",
+        "OutputIndex": 0,
+        "InputExpression": "fd52be96148f0c9ab9c1c6816d69346d",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "09a1dce899ea92ee4d7c0adfdad6c3a2",
+        "OutputIndex": 0,
+        "InputExpression": "fd52be96148f0c9ab9c1c6816d69346d",
+        "InputName": "TintA"
+      },
+      {
+        "OutputExpression": "62fcacb8dc1c83451b84d10d8c4abc7f",
+        "OutputIndex": 0,
+        "InputExpression": "fd52be96148f0c9ab9c1c6816d69346d",
+        "InputName": "TintB"
+      },
+      {
+        "OutputExpression": "d528d6ba2e068243a5e42eb854f59102",
+        "OutputIndex": 0,
+        "InputExpression": "fd52be96148f0c9ab9c1c6816d69346d",
+        "InputName": "TintC"
+      },
+      {
+        "OutputExpression": "fd52be96148f0c9ab9c1c6816d69346d",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "BaseColor"
+      },
+      {
+        "OutputExpression": "53bd4323ffff9ed4fa3f27ed15091d44",
+        "OutputIndex": 0,
+        "InputExpression": "5a4c23b902dded74674d080707142bf9",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "71a2bb8c2cf660040d6f226ecbc65319",
+        "OutputIndex": 0,
+        "InputExpression": "5a4c23b902dded74674d080707142bf9",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "5a4c23b902dded74674d080707142bf9",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "OpacityMask"
+      },
+      {
+        "OutputExpression": "e67cf840bd158a345d62056c3f522b33",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Roughness"
+      },
+      {
+        "OutputExpression": "33fd218beb5fe86bce99feee3c4a55a7",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Specular"
+      },
+      {
+        "OutputExpression": "fd52be96148f0c9ab9c1c6816d69346d",
+        "OutputIndex": 0,
+        "InputExpression": "d3e4bce7d48464506f57dee0ac05394e",
+        "InputName": "Base"
+      },
+      {
+        "OutputExpression": "cac564b6840913cec5274737ff7fcc5e",
+        "OutputIndex": 0,
+        "InputExpression": "d3e4bce7d48464506f57dee0ac05394e",
+        "InputName": "Cam"
+      },
+      {
+        "OutputExpression": "c5025788ed033acf49cac431896c5c2c",
+        "OutputIndex": 0,
+        "InputExpression": "d3e4bce7d48464506f57dee0ac05394e",
+        "InputName": "Sun"
+      },
+      {
+        "OutputExpression": "9eb33647c273ac45dc04858ac8e2159f",
+        "OutputIndex": 0,
+        "InputExpression": "d3e4bce7d48464506f57dee0ac05394e",
+        "InputName": "SunColor"
+      },
+      {
+        "OutputExpression": "222f287d70e215c7456520fc2face2f4",
+        "OutputIndex": 0,
+        "InputExpression": "d3e4bce7d48464506f57dee0ac05394e",
+        "InputName": "Amount"
+      },
+      {
+        "OutputExpression": "d3e4bce7d48464506f57dee0ac05394e",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "d027be70f01f87f4ee3b1482f96b6b8a",
+        "OutputIndex": 0,
+        "InputExpression": "17b2abadd15d86692215d9ad1b1d9f29",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "fd113c6cdb25ac241a7a6d058e894047",
+        "OutputIndex": 0,
+        "InputExpression": "17b2abadd15d86692215d9ad1b1d9f29",
+        "InputName": "WP"
+      },
+      {
+        "OutputExpression": "e999d77af4f2ace97df90a7777b4177f",
+        "OutputIndex": 0,
+        "InputExpression": "17b2abadd15d86692215d9ad1b1d9f29",
+        "InputName": "Speed"
+      },
+      {
+        "OutputExpression": "ad90f0d8bf39d75b5b4fe320b499b32e",
+        "OutputIndex": 0,
+        "InputExpression": "17b2abadd15d86692215d9ad1b1d9f29",
+        "InputName": "Sway"
+      },
+      {
+        "OutputExpression": "cb176af325fb16c2487aaf5641c2eb84",
+        "OutputIndex": 0,
+        "InputExpression": "17b2abadd15d86692215d9ad1b1d9f29",
+        "InputName": "Flutter"
+      },
+      {
+        "OutputExpression": "17b2abadd15d86692215d9ad1b1d9f29",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "WorldPositionOffset"
+      }
+    ]
+  }
+}

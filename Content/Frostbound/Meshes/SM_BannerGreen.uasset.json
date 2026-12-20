@@ -1,0 +1,68 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "fb8943324fcfd9d00d106b2de26101d4",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "iron",
+        "MaterialInterface": "6e03b79b3fd2a0d0d40944c639fa3b13"
+      },
+      {
+        "MaterialSlotName": "gold",
+        "MaterialInterface": "103d861811522fd75967d0f44ae60a3c"
+      },
+      {
+        "MaterialSlotName": "bannerGreen",
+        "MaterialInterface": "96e5c176d0a037f932aec049110af9a6"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        266.26754
+      ],
+      "BoxExtent": [
+        72,
+        32.294417,
+        306.26754
+      ],
+      "SphereRadius": 316.270035
+    },
+    "NumTriangles": 388,
+    "NumVertices": 466,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            250
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 30,
+          "Y": 30,
+          "Z": 500
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_BannerGreen.glb"
+}

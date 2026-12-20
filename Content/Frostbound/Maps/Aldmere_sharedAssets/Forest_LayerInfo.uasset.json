@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "LandscapeLayerInfoObject",
+  "Guid": "78f4f007588103f9a5bcd0b855f77832",
+  "Properties": {
+    "LayerName": "Forest",
+    "LayerUsageDebugColor": [
+      0.6,
+      0.3,
+      0.2,
+      1
+    ]
+  }
+}

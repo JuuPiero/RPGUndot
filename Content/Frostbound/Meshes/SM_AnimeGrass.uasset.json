@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "e9ccae3658f3138cb6fefdff0b35acfd",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "fc08311b5bb5034539b18599873bad8c"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        23
+      ],
+      "BoxExtent": [
+        55,
+        47.631397,
+        27
+      ],
+      "SphereRadius": 77.606379
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AnimeGrass.glb"
+}

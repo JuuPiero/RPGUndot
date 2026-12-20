@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "141d1a98d5bb1b01eabf9e8d07dd731d",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "e2868cff904afb1f44c74112fcb8f97a"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -1.462825,
+        1.097614,
+        27.5
+      ],
+      "BoxExtent": [
+        43.965359,
+        44.611503,
+        27.5
+      ],
+      "SphereRadius": 68.406059
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_MeadowFlowers.glb"
+}

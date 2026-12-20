@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "7461ff7a88987b5a75dc081f852aacb8",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 1024,
+    "ImportedSizeY": 1024
+  },
+  "Payload": "T_Clouds.png"
+}

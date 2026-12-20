@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "5d0f24e0d26b59214ad3b2c33b125e74",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "ce6214f1d78533ec362808c3a23d551b"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        83
+      ],
+      "BoxExtent": [
+        60,
+        51.961524,
+        87
+      ],
+      "SphereRadius": 117.766719
+    },
+    "NumTriangles": 12,
+    "NumVertices": 12,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AnimeReeds.glb"
+}

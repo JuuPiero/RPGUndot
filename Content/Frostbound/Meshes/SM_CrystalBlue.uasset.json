@@ -1,0 +1,60 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "9b83cb8d5ff66c7b252b289904bcfcf7",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "crystal",
+        "MaterialInterface": "29732ecc5291be0ca5b7797e7da43cc8"
+      },
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "0467215b1d180330ce850c21444b9f1e"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        4.569251,
+        0,
+        66.897521
+      ],
+      "BoxExtent": [
+        87.709836,
+        89.965458,
+        96.897521
+      ],
+      "SphereRadius": 158.669243
+    },
+    "NumTriangles": 396,
+    "NumVertices": 832,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            80
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 120,
+          "Y": 120,
+          "Z": 160
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_CrystalBlue.glb"
+}

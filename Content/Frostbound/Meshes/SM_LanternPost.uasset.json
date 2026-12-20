@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "e58f1f74f59bb5f8bcc5bb10acd56c37",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "f20ba2f79260692f4c3ab483556fb838"
+      },
+      {
+        "MaterialSlotName": "lamp",
+        "MaterialInterface": "dd34e1f7baf83395b4b9386191dcefbf"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        36.5,
+        0,
+        120
+      ],
+      "BoxExtent": [
+        43.5,
+        20,
+        150
+      ],
+      "SphereRadius": 157.455549
+    },
+    "NumTriangles": 84,
+    "NumVertices": 168,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            130
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 20,
+          "Y": 20,
+          "Z": 260
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_LanternPost.glb"
+}

@@ -1,0 +1,67 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "82f3d127775d9fd28b89bc52f161f0db",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "stone",
+        "MaterialInterface": "cd26e831681ea6a48786acbcbb7dee66"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        299.164426
+      ],
+      "BoxExtent": [
+        325,
+        75,
+        299.164426
+      ],
+      "SphereRadius": 448.050615
+    },
+    "NumTriangles": 156,
+    "NumVertices": 312,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            -300,
+            0,
+            225
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 120,
+          "Y": 120,
+          "Z": 450
+        },
+        {
+          "Center": [
+            300,
+            0,
+            225
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 120,
+          "Y": 120,
+          "Z": 450
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_RuinArch.glb"
+}

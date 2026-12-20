@@ -1,0 +1,173 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "dbc6053e102c2c4b85b10bdb9f83206b",
+  "Properties": {
+    "BlendMode": "BLEND_Additive",
+    "ShadingModel": "MSM_Unlit",
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -900,
+        "MaterialExpressionGuid": "2efc9fb3f60f8f241d009aa579953330",
+        "ParameterName": "FresnelExponent",
+        "Group": "Glow",
+        "SortPriority": 2,
+        "DefaultValue": 3,
+        "SliderMax": 10
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionFresnel",
+        "MaterialExpressionEditorX": -700,
+        "MaterialExpressionGuid": "cb3f0eb5f77150d03da125bf0c1b3a50",
+        "BaseReflectFraction": 0.02
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -700,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "c893f7550ff50486e8e8d20c2ccd3b18",
+        "ParameterName": "GlowColor",
+        "Group": "Glow",
+        "SortPriority": 0,
+        "DefaultValue": [
+          0.2,
+          0.8,
+          1,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -700,
+        "MaterialExpressionEditorY": 340,
+        "MaterialExpressionGuid": "06ff8190675ef63e5190aaf66eca96ce",
+        "ParameterName": "GlowIntensity",
+        "Group": "Glow",
+        "SortPriority": 1,
+        "DefaultValue": 4,
+        "SliderMax": 20
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -900,
+        "MaterialExpressionEditorY": 420,
+        "MaterialExpressionGuid": "13fb9e0f44d4453c89bbbcbbd32094eb"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionSine",
+        "MaterialExpressionEditorX": -760,
+        "MaterialExpressionEditorY": 420,
+        "MaterialExpressionGuid": "63a8dc3fd12ab5d8cd1924b016dd30ca",
+        "Period": 3
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 420,
+        "MaterialExpressionGuid": "7813106503430997f3d6a4498a74e83f",
+        "ConstB": 0.25
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionAdd",
+        "MaterialExpressionEditorX": -480,
+        "MaterialExpressionEditorY": 420,
+        "MaterialExpressionGuid": "753a1df6a1c2a7bda29c2d0d3b1f30a1",
+        "ConstB": 0.75
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -420,
+        "MaterialExpressionEditorY": 40,
+        "MaterialExpressionGuid": "2eaa3f8e5e561a226cb7d16545362dda"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -280,
+        "MaterialExpressionEditorY": 140,
+        "MaterialExpressionGuid": "f0a7b28f35a824501223c8dd4894ed52"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -140,
+        "MaterialExpressionEditorY": 240,
+        "MaterialExpressionGuid": "1208d7461eb17cf8939a1ddd0c58183f"
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "2efc9fb3f60f8f241d009aa579953330",
+        "OutputIndex": 0,
+        "InputExpression": "cb3f0eb5f77150d03da125bf0c1b3a50",
+        "InputName": "ExponentIn"
+      },
+      {
+        "OutputExpression": "13fb9e0f44d4453c89bbbcbbd32094eb",
+        "OutputIndex": 0,
+        "InputExpression": "63a8dc3fd12ab5d8cd1924b016dd30ca",
+        "InputName": "Input"
+      },
+      {
+        "OutputExpression": "63a8dc3fd12ab5d8cd1924b016dd30ca",
+        "OutputIndex": 0,
+        "InputExpression": "7813106503430997f3d6a4498a74e83f",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "7813106503430997f3d6a4498a74e83f",
+        "OutputIndex": 0,
+        "InputExpression": "753a1df6a1c2a7bda29c2d0d3b1f30a1",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "cb3f0eb5f77150d03da125bf0c1b3a50",
+        "OutputIndex": 0,
+        "InputExpression": "2eaa3f8e5e561a226cb7d16545362dda",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "c893f7550ff50486e8e8d20c2ccd3b18",
+        "OutputIndex": 0,
+        "InputExpression": "2eaa3f8e5e561a226cb7d16545362dda",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "2eaa3f8e5e561a226cb7d16545362dda",
+        "OutputIndex": 0,
+        "InputExpression": "f0a7b28f35a824501223c8dd4894ed52",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "06ff8190675ef63e5190aaf66eca96ce",
+        "OutputIndex": 0,
+        "InputExpression": "f0a7b28f35a824501223c8dd4894ed52",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "f0a7b28f35a824501223c8dd4894ed52",
+        "OutputIndex": 0,
+        "InputExpression": "1208d7461eb17cf8939a1ddd0c58183f",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "753a1df6a1c2a7bda29c2d0d3b1f30a1",
+        "OutputIndex": 0,
+        "InputExpression": "1208d7461eb17cf8939a1ddd0c58183f",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "1208d7461eb17cf8939a1ddd0c58183f",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "cb3f0eb5f77150d03da125bf0c1b3a50",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Opacity"
+      }
+    ]
+  }
+}

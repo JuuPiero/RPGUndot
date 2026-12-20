@@ -1,0 +1,56 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "7997eee1ad8eed4e640d944afa0ecdb3",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "bark",
+        "MaterialInterface": "22b0e8f7ec2caf9efda625d97a551f97"
+      },
+      {
+        "MaterialSlotName": "leaves",
+        "MaterialInterface": "8864f95cd0b80a6391327f8f9dc023b5"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -32.917788,
+        -17.915942,
+        562.490747
+      ],
+      "BoxExtent": [
+        427.473946,
+        505.977857,
+        612.490747
+      ],
+      "SphereRadius": 902.159898
+    },
+    "NumTriangles": 468,
+    "NumVertices": 443,
+    "SimpleCollision": {
+      "BoxElems": [
+        {
+          "Center": [
+            0,
+            0,
+            150
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "X": 60,
+          "Y": 60,
+          "Z": 300
+        }
+      ],
+      "SphereElems": [],
+      "SphylElems": [],
+      "ConvexElems": []
+    },
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_GreenOak.glb"
+}

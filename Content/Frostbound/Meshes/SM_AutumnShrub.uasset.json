@@ -1,0 +1,30 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "b3f9dad4ba3ab2253f365f77416052f8",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "cards",
+        "MaterialInterface": "f0792562d28a986844331f4336122b06"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        -7.310852,
+        -0.326706,
+        67.5
+      ],
+      "BoxExtent": [
+        95.674105,
+        100.651827,
+        67.5
+      ],
+      "SphereRadius": 154.403933
+    },
+    "NumTriangles": 20,
+    "NumVertices": 20,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_AutumnShrub.glb"
+}

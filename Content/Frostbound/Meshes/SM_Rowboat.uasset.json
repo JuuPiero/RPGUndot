@@ -1,0 +1,42 @@
+{
+  "FileVersion": 1,
+  "Class": "StaticMesh",
+  "Guid": "5f2e2c9174f695bd8ed174d7cf3b42d8",
+  "Properties": {
+    "StaticMaterials": [
+      {
+        "MaterialSlotName": "woodRed",
+        "MaterialInterface": "7b7555b3495e2b1924301147fbc9834f"
+      },
+      {
+        "MaterialSlotName": "wood",
+        "MaterialInterface": "17d7ba243373992a3dfe2abf40a307af"
+      },
+      {
+        "MaterialSlotName": "woodLight",
+        "MaterialInterface": "c345af33bfdb79384f352147fe48407a"
+      },
+      {
+        "MaterialSlotName": "ink",
+        "MaterialInterface": "5accb133d90cbb775e7b66b67507ff18"
+      }
+    ],
+    "ExtendedBounds": {
+      "Origin": [
+        0,
+        0,
+        -2.249337
+      ],
+      "BoxExtent": [
+        268.47345,
+        101.861715,
+        35.249337
+      ],
+      "SphereRadius": 289.30316
+    },
+    "NumTriangles": 312,
+    "NumVertices": 372,
+    "bGenerateLightmapUVs": false
+  },
+  "Payload": "SM_Rowboat.glb"
+}
