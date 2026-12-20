@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "df347c7a7e7a1ee8681ccfa805d718b9",
+  "Properties": {
+    "Filter": "TF_Nearest",
+    "MipGenSettings": "TMGS_NoMipmaps",
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 512,
+    "ImportedSizeY": 1344
+  },
+  "Payload": "T_PixelFx.png"
+}

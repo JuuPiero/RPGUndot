@@ -1,0 +1,76 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "b584bc16ab8c154518ca3ace7128cc41",
+  "Properties": {
+    "BlendMode": "BLEND_Translucent",
+    "ShadingModel": "MSM_Unlit",
+    "TwoSided": true,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureSample",
+        "MaterialExpressionEditorX": -640,
+        "MaterialExpressionEditorY": -40,
+        "MaterialExpressionGuid": "df1acbc6e683f18f194b914f6e136ea5",
+        "Texture": "412d3408ac95b8877bd54a79ad712f03"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionParticleColor",
+        "MaterialExpressionEditorX": -640,
+        "MaterialExpressionEditorY": 200,
+        "MaterialExpressionGuid": "4fc8af5cb3a14dcbc7f612fbbfadb2ba"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -320,
+        "MaterialExpressionEditorY": -40,
+        "MaterialExpressionGuid": "3a3005e67dc2dc49898c2c7df5e893f3"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionMultiply",
+        "MaterialExpressionEditorX": -320,
+        "MaterialExpressionEditorY": 160,
+        "MaterialExpressionGuid": "59ae2b15bbf5e05ea08e75a437f350e7"
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "df1acbc6e683f18f194b914f6e136ea5",
+        "OutputIndex": 0,
+        "InputExpression": "3a3005e67dc2dc49898c2c7df5e893f3",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "4fc8af5cb3a14dcbc7f612fbbfadb2ba",
+        "OutputIndex": 0,
+        "InputExpression": "3a3005e67dc2dc49898c2c7df5e893f3",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "df1acbc6e683f18f194b914f6e136ea5",
+        "OutputIndex": 4,
+        "InputExpression": "59ae2b15bbf5e05ea08e75a437f350e7",
+        "InputName": "A"
+      },
+      {
+        "OutputExpression": "4fc8af5cb3a14dcbc7f612fbbfadb2ba",
+        "OutputIndex": 4,
+        "InputExpression": "59ae2b15bbf5e05ea08e75a437f350e7",
+        "InputName": "B"
+      },
+      {
+        "OutputExpression": "3a3005e67dc2dc49898c2c7df5e893f3",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "59ae2b15bbf5e05ea08e75a437f350e7",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Opacity"
+      }
+    ]
+  }
+}

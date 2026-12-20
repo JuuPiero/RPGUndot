@@ -1,0 +1,24 @@
+{
+  "hilda": {
+    "Name": "Hilda's Stall", "Keeper": "merchant", "Open": [7, 19.5],
+    "Stock": [
+      { "Item": "potion" }, { "Item": "antidote" }, { "Item": "ether" }, { "Item": "fire_flask" }, { "Item": "frost_flask", "If": "quest:s_market.done" },
+      { "Item": "hi_potion", "If": "quest:main2" }, { "Item": "phoenix", "If": "quest:main2" }, { "Item": "holy_water", "If": "quest:main2>=ruins" }, { "Item": "rally_horn", "If": "quest:main3" }, { "Item": "lucky_coin", "If": "quest:s_market.done" }
+    ]
+  },
+  "bram": {
+    "Name": "Bram's Smithy", "Keeper": "smith", "Open": [7, 20],
+    "Stock": [
+      { "Item": "steel_sword" }, { "Item": "horn_bow" }, { "Item": "ringed_staff" }, { "Item": "rune_tome", "If": "party:isolde" },
+      { "Item": "chain_mail" }, { "Item": "mage_coat" }, { "Item": "ranger_coat", "If": "party:wren" }, { "Item": "swift_band", "If": "quest:main2" }
+    ]
+  },
+  "morwen": {
+    "Name": "Morwen's Hut", "Keeper": "witch", "Open": [0, 24],
+    "Stock": [{ "Item": "ether" }, { "Item": "antidote" }, { "Item": "hi_potion" }, { "Item": "phoenix" }, { "Item": "holy_water" }, { "Item": "rally_horn" }]
+  },
+  "brannoc": {
+    "Name": "Frostspine Lodge", "Keeper": "lodgekeeper", "Open": [0, 24],
+    "Stock": [{ "Item": "warm_stew" }, { "Item": "hi_potion" }, { "Item": "ether" }, { "Item": "phoenix" }, { "Item": "fire_flask" }, { "Item": "antidote" }, { "Item": "swift_band" }]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "FileVersion": 1,
+  "Class": "NiagaraSystem",
+  "Guid": "536f18eb3765222665d17011c2729668",
+  "Properties": {
+    "NiagaraVersion": 1,
+    "Emitters": [
+      {
+        "$class": "/Script/Engine.NiagaraEmitter",
+        "EmitterGuid": "ea4edc80cc7996e2814d3083724e08de",
+        "EmitterName": "Flakes",
+        "EmitterUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleEmitterState",
+            "ModuleGuid": "4d29f4166252fe7180436789e4cc661d"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSpawnRate",
+            "ModuleGuid": "9ba72ab2198abdc1e018b2759d8a1fde",
+            "SpawnRate": 900
+          }
+        ],
+        "ParticleSpawnModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleInitializeParticle",
+            "ModuleGuid": "b92e03d0c26cc3f6bf74d2fe7cfb6408",
+            "LifetimeMin": 2.5,
+            "LifetimeMax": 3.5,
+            "Color": [
+              1,
+              1,
+              1,
+              0.85
+            ],
+            "UniformSpriteSizeMin": 5,
+            "UniformSpriteSizeMax": 11
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleShapeLocation",
+            "ModuleGuid": "0ce68442edbe14a2b444d65cde0ebff9",
+            "ShapePrimitive": "Box",
+            "BoxSize": [
+              3600,
+              3600,
+              10
+            ],
+            "Offset": [
+              500,
+              -1200,
+              900
+            ]
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleAddVelocity",
+            "ModuleGuid": "681082381b3e921c387d1f1f1b389171",
+            "Velocity": [
+              0,
+              900,
+              -320
+            ],
+            "VelocityRandomness": [
+              80,
+              120,
+              60
+            ]
+          }
+        ],
+        "ParticleUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleParticleState",
+            "ModuleGuid": "b7cb72284cdb60b6ef2cf2e3c7b2eddc"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleCurlNoiseForce",
+            "ModuleGuid": "4ee2f055530906f6dc009c69a2797720",
+            "NoiseStrength": 140,
+            "NoiseFrequency": 30
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleScaleColor",
+            "ModuleGuid": "4b5e7eef0eabc19743ab0687505703b4",
+            "ScaleCurve": {
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "Time": 1,
+                  "Color": [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "Alpha": {
+                "Keys": [
+                  {
+                    "Time": 0,
+                    "Value": 0,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 0.15,
+                    "Value": 1,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 0.75,
+                    "Value": 1,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 1,
+                    "Value": 0,
+                    "InterpMode": "RCIM_Linear"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSolveForcesAndVelocity",
+            "ModuleGuid": "5f87da8a5345803601b08504c5b16bfd"
+          }
+        ],
+        "Renderers": [
+          {
+            "$class": "/Script/Engine.NiagaraSpriteRendererProperties",
+            "RendererGuid": "d33ad3c058e293ef044d6aebb85e7bf6",
+            "Material": "2e7b45d258ce5f23f07de2bda9b815e6"
+          }
+        ]
+      }
+    ],
+    "bFixedBounds": true,
+    "FixedBounds": {
+      "Min": [
+        -4000,
+        -4000,
+        -4000
+      ],
+      "Max": [
+        4000,
+        4000,
+        4000
+      ],
+      "IsValid": true
+    }
+  }
+}

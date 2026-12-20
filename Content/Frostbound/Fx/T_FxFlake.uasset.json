@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "e9e9155fd9fedc0d810bb448d5c1d28c",
+  "Properties": {
+    "Filter": "TF_Nearest",
+    "MipGenSettings": "TMGS_NoMipmaps",
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 16,
+    "ImportedSizeY": 16
+  },
+  "Payload": "T_FxFlake.png"
+}

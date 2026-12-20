@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "a416f96eb67743c27def48a34e89e26b",
+  "Properties": {
+    "Filter": "TF_Nearest",
+    "MipGenSettings": "TMGS_NoMipmaps",
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 400,
+    "ImportedSizeY": 480
+  },
+  "Payload": "T_ice_wraith.png"
+}

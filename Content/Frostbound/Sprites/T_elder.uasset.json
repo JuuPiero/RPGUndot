@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "8cc5fb2d64535057cf4d27ac83bba4bc",
+  "Properties": {
+    "Filter": "TF_Nearest",
+    "MipGenSettings": "TMGS_NoMipmaps",
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 640,
+    "ImportedSizeY": 480
+  },
+  "Payload": "T_elder.png"
+}

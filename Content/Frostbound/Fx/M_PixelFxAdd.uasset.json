@@ -1,0 +1,197 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "beb11c535a2c5652074f59d06ef9c6c5",
+  "Properties": {
+    "BlendMode": "BLEND_Additive",
+    "ShadingModel": "MSM_Unlit",
+    "TwoSided": true,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "ebfa997f2708e1d90a0a342304b69636",
+        "Texture": "df347c7a7e7a1ee8681ccfa805d718b9",
+        "ParameterName": "Sheet",
+        "Group": "Textures"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "705c0c19e4b6d96d1ad12229c0403faf"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "20028734c2ca463d9fbdda95bf49fc0a",
+        "ParameterName": "Cell",
+        "Group": "Fx",
+        "DefaultValue": [
+          0,
+          0,
+          0.125,
+          0.047619
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "f323271c73be6bc5ada716be72e0b3bb",
+        "ParameterName": "Flip",
+        "Group": "Fx"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "2279d0d08eda64a62492d6072ac7dfdb",
+        "Code": "float2 uv = float2(Flip > 0.5 ? 1.0 - UV.x : UV.x, UV.y);\nreturn (float2(Cell.x, Cell.y) + uv) * float2(Cell.z, Cell.w);",
+        "OutputType": "CMOT_Float2",
+        "Description": "Frame uv",
+        "Inputs": [
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Cell"
+          },
+          {
+            "InputName": "Flip"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -360,
+        "MaterialExpressionEditorY": -170,
+        "MaterialExpressionGuid": "021c0b6e0af05e7a43311f66541023bb",
+        "Code": "return Texture2DSampleLevel(Tex, TexSampler, F, 0.0);",
+        "OutputType": "CMOT_Float4",
+        "Description": "Texel",
+        "Inputs": [
+          {
+            "InputName": "Tex"
+          },
+          {
+            "InputName": "F"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "f3759d02a7d2a634302229657bc33590",
+        "ParameterName": "Tint",
+        "Group": "Fx"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 250,
+        "MaterialExpressionGuid": "87063b12bfa2bdb9e177982d5e6d9772",
+        "ParameterName": "Opacity",
+        "Group": "Fx",
+        "DefaultValue": 1
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 380,
+        "MaterialExpressionGuid": "be07c815fba046fbd95c2abc28772512",
+        "ParameterName": "Intensity",
+        "Group": "Fx",
+        "DefaultValue": 2.2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": 60,
+        "MaterialExpressionGuid": "6dc96c77a992ff98d0000ad26b3dad06",
+        "Code": "return Tx.rgb * Tint.rgb * Intensity * Tx.a * Opacity;",
+        "Description": "Additive light",
+        "Inputs": [
+          {
+            "InputName": "Tx"
+          },
+          {
+            "InputName": "Tint"
+          },
+          {
+            "InputName": "Intensity"
+          },
+          {
+            "InputName": "Opacity"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "705c0c19e4b6d96d1ad12229c0403faf",
+        "OutputIndex": 0,
+        "InputExpression": "2279d0d08eda64a62492d6072ac7dfdb",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "20028734c2ca463d9fbdda95bf49fc0a",
+        "OutputIndex": 0,
+        "InputExpression": "2279d0d08eda64a62492d6072ac7dfdb",
+        "InputName": "Cell"
+      },
+      {
+        "OutputExpression": "f323271c73be6bc5ada716be72e0b3bb",
+        "OutputIndex": 0,
+        "InputExpression": "2279d0d08eda64a62492d6072ac7dfdb",
+        "InputName": "Flip"
+      },
+      {
+        "OutputExpression": "ebfa997f2708e1d90a0a342304b69636",
+        "OutputIndex": 0,
+        "InputExpression": "021c0b6e0af05e7a43311f66541023bb",
+        "InputName": "Tex"
+      },
+      {
+        "OutputExpression": "2279d0d08eda64a62492d6072ac7dfdb",
+        "OutputIndex": 0,
+        "InputExpression": "021c0b6e0af05e7a43311f66541023bb",
+        "InputName": "F"
+      },
+      {
+        "OutputExpression": "021c0b6e0af05e7a43311f66541023bb",
+        "OutputIndex": 0,
+        "InputExpression": "6dc96c77a992ff98d0000ad26b3dad06",
+        "InputName": "Tx"
+      },
+      {
+        "OutputExpression": "f3759d02a7d2a634302229657bc33590",
+        "OutputIndex": 0,
+        "InputExpression": "6dc96c77a992ff98d0000ad26b3dad06",
+        "InputName": "Tint"
+      },
+      {
+        "OutputExpression": "be07c815fba046fbd95c2abc28772512",
+        "OutputIndex": 0,
+        "InputExpression": "6dc96c77a992ff98d0000ad26b3dad06",
+        "InputName": "Intensity"
+      },
+      {
+        "OutputExpression": "87063b12bfa2bdb9e177982d5e6d9772",
+        "OutputIndex": 0,
+        "InputExpression": "6dc96c77a992ff98d0000ad26b3dad06",
+        "InputName": "Opacity"
+      },
+      {
+        "OutputExpression": "6dc96c77a992ff98d0000ad26b3dad06",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

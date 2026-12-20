@@ -1,0 +1,151 @@
+{
+  "elder": {
+    "Name": "Elder Aldous", "Sprite": "elder", "Portrait": "elder",
+    "Schedule": [{ "From": 6, "To": 20.5, "At": "town_square", "Off": [-4, 3], "Face": "front" }, { "From": 20.5, "To": 6, "At": "door_elder", "Off": [-1.5, -2], "Face": "front" }],
+    "Talk": [
+      { "If": "quest:main1=see_elder", "Scene": "elder_1" },
+      { "If": "quest:main1=report", "Scene": "elder_2" },
+      { "If": "quest:main1=find_cedric", "Scene": "elder_hint_cedric" },
+      { "If": "quest:main1=light_town", "Scene": "elder_hint_shrine" },
+      { "If": "flag:game_clear", "Scene": "elder_end" },
+      { "Scene": "elder_idle" }
+    ],
+    "Bark": ["The square used to be full of music this time of year.", "Mind the frost on the cobbles, lad."]
+  },
+  "merchant": {
+    "Name": "Hilda", "Sprite": "merchant", "Portrait": "merchant",
+    "Schedule": [{ "From": 7, "To": 19.5, "At": "market", "Off": [0, 2], "Face": "front" }],
+    "Talk": [
+      { "If": "quest:s_market=return", "Scene": "hilda_cart_done" },
+      { "If": "!quest:s_market && flag:cedric_joined", "Scene": "hilda_cart" },
+      { "Scene": "hilda_shop" }
+    ],
+    "Bark": ["Draughts! Salts! Flasks that go bang!", "Fresh from the coast — mostly."]
+  },
+  "smith": {
+    "Name": "Bram", "Sprite": "smith", "Portrait": "smith",
+    "Schedule": [{ "From": 7, "To": 20, "At": "door_smithy", "Off": [1.5, -2.5], "Face": "front" }],
+    "Talk": [
+      { "If": "quest:s_forge=ore && item:iron_ore>=3", "Scene": "bram_ore_done" },
+      { "If": "!quest:s_forge && quest:main1>=farm", "Scene": "bram_ore" },
+      { "Scene": "bram_shop" }
+    ],
+    "Bark": ["*clang* *clang*", "Steel's only as good as the ore."]
+  },
+  "innkeeper": {
+    "Name": "Marta", "Sprite": "innkeeper", "Portrait": "innkeeper",
+    "Schedule": [{ "From": 0, "To": 24, "At": "door_inn", "Off": [-2, 1.5], "Face": "left" }],
+    "Talk": [{ "Scene": "marta_inn" }],
+    "Bark": ["A warm bed and a hot supper, dear?", "The Gull's Rest never closes."]
+  },
+  "villager_a": {
+    "Name": "Tomas", "Sprite": "villager_m", "Portrait": "villager_m",
+    "Schedule": [{ "From": 7, "To": 19, "At": "fountain", "Off": [3, -4], "Wander": 3 }],
+    "Talk": [{ "If": "quest:main2", "Scene": "tomas_2" }, { "Scene": "tomas_1" }],
+    "Bark": ["Cold enough to freeze the gulls.", "Heard wolves on the moor road last night."]
+  },
+  "villager_b": {
+    "Name": "Elsie", "Sprite": "villager_f", "Portrait": "villager_f",
+    "Schedule": [{ "From": 8, "To": 18, "At": "town_square", "Off": [6, -6], "Wander": 2 }],
+    "Talk": [{ "If": "flag:game_clear", "Scene": "elsie_end" }, { "Scene": "elsie_1" }],
+    "Bark": ["The fountain froze solid on Midsummer's Day.", "Do you think spring will ever come back?"]
+  },
+  "villager_c": {
+    "Name": "Dunstan", "Sprite": "villager_m2", "Portrait": "villager_m2",
+    "Schedule": [{ "From": 7, "To": 21, "At": "docks", "Off": [3, -2], "Wander": 2 }],
+    "Talk": [{ "Scene": "dunstan_1" }],
+    "Bark": ["No fish in a frozen sea.", "The lighthouse used to guide us home."]
+  },
+  "villager_d": {
+    "Name": "Agnes", "Sprite": "villager_f2", "Portrait": "villager_f2",
+    "Schedule": [{ "From": 9, "To": 17, "At": "market", "Off": [-4, -3], "Wander": 2 }],
+    "Talk": [{ "Scene": "agnes_1" }],
+    "Bark": ["Hilda's prices have gone up again.", "Have you seen my husband? He's at the docks, always."]
+  },
+  "guard": {
+    "Name": "Sergeant Osric", "Sprite": "guard", "Portrait": "guard",
+    "Schedule": [{ "From": 6, "To": 22, "At": "town_square", "Off": [22, -3], "Face": "left" }, { "From": 22, "To": 6, "At": "fountain", "Off": [2, 3], "Face": "front" }],
+    "Talk": [{ "If": "quest:main2", "Scene": "osric_2" }, { "Scene": "osric_1" }],
+    "Bark": ["Keep to the roads after dark.", "The watch never sleeps. Mostly."]
+  },
+  "fisher": {
+    "Name": "Old Corwin", "Sprite": "fisher", "Portrait": "fisher",
+    "Schedule": [{ "From": 6, "To": 19, "At": "docks", "Off": [-1, 2], "Face": "left" }, { "From": 19, "To": 24, "At": "lighthouse", "Off": [4, 2], "If": "quest:s_lighthouse=night" }],
+    "Talk": [
+      { "If": "quest:s_lighthouse=night && night", "Scene": "corwin_beacon" },
+      { "If": "quest:s_lighthouse=night", "Scene": "corwin_wait" },
+      { "If": "quest:s_lighthouse=return || quest:s_lighthouse=find && item:corwin_lens", "Scene": "corwin_lens" },
+      { "If": "!quest:s_lighthouse", "Scene": "corwin_1" },
+      { "Scene": "corwin_idle" }
+    ],
+    "Bark": ["Lens, crabs, I'm telling you.", "Sea's not right this year."]
+  },
+  "farmer": {
+    "Name": "Gareth", "Sprite": "farmer", "Portrait": "farmer",
+    "Schedule": [{ "From": 0, "To": 24, "At": "farm", "Off": [3, 2], "Face": "left" }],
+    "Talk": [
+      { "If": "quest:main1=farm", "Scene": "gareth_1" },
+      { "If": "quest:s_bell=rope", "Scene": "gareth_rope" },
+      { "Scene": "gareth_idle" }
+    ],
+    "Bark": ["My fields! Look at my fields!", "Turnips don't grow in snow, I can tell you."]
+  },
+  "priestess": {
+    "Name": "Sister Ysolde", "Sprite": "priestess", "Portrait": "priestess",
+    "Schedule": [{ "From": 6, "To": 20, "At": "chapel_door", "Off": [-2.5, -2], "Face": "front" }],
+    "Talk": [
+      { "If": "quest:s_bell=return && item:bell_rope", "Scene": "ysolde_bell_done" },
+      { "If": "!quest:s_bell && flag:cedric_joined", "Scene": "ysolde_bell" },
+      { "Scene": "ysolde_idle" }
+    ],
+    "Bark": ["Dawn will come. It always does.", "Brother Cedric has a good heart. Tell him I said so."]
+  },
+  "child": {
+    "Name": "Pip", "Sprite": "child", "Portrait": "child",
+    "Schedule": [{ "From": 8, "To": 19, "At": "fountain", "Off": [-3, 3], "Wander": 3 }, { "From": 19, "To": 22, "At": "door_house5", "Off": [1, -2], "If": "quest:s_cat=search", "Face": "front" }],
+    "Talk": [
+      { "If": "quest:s_cat && item:pip_cat", "Scene": "pip_cat_done" },
+      { "If": "!quest:s_cat", "Scene": "pip_cat" },
+      { "Scene": "pip_idle" }
+    ],
+    "Bark": ["Sooty! Soooty!", "I'm going to be a knight too."]
+  },
+  "cedric_npc": {
+    "Name": "Brother Cedric", "Sprite": "cedric", "Portrait": "cedric", "If": "!party:cedric",
+    "Schedule": [{ "From": 0, "To": 24, "At": "chapel_door", "Off": [-3, 2], "Face": "front" }],
+    "Talk": [{ "If": "quest:main1=find_cedric", "Scene": "cedric_join" }, { "Scene": "cedric_wait" }]
+  },
+  "isolde_npc": {
+    "Name": "Isolde", "Sprite": "isolde", "Portrait": "isolde", "If": "!party:isolde && quest:main2",
+    "Schedule": [{ "From": 0, "To": 24, "At": "shrine_isle", "Off": [1.5, -1.5], "Face": "front" }],
+    "Talk": [{ "Scene": "isolde_meet" }]
+  },
+  "wren_npc": {
+    "Name": "Wren", "Sprite": "wren", "Portrait": "wren", "If": "!party:wren && quest:main2>=ravenwood",
+    "Schedule": [{ "From": 0, "To": 24, "At": "hollow", "Off": [5, -3], "Face": "left" }],
+    "Talk": [{ "Scene": "wren_meet" }]
+  },
+  "witch": {
+    "Name": "Morwen", "Sprite": "witch", "Portrait": "witch",
+    "Schedule": [{ "From": 0, "To": 24, "At": "hollow", "Off": [-3, -4], "Face": "right" }],
+    "Talk": [
+      { "If": "!flag:met_morwen && party:wren", "Scene": "morwen_meet" },
+      { "If": "quest:s_herbs=gather && item:moonpetal>=3", "Scene": "morwen_herbs_done" },
+      { "If": "!quest:s_herbs && flag:met_morwen", "Scene": "morwen_herbs" },
+      { "If": "flag:met_morwen", "Scene": "morwen_shop" },
+      { "Scene": "morwen_early" }
+    ],
+    "Bark": ["Heh. Lost, dearie?", "The oaks remember everything."]
+  },
+  "lodgekeeper": {
+    "Name": "Brannoc", "Sprite": "lodgekeeper", "Portrait": "lodgekeeper",
+    "Schedule": [{ "From": 0, "To": 24, "At": "lodge", "Off": [-4, -3], "Face": "front" }],
+    "Talk": [
+      { "If": "quest:main3=lodge", "Scene": "brannoc_1" },
+      { "If": "quest:s_hunt=hunt && flag:wolves_hunted>=5", "Scene": "brannoc_hunt_done" },
+      { "If": "!quest:s_hunt && quest:main3", "Scene": "brannoc_hunt" },
+      { "Scene": "brannoc_shop" }
+    ],
+    "Bark": ["Shut the door, you're letting the warm out!", "Stew's on."]
+  }
+}

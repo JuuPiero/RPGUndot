@@ -1,0 +1,24 @@
+{
+  "Scenes": {
+    "shrine_cold": [
+      { "say": "narrator", "text": "An Ember Shrine. Its brazier is cold, rimed with frost. Nothing you carry can wake it — yet." }
+    ],
+    "shrine_isle": [
+      { "say": "narrator", "text": "A small flame flickers in the brazier, barely alive. Someone has been feeding it by hand." }
+    ],
+    "shrine_lit": [
+      { "heal": true },
+      { "fx": "heal", "at": "player" },
+      { "say": "narrator", "text": "The ember-light washes over the party. Wounds close; weariness lifts." }
+    ],
+    "night_warning": [
+      { "say": "cedric", "mood": "neutral", "text": "It's getting dark. Things that hate the light walk the roads at night — stronger things. We can rest at an inn or a lit shrine if we need to." }
+    ],
+    "blizzard_warning": [
+      { "say": "wren", "mood": "surprised", "text": "Blizzard! Stay close — I can't see my own boots." }
+    ],
+    "defeat": [
+      { "say": "narrator", "text": "The party wakes beside the last shrine they rested at, aching but alive. Some of their gold is gone." }
+    ]
+  }
+}

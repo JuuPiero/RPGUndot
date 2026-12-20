@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "90a648ee14c7ebbadb11b758199b9c37",
+  "Properties": {
+    "Filter": "TF_Nearest",
+    "MipGenSettings": "TMGS_NoMipmaps",
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 640,
+    "ImportedSizeY": 480
+  },
+  "Payload": "T_villager_m2.png"
+}

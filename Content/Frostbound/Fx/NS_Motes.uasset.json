@@ -1,0 +1,148 @@
+{
+  "FileVersion": 1,
+  "Class": "NiagaraSystem",
+  "Guid": "50a4a29ae1ad9d7a4d75e29e20431da3",
+  "Properties": {
+    "NiagaraVersion": 1,
+    "Emitters": [
+      {
+        "$class": "/Script/Engine.NiagaraEmitter",
+        "EmitterGuid": "d71158890abe39abed7aef7c33db4834",
+        "EmitterName": "Motes",
+        "EmitterUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleEmitterState",
+            "ModuleGuid": "4648caed2d893cdced8388e7275ebfca"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSpawnRate",
+            "ModuleGuid": "7d41d961e44286d4f1b57a530fcb75f9",
+            "SpawnRate": 30
+          }
+        ],
+        "ParticleSpawnModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleInitializeParticle",
+            "ModuleGuid": "c44a7e6803555331d9cf4624917b53e7",
+            "LifetimeMin": 5,
+            "LifetimeMax": 8,
+            "Color": [
+              1.2,
+              1.05,
+              0.7,
+              0.7
+            ],
+            "UniformSpriteSizeMin": 2,
+            "UniformSpriteSizeMax": 4
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleShapeLocation",
+            "ModuleGuid": "71bbc71cd286d7ab237912b27c925229",
+            "ShapePrimitive": "Box",
+            "BoxSize": [
+              2400,
+              2400,
+              400
+            ],
+            "Offset": [
+              300,
+              0,
+              200
+            ]
+          }
+        ],
+        "ParticleUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleParticleState",
+            "ModuleGuid": "668806d7b3063adb190a9e0314b57543"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleCurlNoiseForce",
+            "ModuleGuid": "0796f73d81d51a58ed6a37fb78a5ac4d",
+            "NoiseStrength": 30,
+            "NoiseFrequency": 30
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleDrag",
+            "ModuleGuid": "b145c923a0e1b104944596ea5b9e9f3a"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleScaleColor",
+            "ModuleGuid": "cfb7c1330cb8fa5b35be07b875cbdba8",
+            "ScaleCurve": {
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "Time": 1,
+                  "Color": [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "Alpha": {
+                "Keys": [
+                  {
+                    "Time": 0,
+                    "Value": 0,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 0.15,
+                    "Value": 1,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 0.75,
+                    "Value": 1,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 1,
+                    "Value": 0,
+                    "InterpMode": "RCIM_Linear"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSolveForcesAndVelocity",
+            "ModuleGuid": "bfd3ca39108af581ee149d171bc58c37"
+          }
+        ],
+        "Renderers": [
+          {
+            "$class": "/Script/Engine.NiagaraSpriteRendererProperties",
+            "RendererGuid": "b1ccdc2f28ce6eaced156a1e88d777e7",
+            "Material": "5573ef31f431b96cf4c4c978e7edd3e0"
+          }
+        ]
+      }
+    ],
+    "bFixedBounds": true,
+    "FixedBounds": {
+      "Min": [
+        -4000,
+        -4000,
+        -4000
+      ],
+      "Max": [
+        4000,
+        4000,
+        4000
+      ],
+      "IsValid": true
+    }
+  }
+}

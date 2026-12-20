@@ -1,0 +1,158 @@
+{
+  "Scenes": {
+    "isle_ambush": [
+      { "set": "isle_fight" },
+      { "cam": "place:isle_bridge", "dist": 1600, "time": 1 },
+      { "sfx": "growl" },
+      { "say": "cedric", "mood": "surprised", "text": "Hounds on the bridge — and a bog-light with them. They've been waiting for someone." },
+      { "say": "?", "mood": "angry", "text": "Get down!" },
+      { "fx": "fire", "at": "place:isle_bridge", "off": [6, 0] },
+      { "shake": 0.5 },
+      { "say": "rowan", "mood": "surprised", "text": "Someone's throwing fire from the isle!" },
+      { "battle": "isle_ambush" },
+      { "cam": "place:shrine_isle", "dist": 1500, "time": 1.5 },
+      { "say": "isolde", "mood": "neutral", "text": "You can come across now. The hounds belong to the Regent — they hunt anything that walks toward a shrine." },
+      { "quest": "main2", "step": "isle" },
+      { "cam": "follow", "time": 1 }
+    ],
+
+    "isolde_meet": [
+      { "cam": "npc:isolde_npc", "dist": 1300, "time": 1 },
+      { "say": "isolde", "mood": "neutral", "text": "A squire, a priest, and a taper. You must be from Saltmarsh. I felt your shrine wake three days ago — it was like hearing a heartbeat come back." },
+      { "say": "rowan", "text": "You wrote the letter. \"I.\"" },
+      { "say": "isolde", "mood": "surprised", "text": "You found it? Then the courier..." },
+      { "say": "cedric", "mood": "sad", "text": "He didn't make it past the stones. We're sorry." },
+      { "say": "isolde", "mood": "sad", "text": "...So am I. His name was Edric. He used to steal pastries from the keep kitchens for me." },
+      { "say": "isolde", "mood": "neutral", "text": "I'm Isolde. I studied at the Ravenhold academy until the Regent put on the Crown. The Crown is a ward-engine — it draws the cold down from the peaks, and it shields the keep from anything that would stop it." },
+      { "say": "isolde", "mood": "neutral", "text": "But it was built against the four Ember Shrines. If all four burn at once, the ward folds in on itself. The gate opens." },
+      { "say": "isolde", "mood": "happy", "text": "This one I've kept alive with my own fire for a year. Your taper can help it breathe properly again." },
+      { "shrine": "isle" },
+      { "say": "rowan", "mood": "happy", "text": "Two lit. Two to go." },
+      { "say": "isolde", "mood": "neutral", "text": "The Crossroads shrine is dark too — and worse, its embers are gone. Something carried them off into Ravenwood. The trail of cold leads to the hollow beneath the great oaks." },
+      { "choice": [
+        { "text": "\"Come with us.\"", "do": [
+          { "say": "isolde", "mood": "surprised", "text": "Just like that? You don't know anything about me." },
+          { "say": "rowan", "mood": "happy", "text": "I know you held a shrine alone for a year. That's enough." }
+        ] },
+        { "text": "\"Why help us? You're from the court.\"", "do": [
+          { "say": "isolde", "mood": "sad", "text": "Because I'm from the court. I watched it happen and did nothing. I'd like to stop doing nothing." },
+          { "set": "rowan_doubted_isolde" }
+        ] }
+      ] },
+      { "say": "isolde", "mood": "neutral", "text": "...All right. I'll come. My fire and my ice are yours, squire." },
+      { "join": "isolde" },
+      { "remove": "isolde_npc" },
+      { "follow": true },
+      { "say": "isolde", "text": "One more thing: if two of us strike together, our skills can meet in the middle. Watch for the Dual techniques when our Momentum is high." },
+      { "quest": "main2", "step": "ravenwood" },
+      { "cam": "follow", "time": 1 },
+      { "save": true }
+    ],
+
+    "hollow_arrive": [
+      { "set": "hollow_fight" },
+      { "cam": "place:hollow", "dist": 1800, "time": 1.2 },
+      { "music": "none" },
+      { "say": "narrator", "text": "Under the great oaks the snow is grey, and things with caps like dinner plates are dancing in a ring." },
+      { "say": "?", "mood": "angry", "text": "Oi! Strangers! Duck — they spit spores when they're angry, and they're ALWAYS angry!" },
+      { "battle": "hollow_fight" },
+      { "music": "forest" },
+      { "cam": "npc:wren_npc", "dist": 1300, "time": 1 },
+      { "say": "wren", "mood": "happy", "text": "Not bad, for townsfolk! Come here a moment — no, not you, priest, you'll scare the birds." },
+      { "cam": "follow", "time": 1 }
+    ],
+
+    "wren_meet": [
+      { "cam": "npc:wren_npc", "dist": 1300, "time": 1 },
+      { "say": "wren", "mood": "happy", "text": "Wren. Hunter, tracker, occasional borrower of other people's things. You're following the cold trail, right? The one that leads out of the Crossroads." },
+      { "say": "isolde", "text": "The shrine's embers. Did you see who took them?" },
+      { "say": "wren", "mood": "neutral", "text": "Not who. What. Pale things in rotten white robes. They walked right through my traps without touching them. Carried the embers in an iron lantern — like a funeral." },
+      { "say": "cedric", "mood": "surprised", "text": "...White robes." },
+      { "say": "wren", "mood": "neutral", "text": "They went up the hill to the old chapel ruin. Burnt place. Nobody goes there." },
+      { "say": "cedric", "mood": "sad", "text": "The Dawn Brotherhood's chapel. My chapel. Those robes are ours." },
+      { "say": "wren", "mood": "surprised", "text": "Ah. Well. That's... awkward. I'm coming, by the way. Not for you — the Regent's hounds ate my dog. Someone owes me." },
+      { "join": "wren" },
+      { "remove": "wren_npc" },
+      { "follow": true },
+      { "say": "wren", "mood": "happy", "text": "Oh — and there's a witch living in the hollow. Morwen. She's nicer than she looks. Slightly." },
+      { "quest": "main2", "step": "ruins" },
+      { "cam": "follow", "time": 1 }
+    ],
+
+    "morwen_early": [
+      { "say": "witch", "text": "Heh. Lost, dearie? Come back when you've got someone with you who knows the oaks." }
+    ],
+    "morwen_meet": [
+      { "set": "met_morwen" },
+      { "cam": "npc:witch", "dist": 1200, "time": 1 },
+      { "say": "witch", "mood": "happy", "text": "Wren, my little magpie! And you've brought friends. A squire, a priest... and an ember-witch from the keep. My, my." },
+      { "say": "isolde", "mood": "angry", "text": "I'm not a witch. I'm a scholar." },
+      { "say": "witch", "mood": "happy", "text": "That's what I said at your age, dearie." },
+      { "say": "witch", "mood": "neutral", "text": "You're going up against the Crown. Don't deny it, I can smell the shrine-smoke on you. The oaks hear what the wind says, and the wind says the Regent grows colder every night." },
+      { "say": "witch", "mood": "neutral", "text": "I could give you something. A charm of the old wood — it drinks a little of every blow meant for you. But the oaks want something back: when this is done, the wood keeps the Crown's last shard. No questions." },
+      { "say": "cedric", "mood": "angry", "text": "A pact with the forest. The Brotherhood would have called that heresy." },
+      { "say": "wren", "mood": "neutral", "text": "The Brotherhood isn't here. We are." },
+      { "choice": [
+        { "text": "Accept Morwen's pact.", "do": [
+          { "set": "morwen_pact" },
+          { "give": "witch_charm" },
+          { "fx": "shadow", "at": "npc:witch" },
+          { "say": "witch", "mood": "happy", "text": "Wise. The wood remembers its friends." },
+          { "say": "cedric", "mood": "sad", "text": "I hope you know what you've promised, Rowan." }
+        ] },
+        { "text": "Refuse politely.", "do": [
+          { "say": "witch", "mood": "neutral", "text": "Suit yourself. My door's open — for trade, at least." },
+          { "say": "cedric", "mood": "happy", "text": "Thank you, Rowan." }
+        ] }
+      ] },
+      { "say": "witch", "text": "Now. I sell remedies, and I pay well for Moonpetals. They open only at night, mind." },
+      { "cam": "follow", "time": 1 }
+    ],
+
+    "ruins_arrive": [
+      { "cam": "place:chapel_ruins", "dist": 2200, "pitch": -24, "time": 2 },
+      { "music": "none" },
+      { "weather": "fog" },
+      { "say": "narrator", "text": "Black beams. A roof open to the sky. Bells melted into the floor. In the nave, an iron lantern burns with a stolen, sickly flame." },
+      { "say": "cedric", "mood": "sad", "text": "I was on the road the night it burned. I came back at dawn and there was nothing left but this. Twelve brothers. I never found a single one." },
+      { "say": "cedric", "mood": "surprised", "text": "...Until now." },
+      { "sfx": "wail" },
+      { "say": "?", "mood": "angry", "text": "Brother... Cedric... you came... back..." },
+      { "say": "isolde", "mood": "surprised", "text": "Barrow-wights. The Crown's cold raised them — they guard what the Regent tells them to." },
+      { "say": "cedric", "mood": "angry", "text": "Then I'll give them the rest they were denied. Stand with me." },
+      { "battle": "ruins_wights", "lose": [{ "say": "narrator", "text": "The cold claims the chapel once more..." }] },
+      { "weather": "clear" },
+      { "music": "field" },
+      { "cam": "place:chapel_ruins", "dist": 1200, "time": 1 },
+      { "say": "cedric", "mood": "sad", "text": "\"Dawn that was, dawn that will be.\" Go home, brothers. All of you." },
+      { "flash": "white" },
+      { "say": "narrator", "text": "Under the altar stone, wrapped in an old banner, Cedric finds a staff of pale ash crowned with gold." },
+      { "give": "dawn_staff" },
+      { "say": "cedric", "mood": "surprised", "text": "The Dawnstave. The Abbot hid it. He knew. He knew they'd come for it, and he hid it so I'd find it." },
+      { "say": "wren", "mood": "happy", "text": "Nice stick." },
+      { "say": "cedric", "mood": "happy", "text": "...Yes. It's a very nice stick." },
+      { "set": "cedric_arc" },
+      { "say": "isolde", "text": "And the lantern — the Crossroads embers are still inside. Rowan, your taper. We can carry them back." },
+      { "quest": "main2", "step": "crossroads" },
+      { "cam": "follow", "time": 1 },
+      { "save": true }
+    ],
+
+    "shrine_crossroads": [
+      { "cam": "place:shrine_crossroads", "dist": 1500, "time": 1.2 },
+      { "say": "narrator", "text": "The Crossroads shrine stands where four roads meet: to the sea, to the moor, to the wood, and north, to the mountains." },
+      { "say": "rowan", "text": "Here goes." },
+      { "shrine": "crossroads" },
+      { "say": "isolde", "mood": "happy", "text": "Three. I can feel the ward straining against them, even from here. Like a door with someone leaning on it." },
+      { "say": "wren", "mood": "neutral", "text": "And the last one's up there, I suppose. In the mountains. In the snow. Where the wolves are." },
+      { "say": "isolde", "mood": "neutral", "text": "The Frostspine Pass. There's a hunting lodge halfway up — the keeper, Brannoc, never left, even when the snow came." },
+      { "quest": "main2", "done": true },
+      { "fade": "out", "time": 1 },
+      { "banner": "Act III", "sub": "Into the Frostspine" },
+      { "quest": "main3", "step": "lodge" },
+      { "fade": "in", "time": 1 },
+      { "cam": "follow", "time": 1 },
+      { "save": true }
+    ]
+  }
+}

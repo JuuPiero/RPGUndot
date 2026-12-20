@@ -1,0 +1,170 @@
+{
+  "Scenes": {
+    "intro": [
+      { "music": "none" },
+      { "fade": "out", "time": 0 },
+      { "time": 7 },
+      { "weather": "clear" },
+      { "cam": "place:lighthouse", "off": [30, 60], "dist": 4200, "pitch": -18, "yaw": 30, "time": 0 },
+      { "fade": "in", "time": 2.5 },
+      { "music": "title" },
+      { "title": "The Frostbound Crown" },
+      { "say": "narrator", "text": "A year ago, Regent Malachar of Aldmere set a crown of ice upon his brow." },
+      { "cam": "place:town_square", "off": [0, 0], "dist": 3600, "pitch": -26, "yaw": 10, "time": 6 },
+      { "say": "narrator", "text": "That night the first snow fell on Ravenhold. It never stopped. Each month the winter creeps further down the Frostspine — over the moor, through the wood, toward the sea." },
+      { "say": "narrator", "text": "Only the four Ember Shrines still hold it back. And last night, the flame of Saltmarsh went out." },
+      { "cam": "player", "time": 3 },
+      { "music": "town" },
+      { "banner": "Saltmarsh Harbour", "sub": "Act I — The Last Ember" },
+      { "emote": "player", "icon": "!" },
+      { "say": "rowan", "mood": "surprised", "text": "Cold. Colder than yesterday. The fountain's iced over again..." },
+      { "say": "rowan", "mood": "neutral", "text": "Elder Aldous wanted me at the square at first light. Better not keep him waiting." },
+      { "quest": "main1", "step": "see_elder" },
+      { "set": "intro_done" }
+    ],
+
+    "not_yet": [
+      { "say": "rowan", "mood": "neutral", "text": "The moor road. Not yet — the Elder's waiting for me back in town." },
+      { "move": "player", "to": "place:town_square", "off": [24, -2], "time": 1.2 }
+    ],
+
+    "elder_1": [
+      { "cam": "npc:elder", "dist": 1300, "time": 1 },
+      { "say": "elder", "mood": "sad", "text": "Rowan. Thank the dawn. You felt it too, didn't you? The air changed in the night." },
+      { "say": "rowan", "mood": "neutral", "text": "The shrine?" },
+      { "say": "elder", "mood": "sad", "text": "Cold as a grave stone. Sixty years I've tended that flame, and I watched it gutter out like a cheap candle." },
+      { "say": "elder", "mood": "neutral", "text": "There were four Ember Shrines once: here, on the Isle of Mirrormere, at the Crossroads, and high in the Frostspine Pass. Together they keep the winter from swallowing the whole kingdom." },
+      { "say": "elder", "mood": "neutral", "text": "This taper was lit from our flame before it died. It may hold enough fire to wake the shrine again — if a steady hand carries it." },
+      { "give": "shrine_key" },
+      { "say": "rowan", "mood": "happy", "text": "A steady hand. You mean mine?" },
+      { "say": "elder", "mood": "happy", "text": "I mean yours AND Brother Cedric's. The shrine answers prayer as much as fire. Fetch him from the chapel on the east side of town." },
+      { "choice": [
+        { "text": "\"I'll bring him.\"", "do": [{ "say": "elder", "mood": "happy", "text": "Good lad. Your father would be proud." }] },
+        { "text": "\"Cedric hasn't prayed in a year.\"", "do": [
+          { "say": "elder", "mood": "sad", "text": "No. Not since the Brotherhood's chapel burned. But he still lights the candles every morning. Remind him why." },
+          { "set": "rowan_blunt" }
+        ] }
+      ] },
+      { "quest": "main1", "step": "find_cedric" },
+      { "cam": "follow", "time": 1 }
+    ],
+    "elder_hint_cedric": [
+      { "say": "elder", "text": "The chapel's on the east side of the square, past the inn. Cedric will be by the door — he always is." }
+    ],
+    "elder_hint_shrine": [
+      { "say": "elder", "text": "The shrine stands south-east of the square, on the little rise. Go on — before the taper cools." }
+    ],
+
+    "cedric_wait": [
+      { "say": "cedric", "mood": "neutral", "text": "The candles won't light themselves, I'm afraid. Was there something you needed?" }
+    ],
+    "cedric_join": [
+      { "cam": "npc:cedric_npc", "dist": 1300, "time": 1 },
+      { "say": "cedric", "mood": "surprised", "text": "Rowan? You're out of breath. Don't tell me the frost finally got the Elder's knees." },
+      { "say": "rowan", "text": "The shrine's gone out. The Elder says it needs the taper — and a prayer. Yours." },
+      { "say": "cedric", "mood": "sad", "text": "..." },
+      { "say": "cedric", "mood": "sad", "text": "I said my last real prayer on the night the Brotherhood's chapel burned. I'm not sure there's anyone left to hear the next one." },
+      { "if": "flag:rowan_blunt", "then": [
+        { "say": "rowan", "mood": "angry", "text": "Then say it for us. For Saltmarsh. We'll do the listening." }
+      ], "else": [
+        { "say": "rowan", "text": "Then come and find out. I'll be right next to you either way." }
+      ] },
+      { "say": "cedric", "mood": "happy", "text": "...Hah. You sound like your father. Very well, squire. Lead on." },
+      { "join": "cedric" },
+      { "set": "cedric_joined" },
+      { "remove": "cedric_npc" },
+      { "follow": true },
+      { "say": "cedric", "text": "One more thing — the beasts on the roads have grown bold. If anything jumps us, watch its rhythm. Strike as the blow lands, guard as theirs does." },
+      { "quest": "main1", "step": "light_town" },
+      { "cam": "follow", "time": 1 }
+    ],
+
+    "shrine_town": [
+      { "cam": "place:shrine_town", "dist": 1500, "time": 1.2 },
+      { "say": "narrator", "text": "The shrine is a ring of old stones around a cold iron brazier. Frost has crept into every crack." },
+      { "say": "cedric", "mood": "neutral", "text": "Hold the taper to the bowl. I'll... I'll try to remember the words." },
+      { "shake": 0.4 },
+      { "sfx": "growl" },
+      { "emote": "player", "icon": "!" },
+      { "say": "rowan", "mood": "surprised", "text": "Something's coming out of the drains — slimes!" },
+      { "say": "cedric", "mood": "angry", "text": "Sea-slimes, drawn by the cold. Remember: press when your blade meets them. Press again when they strike, to guard!" },
+      { "battle": "tutorial" },
+      { "cam": "place:shrine_town", "dist": 1100, "time": 1 },
+      { "say": "cedric", "mood": "neutral", "text": "\"Dawn that was, dawn that will be — keep this flame until the morning.\"" },
+      { "shrine": "town" },
+      { "say": "cedric", "mood": "surprised", "text": "It... it answered. It actually answered." },
+      { "say": "rowan", "mood": "happy", "text": "Told you someone was listening." },
+      { "say": "narrator", "text": "The Ember Shrine burns again. Lit shrines restore the party, save your journey, and let you travel between them." },
+      { "wait": 0.5 },
+      { "sfx": "bell" },
+      { "say": "guard", "mood": "surprised", "text": "Rowan! Brother! Gareth's boy just ran in from the moor road — something tore up their farm in the night. Something big." },
+      { "quest": "main1", "step": "farm" },
+      { "say": "cedric", "text": "Gareth's farm is east, then south off the coast road. We should go while it's light." },
+      { "cam": "follow", "time": 1 }
+    ],
+
+    "gareth_1": [
+      { "cam": "npc:farmer", "dist": 1300, "time": 1 },
+      { "say": "farmer", "mood": "angry", "text": "Look at it! Fences down, barn half open, my turnips trampled to soup!" },
+      { "say": "rowan", "text": "Wolves?" },
+      { "say": "farmer", "mood": "surprised", "text": "Wolves don't leave tracks as wide as a cart. It was a boar. A great grey thing with frost on its back, tusks like scythes." },
+      { "say": "farmer", "mood": "sad", "text": "It went south-west toward the Standing Stones. That's where it beds down — that's where the old courier road used to run." },
+      { "say": "cedric", "mood": "neutral", "text": "Grimtusk. The shepherds' tales call it that. It never came down from the moor before." },
+      { "say": "farmer", "text": "Take this, for your trouble. My wife's stew — it'll warm the lot of you." },
+      { "give": "warm_stew", "count": 2 },
+      { "quest": "main1", "step": "stones" },
+      { "cam": "follow", "time": 1 }
+    ],
+
+    "grimtusk": [
+      { "cam": "place:stones", "dist": 2000, "time": 1.5 },
+      { "music": "none" },
+      { "say": "narrator", "text": "Seven stones stand in a ring, white with rime. In their middle, something enormous is breathing." },
+      { "shake": 0.6 },
+      { "sfx": "roar" },
+      { "say": "rowan", "mood": "surprised", "text": "That's not a boar. That's a hill with tusks." },
+      { "say": "cedric", "mood": "angry", "text": "It's frost-maddened. Look at its eyes! Rowan — fire. Fire and timing!" },
+      { "battle": "grimtusk", "lose": [{ "say": "narrator", "text": "The party falls back to the last shrine..." }] },
+      { "set": "grimtusk_down" },
+      { "cam": "place:stones", "dist": 1300, "time": 1 },
+      { "say": "cedric", "mood": "sad", "text": "Rest now, old one. It wasn't you who chose this." },
+      { "say": "rowan", "mood": "surprised", "text": "Cedric, over here — there's someone under the snow. A rider. Frozen solid." },
+      { "say": "cedric", "mood": "sad", "text": "A courier. Ravenhold's colours. He must have been caught on the moor road weeks ago." },
+      { "give": "seal_letter" },
+      { "say": "rowan", "text": "There's a letter. The Regent's seal — but it's been opened and sealed again." },
+      { "say": "cedric", "mood": "neutral", "text": "Then it was never meant for the Regent at all. Let's take it to the Elder." },
+      { "quest": "main1", "step": "report" },
+      { "music": "field" },
+      { "cam": "follow", "time": 1 }
+    ],
+
+    "elder_2": [
+      { "cam": "npc:elder", "dist": 1300, "time": 1 },
+      { "say": "elder", "mood": "happy", "text": "Grimtusk, slain? By the dawn, lad. Your father couldn't have done better." },
+      { "say": "rowan", "text": "We found this on a courier by the stones." },
+      { "take": "seal_letter" },
+      { "say": "elder", "mood": "surprised", "text": "\"To any keeper of an Ember Shrine. The Crown's ward is bound to the four flames. If they burn together, the gate of Ravenhold cannot hold. — I.\"" },
+      { "say": "elder", "mood": "neutral", "text": "\"I\". There is a scholar who has lived on the Isle of Mirrormere since winter came. A woman from the court, they say. It must be her." },
+      { "say": "cedric", "mood": "neutral", "text": "If the shrines can break the ward... then someone could walk into Ravenhold and end this." },
+      { "say": "elder", "mood": "sad", "text": "Someone. Yes. I'd hoped it would be someone older." },
+      { "say": "rowan", "mood": "angry", "text": "There isn't anyone older, Elder. There's us." },
+      { "say": "elder", "mood": "happy", "text": "...So there is. Go east along the coast road, then north to the mere. The bridge to the isle is on the north shore." },
+      { "quest": "main1", "done": true },
+      { "fade": "out", "time": 1 },
+      { "banner": "Act II", "sub": "The Scholar of the Isle" },
+      { "quest": "main2", "step": "isle" },
+      { "fade": "in", "time": 1 },
+      { "cam": "follow", "time": 1 },
+      { "save": true }
+    ],
+
+    "elder_idle": [
+      { "if": "quest:main3", "then": [{ "say": "elder", "text": "The pass is no place for the faint-hearted. Dress warm — Brannoc's lodge is the last fire before the keep." }], "else": [
+        { "if": "quest:main2", "then": [{ "say": "elder", "text": "Mirrormere, then Ravenwood... You're carrying the whole kingdom's hope in a taper, lad. Don't drop it." }], "else": [{ "say": "elder", "text": "Go carefully." }] }
+      ] }
+    ],
+    "elder_end": [
+      { "say": "elder", "mood": "happy", "text": "Listen. Hear that? Gulls. Real, noisy, spring gulls. I'd forgotten how much I hated them. I've never been so glad." }
+    ]
+  }
+}

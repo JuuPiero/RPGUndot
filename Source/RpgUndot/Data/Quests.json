@@ -1,0 +1,109 @@
+{
+  "main1": {
+    "Name": "The Last Ember", "Kind": "main", "Giver": "elder", "Act": 1,
+    "Desc": "The Ember Shrine of Saltmarsh went cold in the night. Without its flame, the Regent's winter will reach the harbour within the month.",
+    "Steps": {
+      "see_elder": { "Text": "Elder Aldous is waiting for you at the town square.", "Target": "npc:elder" },
+      "find_cedric": { "Text": "Fetch Brother Cedric from the chapel on the east side of town.", "Target": "npc:cedric_npc" },
+      "light_town": { "Text": "Rekindle the Ember Shrine south-east of the square with the Ember Taper.", "Target": "shrine:town" },
+      "farm": { "Text": "Gareth's farm on the moor road was attacked. Find out what happened.", "Target": "npc:farmer" },
+      "stones": { "Text": "Track the great boar to the Standing Stones of Brackenmoor.", "Target": "place:stones" },
+      "report": { "Text": "Bring the courier's sealed letter to Elder Aldous.", "Target": "npc:elder" }
+    },
+    "Reward": { "XP": 60, "Gold": 150, "Items": [["potion", 3]] }
+  },
+  "main2": {
+    "Name": "The Scholar of the Isle", "Kind": "main", "Giver": "elder", "Act": 2,
+    "Desc": "The letter named a scholar on the Isle of Mirrormere who knows how the Ember Shrines bind the Regent's ward.",
+    "Steps": {
+      "isle": { "Text": "Cross the bridge to the little isle in Mirrormere and find the scholar.", "Target": "place:isle_bridge" },
+      "ravenwood": { "Text": "The Crossroads shrine's flame was carried into Ravenwood. Search the hollow beneath the oaks.", "Target": "place:hollow" },
+      "ruins": { "Text": "Wren says the wraiths nest in the Dawn Brotherhood's ruined chapel on the hill.", "Target": "place:chapel_ruins" },
+      "crossroads": { "Text": "Return the stolen flame to the Crossroads shrine.", "Target": "shrine:crossroads" }
+    },
+    "Reward": { "XP": 200, "Gold": 300, "Items": [["hi_potion", 2], ["ether", 2]] }
+  },
+  "main3": {
+    "Name": "Into the Frostspine", "Kind": "main", "Giver": "isolde", "Act": 3,
+    "Desc": "The last shrine burns — or burned — in the Frostspine Pass, below Ravenhold Keep.",
+    "Steps": {
+      "lodge": { "Text": "Climb the pass road to the hunting lodge.", "Target": "npc:lodgekeeper" },
+      "tarn": { "Text": "The pass shrine's ember was swallowed by the troll of the frozen tarn. Go up to the tarn.", "Target": "place:tarn" },
+      "light_pass": { "Text": "Rekindle the pass shrine beside the lodge.", "Target": "shrine:pass" }
+    },
+    "Reward": { "XP": 400, "Gold": 500, "Items": [["phoenix", 2]] }
+  },
+  "main4": {
+    "Name": "The Frostbound Crown", "Kind": "main", "Giver": "isolde", "Act": 4,
+    "Desc": "With all four shrines lit, the ward on Ravenhold's gate must fail. Malachar waits on his throne.",
+    "Steps": {
+      "gate": { "Text": "Climb to the gate of Ravenhold Keep.", "Target": "place:keep_gate" },
+      "court": { "Text": "Fight through the keep's courtyard.", "Target": "place:keep_court" },
+      "throne": { "Text": "Face the Regent in the throne hall.", "Target": "place:keep_throne" }
+    }
+  },
+  "s_lighthouse": {
+    "Name": "The Dark Lamp", "Kind": "side", "Giver": "fisher",
+    "Desc": "The Saltmarsh lighthouse has been dark since its great lens was stolen by crabs (Corwin swears this is what happened).",
+    "Steps": {
+      "find": { "Text": "Find the lighthouse lens somewhere on the shore south of the harbour.", "Target": "place:lighthouse" },
+      "return": { "Text": "Bring the lens back to Old Corwin.", "Target": "npc:fisher" },
+      "night": { "Text": "Meet Corwin at the lighthouse after dark to light the beacon.", "Target": "place:lighthouse" }
+    },
+    "Reward": { "XP": 80, "Gold": 200, "Items": [["lucky_coin", 1]] }
+  },
+  "s_cat": {
+    "Name": "Where Is Sooty?", "Kind": "side", "Giver": "child",
+    "Desc": "Pip's cat ran off. Pip says Sooty only comes out at night, \"when the fireflies are out\".",
+    "Steps": {
+      "search": { "Text": "Look for Sooty by the shore of Mirrormere — at night.", "Target": "place:mere_shore" },
+      "return": { "Text": "Bring Sooty home to Pip.", "Target": "npc:child" }
+    },
+    "Reward": { "XP": 60, "Items": [["swift_band", 1]] }
+  },
+  "s_bell": {
+    "Name": "The Silent Bell", "Kind": "side", "Giver": "priestess",
+    "Desc": "The chapel bell's rope rotted through in the frost. Sister Ysolde wants the dawn bell to ring again.",
+    "Steps": {
+      "rope": { "Text": "Gareth keeps spare hemp rope at his farm. Ask for it.", "Target": "npc:farmer" },
+      "return": { "Text": "Bring the bell-rope to Sister Ysolde.", "Target": "npc:priestess" }
+    },
+    "Reward": { "XP": 60, "Items": [["holy_water", 3], ["regen_band", 1]] }
+  },
+  "s_forge": {
+    "Name": "Steel for Saltmarsh", "Kind": "side", "Giver": "smith",
+    "Desc": "Bram can forge better gear — if someone brings him ore from the Brackenmoor stones.",
+    "Steps": {
+      "ore": { "Text": "Gather 3 Iron Ore (outcrops near the Standing Stones, or from boars).", "Target": "place:stones" },
+      "return": { "Text": "Bring the ore to Bram at the smithy.", "Target": "npc:smith" }
+    },
+    "Reward": { "XP": 50, "Items": [["chain_mail", 1]] }
+  },
+  "s_herbs": {
+    "Name": "The Witch's Errand", "Kind": "side", "Giver": "witch",
+    "Desc": "Morwen needs Moonpetals for a remedy. They only open at night.",
+    "Steps": {
+      "gather": { "Text": "Gather 3 Moonpetals. They bloom after dark in Ravenwood and by the mere.", "Target": "place:hollow" },
+      "return": { "Text": "Bring the Moonpetals to Morwen.", "Target": "npc:witch" }
+    },
+    "Reward": { "XP": 90, "Items": [["ether", 3]] }
+  },
+  "s_hunt": {
+    "Name": "The Lodge Hunt", "Kind": "side", "Giver": "lodgekeeper",
+    "Desc": "Frost wolves have been circling Brannoc's lodge. He wants the pack thinned.",
+    "Steps": {
+      "hunt": { "Text": "Defeat 5 Frost Wolves in the Frostspine Pass.", "Target": "place:pass_foot" },
+      "return": { "Text": "Tell Brannoc the pack is broken.", "Target": "npc:lodgekeeper" }
+    },
+    "Reward": { "XP": 260, "Items": [["fur_mantle", 2]] }
+  },
+  "s_market": {
+    "Name": "Hilda's Spilled Cart", "Kind": "side", "Giver": "merchant",
+    "Desc": "Slimes ambushed Hilda's cart on the coast road and her crates went everywhere.",
+    "Steps": {
+      "crates": { "Text": "Recover Hilda's 3 crates along the coast road east of town.", "Target": "place:crossroads" },
+      "return": { "Text": "Return to Hilda at the market.", "Target": "npc:merchant" }
+    },
+    "Reward": { "XP": 50, "Gold": 150, "Items": [["fire_flask", 2]] }
+  }
+}

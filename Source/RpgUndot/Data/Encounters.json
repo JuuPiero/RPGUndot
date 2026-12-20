@@ -1,0 +1,76 @@
+{
+  "Regions": {
+    "saltmarsh": { "Music": "town", "Battleground": "coast", "Groups": [], "Spawns": [] },
+    "coast": {
+      "Music": "coast", "Battleground": "coast",
+      "Groups": [
+        { "Id": "c1", "Leader": "brine_slime", "Enemies": ["brine_slime", "brine_slime"] },
+        { "Id": "c2", "Leader": "reef_crab", "Enemies": ["reef_crab", "brine_slime"] },
+        { "Id": "c3", "Leader": "moor_hound", "Enemies": ["moor_hound", "brine_slime"], "Night": true }
+      ],
+      "Spawns": [{ "Road": "Coast", "T": 0.3, "Spread": 8 }, { "Place": "lighthouse", "Off": [10, 18], "Spread": 8 }, { "Place": "docks", "Off": [-14, -40], "Spread": 6 }]
+    },
+    "mirrormere": {
+      "Music": "field", "Battleground": "field",
+      "Groups": [
+        { "Id": "m1", "Leader": "brine_slime", "Enemies": ["brine_slime", "reef_crab", "brine_slime"] },
+        { "Id": "m2", "Leader": "moor_hound", "Enemies": ["moor_hound", "moor_hound"] },
+        { "Id": "m3", "Leader": "shroomling", "Enemies": ["shroomling", "brine_slime"] },
+        { "Id": "m4", "Leader": "bog_wisp", "Enemies": ["bog_wisp", "gloom_bat"], "Night": true }
+      ],
+      "Spawns": [{ "Road": "Coast", "T": 0.45, "Spread": 10 }, { "Road": "Coast", "T": 0.75, "Spread": 10 }, { "Place": "mere_shore", "Off": [-10, -12], "Spread": 8 }, { "Road": "North", "T": 0.12, "Spread": 10 }, { "Place": "crossroads", "Off": [12, 10], "Spread": 8 }]
+    },
+    "brackenmoor": {
+      "Music": "moor", "Battleground": "moor",
+      "Groups": [
+        { "Id": "b1", "Leader": "moor_hound", "Enemies": ["moor_hound", "moor_hound", "brine_slime"] },
+        { "Id": "b2", "Leader": "thornback_boar", "Enemies": ["thornback_boar", "moor_hound"] },
+        { "Id": "b3", "Leader": "bog_wisp", "Enemies": ["bog_wisp", "bog_wisp"], "Night": true }
+      ],
+      "Spawns": [{ "Road": "Moor", "T": 0.25, "Spread": 10 }, { "Road": "Moor", "T": 0.5, "Spread": 10 }, { "Road": "Moor", "T": 0.75, "Spread": 10 }, { "Place": "farm", "Off": [16, 14], "Spread": 8 }]
+    },
+    "ravenwood": {
+      "Music": "forest", "Battleground": "forest",
+      "Groups": [
+        { "Id": "w1", "Leader": "shroomling", "Enemies": ["shroomling", "shroomling"] },
+        { "Id": "w2", "Leader": "gloom_bat", "Enemies": ["gloom_bat", "shroomling", "gloom_bat"] },
+        { "Id": "w3", "Leader": "moor_hound", "Enemies": ["moor_hound", "shroomling", "moor_hound"] },
+        { "Id": "w4", "Leader": "barrow_wight", "Enemies": ["barrow_wight", "gloom_bat"], "Night": true }
+      ],
+      "Spawns": [{ "Road": "Wood", "T": 0.3, "Spread": 10 }, { "Road": "Wood", "T": 0.55, "Spread": 10 }, { "Road": "Wood", "T": 0.8, "Spread": 10 }, { "Place": "chapel_ruins", "Off": [14, -10], "Spread": 8 }]
+    },
+    "frostspine": {
+      "Music": "mountain", "Battleground": "snow",
+      "Groups": [
+        { "Id": "f1", "Leader": "frost_wolf", "Enemies": ["frost_wolf", "frost_wolf"] },
+        { "Id": "f2", "Leader": "ice_wraith", "Enemies": ["ice_wraith", "frost_imp"] },
+        { "Id": "f3", "Leader": "frost_imp", "Enemies": ["frost_imp", "frost_wolf", "frost_imp"] },
+        { "Id": "f4", "Leader": "frost_wolf", "Enemies": ["frost_wolf", "frost_wolf", "frost_wolf"], "Night": true }
+      ],
+      "Spawns": [{ "Road": "North", "T": 0.45, "Spread": 10 }, { "Road": "North", "T": 0.55, "Spread": 10 }, { "Road": "North", "T": 0.72, "Spread": 10 }, { "Road": "Tarn", "T": 0.4, "Spread": 10 }, { "Road": "Tarn", "T": 0.75, "Spread": 10 }, { "Road": "North", "T": 0.85, "Spread": 8 }]
+    },
+    "ravenhold": {
+      "Music": "keep", "Battleground": "keep",
+      "Groups": [
+        { "Id": "k1", "Leader": "gargoyle", "Enemies": ["gargoyle", "frost_imp"] },
+        { "Id": "k2", "Leader": "regent_knight", "Enemies": ["regent_knight", "ice_wraith"] },
+        { "Id": "k3", "Leader": "frost_mage", "Enemies": ["frost_mage", "frost_wolf", "frost_wolf"] }
+      ],
+      "Spawns": [{ "Road": "North", "T": 0.95, "Spread": 6, "If": "flag:ward_broken" }, { "Place": "keep_court", "Off": [-6, -12], "Spread": 5, "If": "flag:ward_broken" }]
+    }
+  },
+  "Bosses": {
+    "tutorial": { "Enemies": ["brine_slime", "brine_slime"], "Music": "battle" },
+    "crab_guard": { "Enemies": ["reef_crab", "reef_crab", "brine_slime"], "Music": "battle" },
+    "grimtusk": { "Enemies": ["thornback_boar", "grimtusk", "thornback_boar"], "Music": "boss" },
+    "isle_ambush": { "Enemies": ["moor_hound", "bog_wisp", "moor_hound"], "Music": "battle" },
+    "hollow_fight": { "Enemies": ["shroomling", "gloom_bat", "shroomling"], "Music": "battle" },
+    "ruins_wights": { "Enemies": ["barrow_wight", "barrow_wight"], "Music": "boss", "Scale": { "HP": 2.2, "Atk": 1.5, "Spd": 1.4, "Shield": 3 } },
+    "ruins_guard": { "Enemies": ["barrow_wight", "gloom_bat", "gloom_bat"], "Music": "battle" },
+    "tarn_guard": { "Enemies": ["ice_wraith", "frost_wolf", "ice_wraith"], "Music": "battle" },
+    "snow_troll": { "Enemies": ["frost_imp", "snow_troll", "frost_imp"], "Music": "boss", "Scale": { "HP": 1, "Atk": 1.2, "Spd": 1.5, "Shield": 2 } },
+    "keep_gargoyles": { "Enemies": ["gargoyle", "gargoyle"], "Music": "boss", "Scale": { "HP": 2, "Atk": 1.5, "Spd": 1.5, "Shield": 4 } },
+    "keep_guard": { "Enemies": ["regent_knight", "frost_mage", "regent_knight"], "Music": "boss", "Scale": { "HP": 1.6, "Atk": 1, "Spd": 1.15 } },
+    "malachar": { "Enemies": ["malachar"], "Music": "final" }
+  }
+}

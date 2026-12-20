@@ -1,0 +1,240 @@
+{
+  "FileVersion": 1,
+  "Class": "NiagaraSystem",
+  "Guid": "2245edd85d1d6f604d0ba88b852e40ec",
+  "Properties": {
+    "NiagaraVersion": 1,
+    "Emitters": [
+      {
+        "$class": "/Script/Engine.NiagaraEmitter",
+        "EmitterGuid": "b16e5de4fe0a0699837e6cfcbba68b2d",
+        "EmitterName": "Sparks",
+        "EmitterUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleEmitterState",
+            "ModuleGuid": "b5ee66d07bcc58a2d3fa9076297bd870",
+            "LoopBehavior": "Once",
+            "LoopDuration": 0.8
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSpawnBurstInstantaneous",
+            "ModuleGuid": "e721208f3c271a2d3e7ffd1008dd9c4e",
+            "SpawnCount": 60
+          }
+        ],
+        "ParticleSpawnModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleInitializeParticle",
+            "ModuleGuid": "188dfcd214e23f85d60e16d74409cedc",
+            "LifetimeMin": 0.35,
+            "LifetimeMax": 0.8,
+            "ColorMode": "Random",
+            "Color": [
+              2.4,
+              2,
+              4.5,
+              1
+            ],
+            "ColorMax": [
+              4,
+              4,
+              5,
+              1
+            ],
+            "SpriteSizeMode": "RandomNonUniform",
+            "SpriteSize": [
+              2,
+              10
+            ],
+            "SpriteSizeMax": [
+              3.5,
+              22
+            ],
+            "SpriteRotationMode": "Unset"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleShapeLocation",
+            "ModuleGuid": "cbd0f6ad2515bb56892671343f635d94",
+            "SphereRadius": 12
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleAddVelocity",
+            "ModuleGuid": "c3af7be0123c058b86e2faf8f253c782",
+            "VelocityMode": "FromPoint",
+            "VelocitySpeedMin": 400,
+            "VelocitySpeedMax": 900
+          }
+        ],
+        "ParticleUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleParticleState",
+            "ModuleGuid": "fe5347c3548c7c9112cd2b459bfe78a6"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleGravityForce",
+            "ModuleGuid": "881bac4e0017478d6ac33fbf05edbdb0",
+            "Gravity": [
+              0,
+              0,
+              -600
+            ]
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleDrag",
+            "ModuleGuid": "3025d8c74afc9666da9e0740ba3f15c0",
+            "Drag": 1.5
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleScaleColor",
+            "ModuleGuid": "c3721c932c857a62920632f11b8d741e",
+            "ScaleCurve": {
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "Time": 1,
+                  "Color": [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "Alpha": {
+                "Keys": [
+                  {
+                    "Time": 0,
+                    "Value": 0,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 0.15,
+                    "Value": 1,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 0.75,
+                    "Value": 1,
+                    "InterpMode": "RCIM_Linear"
+                  },
+                  {
+                    "Time": 1,
+                    "Value": 0,
+                    "InterpMode": "RCIM_Linear"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSolveForcesAndVelocity",
+            "ModuleGuid": "4146a2aded628ef73abfb06d7762a066"
+          }
+        ],
+        "Renderers": [
+          {
+            "$class": "/Script/Engine.NiagaraSpriteRendererProperties",
+            "RendererGuid": "cc0e376ea2867d4832cb5dce47b79228",
+            "Material": "32bdf97a6656a55892e0a0bab97d10b1",
+            "Alignment": "VelocityAligned"
+          }
+        ]
+      },
+      {
+        "$class": "/Script/Engine.NiagaraEmitter",
+        "EmitterGuid": "1114009520ca788c1d01dfda13b7e6e8",
+        "EmitterName": "Glow",
+        "EmitterUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleEmitterState",
+            "ModuleGuid": "e13860ca897aefb7feb7529e5c076606",
+            "LoopBehavior": "Once",
+            "LoopDuration": 0.4
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSpawnBurstInstantaneous",
+            "ModuleGuid": "805b8636a041c63db3f20eaf451d246a",
+            "SpawnCount": 3
+          }
+        ],
+        "ParticleSpawnModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleInitializeParticle",
+            "ModuleGuid": "8b1dc522cd2501a5b8dd31a218ca3632",
+            "LifetimeMin": 0.25,
+            "LifetimeMax": 0.4,
+            "Color": [
+              2.4,
+              2,
+              4.5,
+              1
+            ],
+            "UniformSpriteSizeMin": 90,
+            "UniformSpriteSizeMax": 150
+          }
+        ],
+        "ParticleUpdateModules": [
+          {
+            "$class": "/Script/Engine.NiagaraModuleParticleState",
+            "ModuleGuid": "21c358f46059ff90c673897e5cea0a8f"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleScaleSpriteSize",
+            "ModuleGuid": "5bb7fa7c5433113429277567253ae065",
+            "ScaleCurve": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0.3,
+                  "InterpMode": "RCIM_Cubic"
+                },
+                {
+                  "Time": 1,
+                  "Value": 1.4,
+                  "InterpMode": "RCIM_Cubic"
+                }
+              ]
+            }
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleScaleColor",
+            "ModuleGuid": "b0738f4119178fdabb7bc3528c12d717"
+          },
+          {
+            "$class": "/Script/Engine.NiagaraModuleSolveForcesAndVelocity",
+            "ModuleGuid": "2527cf3cc90fed87271f2f283f63451c"
+          }
+        ],
+        "Renderers": [
+          {
+            "$class": "/Script/Engine.NiagaraSpriteRendererProperties",
+            "RendererGuid": "e9e2ae236b4c59ec923d08ef3921ad85",
+            "Material": "5573ef31f431b96cf4c4c978e7edd3e0"
+          }
+        ]
+      }
+    ],
+    "bFixedBounds": true,
+    "FixedBounds": {
+      "Min": [
+        -800,
+        -800,
+        -800
+      ],
+      "Max": [
+        800,
+        800,
+        800
+      ],
+      "IsValid": true
+    }
+  }
+}

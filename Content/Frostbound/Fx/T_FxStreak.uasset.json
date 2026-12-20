@@ -1,0 +1,12 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "221b1cf29d482ca47e064beda8e733fd",
+  "Properties": {
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 32,
+    "ImportedSizeY": 32
+  },
+  "Payload": "T_FxStreak.png"
+}

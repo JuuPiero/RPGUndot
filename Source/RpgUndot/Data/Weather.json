@@ -1,0 +1,22 @@
+{
+  "Blend": 18,
+  "Looks": {
+    "clear": { "Clouds": 0.32, "CloudDensity": 0.7, "Fog": 1, "SunScale": 1, "SkyScale": 1, "Wet": 0, "Snow": 0, "Wind": 0.25, "Particles": ["motes"], "Ambience": "breeze" },
+    "cloudy": { "Clouds": 0.72, "CloudDensity": 1.0, "Fog": 1.3, "SunScale": 0.45, "SkyScale": 0.85, "Wet": 0, "Snow": 0, "Wind": 0.45, "Particles": [], "Ambience": "wind" },
+    "rain": { "Clouds": 0.9, "CloudDensity": 1.4, "Fog": 2.1, "SunScale": 0.22, "SkyScale": 0.62, "Wet": 1, "Snow": 0, "Wind": 0.55, "Particles": ["rain"], "Ambience": "rain", "Exposure": 0.35 },
+    "storm": { "Clouds": 1.0, "CloudDensity": 1.8, "Fog": 2.6, "SunScale": 0.12, "SkyScale": 0.45, "Wet": 1, "Snow": 0, "Wind": 0.9, "Particles": ["rain", "leaves"], "Ambience": "storm", "Thunder": true, "Exposure": 0.5 },
+    "fog": { "Clouds": 0.55, "CloudDensity": 0.9, "Fog": 6, "SunScale": 0.5, "SkyScale": 0.9, "Wet": 0.3, "Snow": 0, "Wind": 0.1, "Particles": ["mist"], "Ambience": "still", "Exposure": 0.15 },
+    "snow": { "Clouds": 0.8, "CloudDensity": 1.1, "Fog": 2.2, "SunScale": 0.4, "SkyScale": 0.8, "Wet": 0, "Snow": 1, "Wind": 0.35, "Particles": ["snow"], "Ambience": "snow", "Exposure": 0.1 },
+    "blizzard": { "Clouds": 1.0, "CloudDensity": 1.6, "Fog": 4.5, "SunScale": 0.2, "SkyScale": 0.6, "Wet": 0, "Snow": 1, "Wind": 1, "Particles": ["blizzard"], "Ambience": "blizzard", "Exposure": 0.3 },
+    "leafwind": { "Clouds": 0.45, "CloudDensity": 0.8, "Fog": 1.1, "SunScale": 0.9, "SkyScale": 1, "Wet": 0, "Snow": 0, "Wind": 0.85, "Particles": ["leaves"], "Ambience": "gust" }
+  },
+  "Regions": {
+    "saltmarsh": { "Weights": { "clear": 5, "cloudy": 3, "rain": 2, "storm": 1, "fog": 1 }, "Hours": [3, 7] },
+    "coast": { "Weights": { "clear": 4, "cloudy": 3, "rain": 2, "storm": 1, "fog": 2 }, "Hours": [3, 6] },
+    "brackenmoor": { "Weights": { "clear": 3, "cloudy": 3, "rain": 2, "fog": 3, "leafwind": 2 }, "Hours": [2, 6] },
+    "ravenwood": { "Weights": { "clear": 3, "cloudy": 2, "rain": 2, "fog": 2, "leafwind": 4 }, "Hours": [2, 6] },
+    "mirrormere": { "Weights": { "clear": 5, "cloudy": 2, "rain": 2, "fog": 2, "leafwind": 2 }, "Hours": [3, 7] },
+    "frostspine": { "Weights": { "snow": 5, "cloudy": 2, "blizzard": 2, "clear": 1, "fog": 1 }, "Hours": [2, 5] },
+    "ravenhold": { "Weights": { "snow": 4, "blizzard": 3, "cloudy": 1 }, "Hours": [2, 4] }
+  }
+}

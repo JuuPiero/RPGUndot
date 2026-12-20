@@ -1,0 +1,115 @@
+{
+  "Scenes": {
+    "pass_arrive": [
+      { "set": "pass_seen" },
+      { "cam": "place:keep_gate", "dist": 5200, "pitch": -12, "yaw": 160, "time": 3 },
+      { "music": "keep" },
+      { "say": "narrator", "text": "Above the pass, black against a white sky, Ravenhold Keep. Its towers are cased in ice. A pale light burns in the highest window." },
+      { "say": "isolde", "mood": "sad", "text": "That's the throne hall. He's up there. He's always up there now." },
+      { "say": "rowan", "mood": "neutral", "text": "My father rode through that gate with the Knights of Ravenhold the night the Crown was set. None of them rode back out." },
+      { "say": "wren", "mood": "neutral", "text": "Then let's make sure we do." },
+      { "music": "mountain" },
+      { "cam": "follow", "time": 2 }
+    ],
+
+    "brannoc_1": [
+      { "cam": "npc:lodgekeeper", "dist": 1300, "time": 1 },
+      { "say": "lodgekeeper", "mood": "surprised", "text": "Visitors! Live ones! Shut the door, you're letting the warm out!" },
+      { "say": "lodgekeeper", "mood": "happy", "text": "Brannoc. This is my lodge, those are my antlers, and that's my stew. You'll want all three by morning." },
+      { "say": "rowan", "text": "We need the pass shrine. It's dark, isn't it?" },
+      { "say": "lodgekeeper", "mood": "sad", "text": "Dark these three weeks. The troll from the tarn came down in the blizzard and swallowed the embers whole — coals, brazier and all. I saw it from this very window." },
+      { "say": "lodgekeeper", "mood": "neutral", "text": "It'll be up at the frozen tarn, sleeping it off. But not tonight. Nobody climbs to the tarn in the dark. Eat. Sleep. Go at dawn." },
+      { "quest": "main3", "step": "tarn" },
+      { "call": "campfire" }
+    ],
+
+    "campfire": [
+      { "fade": "out", "time": 1.2 },
+      { "time": 22 },
+      { "weather": "snow" },
+      { "cam": "place:lodge", "off": [6, 4], "dist": 1100, "pitch": -20, "time": 0 },
+      { "music": "campfire" },
+      { "fade": "in", "time": 1.5 },
+      { "say": "narrator", "text": "Late in the night, only Isolde is still awake by the fire outside the lodge. Rowan sits down beside her." },
+      { "say": "isolde", "mood": "sad", "text": "You should be asleep, squire." },
+      { "say": "rowan", "text": "So should you. You've been staring at the keep all evening." },
+      { "say": "isolde", "mood": "sad", "text": "...I haven't told you everything. Malachar isn't just the Regent to me. He's my uncle." },
+      { "say": "isolde", "mood": "sad", "text": "He had a daughter. Elayne. My cousin. She was seven when the winter fever took her — the year before the Crown. He was a gentle man before that. He used to make paper birds for us." },
+      { "say": "isolde", "mood": "neutral", "text": "He found the Crown in the deep vaults afterward. I think he believed that if he could make the world cold enough, nothing would ever spoil again. Nothing would ever be lost." },
+      { "say": "isolde", "mood": "angry", "text": "I could have stopped him that night. I was there. I was afraid. So — now you know. You're marching to war beside the Regent's niece." },
+      { "choice": [
+        { "text": "\"You're here now. That's what matters.\"", "do": [
+          { "say": "isolde", "mood": "surprised", "text": "..." },
+          { "say": "isolde", "mood": "happy", "text": "You're a terrible soldier, you know. Far too quick to forgive." },
+          { "say": "rowan", "mood": "happy", "text": "My father said the same thing." },
+          { "set": "isolde_trust" }
+        ] },
+        { "text": "\"Will you be able to fight him?\"", "do": [
+          { "say": "isolde", "mood": "neutral", "text": "I've asked myself that every night for a year. I'll let you know when I find out." },
+          { "set": "isolde_doubt" }
+        ] },
+        { "text": "\"You should have told us sooner.\"", "if": "flag:rowan_doubted_isolde", "do": [
+          { "say": "isolde", "mood": "sad", "text": "Yes. I should have. You doubted me on the isle, and you were right to." },
+          { "say": "rowan", "text": "...But you've told us now. That counts for something." },
+          { "say": "isolde", "mood": "neutral", "text": "Thank you, Rowan." },
+          { "set": "isolde_trust" }
+        ] }
+      ] },
+      { "fade": "out", "time": 1.5 },
+      { "time": 7 },
+      { "weather": "clear" },
+      { "heal": true },
+      { "rest": "silent" },
+      { "fade": "in", "time": 1.5 },
+      { "music": "mountain" },
+      { "cam": "follow", "time": 1 },
+      { "say": "wren", "mood": "happy", "text": "Morning! Brannoc says the tarn's up the trail to the north-west. Says the troll snores. Says we'll hear it." }
+    ],
+
+    "tarn_troll": [
+      { "cam": "place:tarn", "dist": 2000, "time": 1.5 },
+      { "music": "none" },
+      { "say": "narrator", "text": "The tarn is frozen to its heart. On the ice, a hill of fur and frost rises and falls. Between its teeth, a faint orange glow." },
+      { "sfx": "roar" },
+      { "shake": 0.8 },
+      { "say": "wren", "mood": "surprised", "text": "Told you we'd hear it." },
+      { "say": "isolde", "mood": "angry", "text": "The embers are inside it — they're keeping it warm! Hit it with fire, and it'll cough them up!" },
+      { "battle": "snow_troll", "lose": [{ "say": "narrator", "text": "The troll's roar echoes down the pass..." }] },
+      { "quest": "main3", "step": "light_pass" },
+      { "cam": "place:tarn", "dist": 1200, "time": 1 },
+      { "say": "narrator", "text": "The embers glow among the troll's hoard: bones, broken shields, a rusted helm... and a sword, clean and bright under the ice." },
+      { "say": "rowan", "mood": "surprised", "text": "That crest. A raven over a sunrise." },
+      { "give": "father_crest" },
+      { "give": "knight_sword" },
+      { "say": "rowan", "mood": "sad", "text": "It's my father's. He must have come this way after the keep fell. He made it this far." },
+      { "say": "cedric", "mood": "sad", "text": "He came to light the pass shrine, Rowan. He was doing exactly what you're doing." },
+      { "say": "rowan", "mood": "angry", "text": "Then I'll finish it for him." },
+      { "set": "rowan_arc" },
+      { "cam": "follow", "time": 1 },
+      { "music": "mountain" }
+    ],
+
+    "shrine_pass": [
+      { "cam": "place:shrine_pass", "dist": 1500, "time": 1.2 },
+      { "say": "rowan", "text": "For Saltmarsh. For the Isle, and the Crossroads. For my father." },
+      { "shrine": "pass" },
+      { "wait": 1 },
+      { "shake": 1.2 },
+      { "sfx": "thunder" },
+      { "flash": "white" },
+      { "cam": "place:keep_gate", "dist": 4200, "pitch": -14, "yaw": 160, "time": 2 },
+      { "say": "narrator", "text": "Four flames burn at once. High above, something gives way with a sound like a frozen lake cracking from shore to shore." },
+      { "set": "ward_broken" },
+      { "say": "isolde", "mood": "surprised", "text": "The ward — it's down! The gate's open!" },
+      { "say": "lodgekeeper", "mood": "surprised", "text": "By the old gods. I can see the sun on the keep. First time in a year." },
+      { "quest": "main3", "done": true },
+      { "fade": "out", "time": 1 },
+      { "banner": "Act IV", "sub": "The Frostbound Crown" },
+      { "quest": "main4", "step": "gate" },
+      { "fade": "in", "time": 1 },
+      { "cam": "follow", "time": 1 },
+      { "say": "cedric", "text": "This is the last stretch. Rest at the lodge, see Brannoc for supplies — once we pass that gate, there's no coming back down until it's over." },
+      { "save": true }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "Scenes": {
+    "keep_gate": [
+      { "cam": "place:keep_gate", "dist": 2400, "pitch": -16, "time": 2 },
+      { "music": "none" },
+      { "say": "narrator", "text": "The great gate of Ravenhold hangs open, its ice-crust shattered across the bridge. On the gatehouse, two stone shapes unfold their wings." },
+      { "say": "wren", "mood": "surprised", "text": "Statues shouldn't do that." },
+      { "say": "isolde", "mood": "angry", "text": "Gargoyles — the keep's last sentries. Stone shrugs off steel. Hit them with storm and holy light!" },
+      { "battle": "keep_gargoyles", "lose": [{ "say": "narrator", "text": "The gargoyles settle back onto the gatehouse..." }] },
+      { "quest": "main4", "step": "court" },
+      { "music": "keep" },
+      { "cam": "follow", "time": 1 },
+      { "save": true }
+    ],
+
+    "keep_court": [
+      { "cam": "place:keep_court", "dist": 1800, "time": 1.5 },
+      { "say": "narrator", "text": "The courtyard is a garden of ice. Knights in frost-white armour stand in rows where the guard once drilled — and in the middle, a mage with eyes like winter stars." },
+      { "say": "rowan", "mood": "sad", "text": "Those are Ravenhold's colours. These are the knights who rode in with my father." },
+      { "say": "isolde", "mood": "sad", "text": "The Crown binds whoever swears to it. They're not cruel, Rowan. They're just... cold." },
+      { "if": "flag:rowan_arc", "then": [
+        { "say": "rowan", "mood": "angry", "text": "Knights of Ravenhold! I carry the raven and the sunrise! Stand down!" },
+        { "say": "narrator", "text": "For a heartbeat, one of the knights hesitates. Then the mage raises her staff and the frost closes over his helm again." }
+      ] },
+      { "battle": "keep_guard", "lose": [{ "say": "narrator", "text": "The courtyard falls silent again..." }] },
+      { "quest": "main4", "step": "throne" },
+      { "say": "cedric", "mood": "neutral", "text": "The throne hall is up the stairs. Whatever's waiting there... we face it together." },
+      { "cam": "follow", "time": 1 },
+      { "save": true }
+    ],
+
+    "throne": [
+      { "cam": "place:keep_throne", "dist": 1600, "pitch": -22, "time": 2.5 },
+      { "music": "none" },
+      { "say": "narrator", "text": "The throne hall is silent but for the creak of ice. Paper birds hang frozen in the air above an empty child's chair. On the throne sits a thin man with a crown of light." },
+      { "say": "malachar", "mood": "neutral", "text": "Isolde. You came home." },
+      { "say": "isolde", "mood": "sad", "text": "Uncle." },
+      { "say": "malachar", "mood": "neutral", "text": "And you brought a squire. Your father's boy, I think — the same stubborn jaw. He knelt here too, at the end. He asked me to take the Crown off." },
+      { "say": "rowan", "mood": "angry", "text": "And you killed him." },
+      { "say": "malachar", "mood": "sad", "text": "I froze him. As I froze the fever, and the rot, and the years. Nothing dies in my winter, boy. Nothing is ever lost again." },
+      { "say": "cedric", "mood": "angry", "text": "Nothing LIVES in your winter, either." },
+      { "say": "malachar", "mood": "angry", "text": "Then let me show you how gentle the cold can be." },
+      { "battle": "malachar", "lose": [{ "say": "narrator", "text": "The cold closes over everything..." }] },
+      { "set": "malachar_down" },
+      { "cam": "place:keep_throne", "dist": 1100, "time": 1.5 },
+      { "music": "sorrow" },
+      { "say": "narrator", "text": "The wraith comes apart in a storm of snowflakes. What remains is a tired man on his knees, the Crown still burning cold on his brow." },
+      { "say": "malachar", "mood": "sad", "text": "It won't... let me go. It never lets go." },
+      { "say": "rowan", "mood": "neutral", "text": "The Crown is still on him. If it stays, the winter stays." },
+      { "choice": [
+        { "text": "Shatter the Crown with your father's sword.", "do": [{ "goto": "ending_shatter" }] },
+        { "text": "\"Isolde. Talk to him.\"", "if": "flag:isolde_trust", "do": [{ "goto": "ending_reach" }] }
+      ] }
+    ],
+
+    "ending_shatter": [
+      { "say": "rowan", "mood": "angry", "text": "For Saltmarsh. For my father." },
+      { "fx": "slash", "at": "place:keep_throne" },
+      { "shake": 1.4 },
+      { "flash": "white" },
+      { "sfx": "shatter" },
+      { "say": "narrator", "text": "The Crown breaks with a sound like every icicle in the kingdom falling at once. Malachar cries out — and is still." },
+      { "say": "isolde", "mood": "sad", "text": "...Uncle." },
+      { "say": "malachar", "mood": "sad", "text": "Warm. It's... warm. Elayne would have... liked the spring..." },
+      { "set": "ending", "to": "shatter" },
+      { "call": "ending_common" }
+    ],
+
+    "ending_reach": [
+      { "say": "isolde", "mood": "sad", "text": "Uncle. Look at me. Look at the birds — you made those for us. For Elayne and me." },
+      { "say": "malachar", "mood": "sad", "text": "Elayne... is gone. If the world stays cold, she stays... just gone. Not further gone. Not forgotten." },
+      { "say": "isolde", "mood": "neutral", "text": "I haven't forgotten her. I never will. But she loved the spring, Uncle. She loved the first green, and the gulls, and getting her shoes muddy. You're keeping all of that from her." },
+      { "say": "isolde", "mood": "sad", "text": "Let it go. Let her go. I'm still here." },
+      { "wait": 1.2 },
+      { "say": "malachar", "mood": "sad", "text": "...Isolde." },
+      { "flash": "white" },
+      { "sfx": "chime" },
+      { "say": "narrator", "text": "With trembling hands, Malachar lifts the Crown from his own brow. It melts in his palms like spring snow." },
+      { "set": "ending", "to": "reach" },
+      { "set": "malachar_lives" },
+      { "call": "ending_common" }
+    ],
+
+    "ending_common": [
+      { "if": "flag:morwen_pact", "then": [
+        { "say": "narrator", "text": "A single shard of ice, still glowing, rolls across the floor. A black-feathered crow swoops through the broken window, takes it in its beak, and flies south toward Ravenwood." },
+        { "say": "wren", "mood": "surprised", "text": "...That's Morwen's crow. Well. A deal's a deal." }
+      ] },
+      { "set": "game_clear" },
+      { "quest": "main4", "done": true },
+      { "fade": "out", "time": 2 },
+      { "time": 10 },
+      { "weather": "clear" },
+      { "teleport": "place:town_square", "off": [0, -3] },
+      { "music": "ending" },
+      { "banner": "Spring", "sub": "Saltmarsh Harbour" },
+      { "cam": "place:town_square", "dist": 3200, "pitch": -22, "yaw": 20, "time": 0 },
+      { "fade": "in", "time": 2.5 },
+      { "say": "narrator", "text": "The snow on the Frostspine melts in a single week. The rivers run loud and brown, and the gulls come back to Saltmarsh, noisier than ever." },
+      { "if": "flag:malachar_lives", "then": [
+        { "say": "narrator", "text": "Malachar gives up the regency and goes to live at the lodge with Brannoc, who makes him split firewood. On the windowsill he keeps a row of paper birds." }
+      ], "else": [
+        { "say": "narrator", "text": "Malachar is buried in the keep garden beside his daughter. Isolde plants a sapling between them." }
+      ] },
+      { "say": "narrator", "text": "Cedric rebuilds the Dawn Brotherhood's chapel stone by stone. The first bell to hang there is Saltmarsh's old dawn bell." },
+      { "say": "narrator", "text": "Wren takes on a new dog, and names it Regent, to annoy everyone." },
+      { "if": "flag:isolde_trust", "then": [
+        { "say": "narrator", "text": "Isolde opens a school in the old academy and teaches fire, ice, and patience — in that order." }
+      ], "else": [
+        { "say": "narrator", "text": "Isolde leaves Ravenhold to travel the coast alone. Every spring, a letter signed \"I.\" arrives in Saltmarsh." }
+      ] },
+      { "say": "narrator", "text": "And Rowan, squire of Saltmarsh, is knighted under the raven and the sunrise, in his father's name." },
+      { "ending": true },
+      { "credits": true },
+      { "save": true }
+    ]
+  }
+}

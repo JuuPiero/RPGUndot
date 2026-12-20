@@ -1,0 +1,120 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "1c5760109ccc266ae4b5fecf32211306",
+  "Properties": {
+    "BlendMode": "BLEND_Additive",
+    "ShadingModel": "MSM_Unlit",
+    "TwoSided": true,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "8629c4187686bf4e6997a2401b5d2cbc"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTime",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "2c60d112ea9135bba0eb34150e5805fb"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "29c6de814cea70c013d8e4bda862dad2",
+        "ParameterName": "Spin",
+        "Group": "Ring",
+        "DefaultValue": 0.4
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -10,
+        "MaterialExpressionGuid": "9ca52d45e531a68a0c7ffa57ca3ebea0",
+        "ParameterName": "Color",
+        "Group": "Ring",
+        "DefaultValue": [
+          1,
+          0.8,
+          0.35,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": 120,
+        "MaterialExpressionGuid": "edd6cebb6144291927a70aba084f1cc9",
+        "ParameterName": "Intensity",
+        "Group": "Ring",
+        "DefaultValue": 2
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "79ec55328ca1a109414925b785e9d55a",
+        "Code": "float2 d = (UV - 0.5) * 2.0; float r = length(d);\nfloat ring = smoothstep(0.78, 0.86, r) * (1.0 - smoothstep(0.9, 0.98, r));\nfloat tick = step(0.5, frac(atan2(d.y, d.x) * 2.546 + Time * Spin));\nreturn Color.rgb * (ring * (0.6 + 0.4 * tick) + smoothstep(0.9, 0.0, r) * 0.08) * Intensity;",
+        "Description": "Ring",
+        "Inputs": [
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Time"
+          },
+          {
+            "InputName": "Spin"
+          },
+          {
+            "InputName": "Color"
+          },
+          {
+            "InputName": "Intensity"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "8629c4187686bf4e6997a2401b5d2cbc",
+        "OutputIndex": 0,
+        "InputExpression": "79ec55328ca1a109414925b785e9d55a",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "2c60d112ea9135bba0eb34150e5805fb",
+        "OutputIndex": 0,
+        "InputExpression": "79ec55328ca1a109414925b785e9d55a",
+        "InputName": "Time"
+      },
+      {
+        "OutputExpression": "29c6de814cea70c013d8e4bda862dad2",
+        "OutputIndex": 0,
+        "InputExpression": "79ec55328ca1a109414925b785e9d55a",
+        "InputName": "Spin"
+      },
+      {
+        "OutputExpression": "9ca52d45e531a68a0c7ffa57ca3ebea0",
+        "OutputIndex": 0,
+        "InputExpression": "79ec55328ca1a109414925b785e9d55a",
+        "InputName": "Color"
+      },
+      {
+        "OutputExpression": "edd6cebb6144291927a70aba084f1cc9",
+        "OutputIndex": 0,
+        "InputExpression": "79ec55328ca1a109414925b785e9d55a",
+        "InputName": "Intensity"
+      },
+      {
+        "OutputExpression": "79ec55328ca1a109414925b785e9d55a",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      }
+    ]
+  }
+}

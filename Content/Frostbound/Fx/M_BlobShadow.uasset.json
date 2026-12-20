@@ -1,0 +1,85 @@
+{
+  "FileVersion": 1,
+  "Class": "Material",
+  "Guid": "cda3049e95ed0ae0c9468796af40d546",
+  "Properties": {
+    "BlendMode": "BLEND_Translucent",
+    "ShadingModel": "MSM_Unlit",
+    "TwoSided": true,
+    "MaterialGraphVersion": 1,
+    "Expressions": [
+      {
+        "$class": "/Script/Engine.MaterialExpressionVectorParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "11065d18c4cf8c81d48adab5d6a83dcd",
+        "ParameterName": "ShadowColor",
+        "Group": "Shadow",
+        "DefaultValue": [
+          0.02,
+          0.02,
+          0.05,
+          1
+        ]
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -270,
+        "MaterialExpressionGuid": "bc22dd82117519595494cedd8f5bc44a"
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionScalarParameter",
+        "MaterialExpressionEditorX": -1300,
+        "MaterialExpressionEditorY": -140,
+        "MaterialExpressionGuid": "bfe5d1fe7b461b2522c7e3af6fe8f2fb",
+        "ParameterName": "Opacity",
+        "Group": "Shadow",
+        "DefaultValue": 0.5
+      },
+      {
+        "$class": "/Script/Engine.MaterialExpressionCustom",
+        "MaterialExpressionEditorX": -620,
+        "MaterialExpressionEditorY": -400,
+        "MaterialExpressionGuid": "52c7026ade59b979bd04f643ad011d74",
+        "Code": "float2 d = (UV - 0.5) * 2.0; float r = saturate(dot(d, d)); return (1.0 - r) * (1.0 - r) * Opacity;",
+        "OutputType": "CMOT_Float1",
+        "Description": "Soft ellipse",
+        "Inputs": [
+          {
+            "InputName": "UV"
+          },
+          {
+            "InputName": "Opacity"
+          }
+        ]
+      }
+    ],
+    "Connections": [
+      {
+        "OutputExpression": "11065d18c4cf8c81d48adab5d6a83dcd",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "EmissiveColor"
+      },
+      {
+        "OutputExpression": "bc22dd82117519595494cedd8f5bc44a",
+        "OutputIndex": 0,
+        "InputExpression": "52c7026ade59b979bd04f643ad011d74",
+        "InputName": "UV"
+      },
+      {
+        "OutputExpression": "bfe5d1fe7b461b2522c7e3af6fe8f2fb",
+        "OutputIndex": 0,
+        "InputExpression": "52c7026ade59b979bd04f643ad011d74",
+        "InputName": "Opacity"
+      },
+      {
+        "OutputExpression": "52c7026ade59b979bd04f643ad011d74",
+        "OutputIndex": 0,
+        "InputExpression": "",
+        "InputName": "Opacity"
+      }
+    ]
+  }
+}

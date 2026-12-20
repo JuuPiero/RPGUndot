@@ -1,0 +1,211 @@
+{
+  "Scenes": {
+    "corwin_1": [
+      { "say": "fisher", "mood": "neutral", "text": "You there. Squire. You know why the lighthouse is dark? Crabs." },
+      { "say": "rowan", "text": "...Crabs." },
+      { "say": "fisher", "mood": "angry", "text": "Crabs! Big ones, with shells like shields. They came up the rocks in the first frost and carried off the great lens. I saw them. Nobody believes me." },
+      { "say": "fisher", "mood": "sad", "text": "Without the lamp, the boats can't find the harbour at night. Find my lens — it'll be somewhere on the shore under the lighthouse — and I'll make it worth your while." },
+      { "quest": "s_lighthouse", "step": "find" }
+    ],
+    "corwin_lens": [
+      { "say": "fisher", "mood": "surprised", "text": "That's it! That's my lens! Did you see the crabs? Big as shields, weren't they?" },
+      { "say": "rowan", "mood": "happy", "text": "Bigger." },
+      { "say": "fisher", "mood": "happy", "text": "HA! I knew it! Meet me at the lighthouse after dark, lad. We'll light her up together." },
+      { "take": "corwin_lens" },
+      { "quest": "s_lighthouse", "step": "night" }
+    ],
+    "corwin_wait": [
+      { "say": "fisher", "text": "After dark, lad. A lighthouse lit at noon is just a very tall candle." }
+    ],
+    "corwin_beacon": [
+      { "cam": "place:lighthouse", "dist": 2200, "pitch": -14, "time": 1.5 },
+      { "say": "fisher", "mood": "happy", "text": "Steady... lens in... and the wick..." },
+      { "set": "beacon_lit" },
+      { "flash": "warm" },
+      { "sfx": "chime" },
+      { "say": "narrator", "text": "A great beam swings out across the dark water. Far out to sea, a boat lantern blinks back three times." },
+      { "say": "fisher", "mood": "happy", "text": "That's the Gull's Wing! Been stuck out past the reef a week. They'll be home by morning." },
+      { "say": "fisher", "mood": "happy", "text": "Here. My lucky coin. Never caught a thing with it, but you might." },
+      { "quest": "s_lighthouse", "done": true },
+      { "cam": "follow", "time": 1 }
+    ],
+    "corwin_idle": [
+      { "if": "flag:beacon_lit", "then": [{ "say": "fisher", "mood": "happy", "text": "Every night now, the boats come home. Crabs haven't been back. They know who's boss." }],
+        "else": [{ "say": "fisher", "text": "Sea's not right this year." }] }
+    ],
+
+    "pip_cat": [
+      { "say": "child", "mood": "sad", "text": "Have you seen Sooty? She's black with one white paw. She ran away when the snow came." },
+      { "say": "child", "mood": "neutral", "text": "She likes fireflies. She always chased them by the big lake. But fireflies only come out at night..." },
+      { "choice": [
+        { "text": "\"I'll find her.\"", "do": [{ "say": "child", "mood": "happy", "text": "Really? You're the best knight ever!" }] },
+        { "text": "\"I'm only a squire.\"", "do": [{ "say": "child", "mood": "happy", "text": "That's still a knight. A small one. Like me!" }] }
+      ] },
+      { "quest": "s_cat", "step": "search" }
+    ],
+    "sooty_found": [
+      { "cam": "player", "dist": 900, "time": 1 },
+      { "say": "narrator", "text": "Among the reeds, two green eyes blink at the fireflies. A small black cat with one white paw." },
+      { "sfx": "meow" },
+      { "say": "wren", "mood": "happy", "text": "Come here, you. There's a boy in Saltmarsh who's cried himself sick over you." },
+      { "give": "pip_cat" },
+      { "quest": "s_cat", "step": "return" },
+      { "cam": "follow", "time": 1 }
+    ],
+    "pip_cat_done": [
+      { "say": "child", "mood": "surprised", "text": "SOOTY!" },
+      { "take": "pip_cat" },
+      { "say": "child", "mood": "happy", "text": "You found her! You really are the best knight ever. Here — it's my swiftness band. It makes you run fast. Well, it makes ME run fast." },
+      { "quest": "s_cat", "done": true }
+    ],
+    "pip_idle": [
+      { "if": "quest:s_cat.done", "then": [{ "say": "child", "mood": "happy", "text": "Sooty sleeps on my feet every night now. She's very heavy." }],
+        "else": [{ "say": "child", "text": "When I grow up I'm going to be a knight too. Do you have to be good at maths?" }] }
+    ],
+
+    "ysolde_bell": [
+      { "say": "priestess", "mood": "sad", "text": "Brother Cedric. Rowan. You hear how quiet the mornings are? The bell-rope rotted through in the frost. Saltmarsh hasn't heard the dawn bell in months." },
+      { "say": "cedric", "mood": "neutral", "text": "Gareth keeps hemp rope at the farm, doesn't he? For the hay." },
+      { "say": "priestess", "mood": "happy", "text": "He does. If you could bring me a length of it, I'd ring the dawn in again." },
+      { "quest": "s_bell", "step": "rope" }
+    ],
+    "gareth_rope": [
+      { "say": "farmer", "mood": "happy", "text": "Rope for the dawn bell? Take the whole coil. Tell Sister Ysolde to ring it loud enough to scare the frost off my turnips." },
+      { "give": "bell_rope" },
+      { "quest": "s_bell", "step": "return" }
+    ],
+    "ysolde_bell_done": [
+      { "take": "bell_rope" },
+      { "say": "priestess", "mood": "happy", "text": "Thank you. Tomorrow at sunrise, Saltmarsh will wake to the bell again." },
+      { "sfx": "bell" },
+      { "say": "priestess", "mood": "neutral", "text": "Brother Cedric — the Abbot would be proud of you. I am." },
+      { "say": "cedric", "mood": "happy", "text": "...Thank you, Sister." },
+      { "set": "bell_rung" },
+      { "quest": "s_bell", "done": true }
+    ],
+    "ysolde_idle": [
+      { "say": "priestess", "text": "Dawn will come. It always does. Rest here if your heart is heavy." }
+    ],
+
+    "bram_ore": [
+      { "say": "smith", "mood": "neutral", "text": "Squire. You're going out on those roads with THAT? It's a butter knife with ambitions." },
+      { "say": "smith", "mood": "neutral", "text": "Bring me three lumps of iron ore — there are outcrops by the Standing Stones, and the thornback boars swallow them like sweets. I'll forge you something proper." },
+      { "quest": "s_forge", "step": "ore" }
+    ],
+    "bram_ore_done": [
+      { "take": "iron_ore", "count": 3 },
+      { "sfx": "anvil" },
+      { "say": "smith", "mood": "happy", "text": "Good ore. Good, honest ore. Here — a mail shirt, and from now on my forge is open to you. Bring materials and I'll craft whatever you need." },
+      { "set": "forge_open" },
+      { "quest": "s_forge", "done": true },
+      { "craft": "forge" }
+    ],
+    "bram_shop": [
+      { "say": "smith", "text": "*clang* What'll it be?" },
+      { "choice": [
+        { "text": "Buy and sell", "do": [{ "shop": "bram" }] },
+        { "text": "Forge (crafting)", "if": "flag:forge_open", "do": [{ "craft": "forge" }] },
+        { "text": "Nothing", "do": [] }
+      ] }
+    ],
+
+    "hilda_cart": [
+      { "say": "merchant", "mood": "angry", "text": "Slimes! On the coast road! They jumped my cart and I dropped three crates running. THREE." },
+      { "say": "merchant", "mood": "neutral", "text": "If you're heading east, keep an eye out. Bring them back and you'll have my thanks — and a few of my good fire flasks." },
+      { "quest": "s_market", "step": "crates" }
+    ],
+    "hilda_cart_done": [
+      { "say": "merchant", "mood": "happy", "text": "My crates! Bit slimy, but the stock's fine. Keep what you found inside — and here, flasks and coin, as promised." },
+      { "quest": "s_market", "done": true }
+    ],
+    "hilda_shop": [
+      { "shop": "hilda" }
+    ],
+
+    "morwen_herbs": [
+      { "say": "witch", "mood": "neutral", "text": "Moonpetals, dearie. Three of them. They open only under the stars — in the wood here, and along the mere shore." },
+      { "say": "witch", "mood": "happy", "text": "Bring them and I'll give you a remedy that fills a mage's head with fire. And I'll teach you to brew a few things of your own." },
+      { "quest": "s_herbs", "step": "gather" }
+    ],
+    "morwen_herbs_done": [
+      { "take": "moonpetal", "count": 3 },
+      { "say": "witch", "mood": "happy", "text": "Lovely. Still dewy. From now on, my cauldron's yours to use too." },
+      { "set": "alchemy_open" },
+      { "quest": "s_herbs", "done": true },
+      { "craft": "alchemy" }
+    ],
+    "morwen_shop": [
+      { "say": "witch", "text": "Heh. Shopping, or stirring?" },
+      { "choice": [
+        { "text": "Buy and sell", "do": [{ "shop": "morwen" }] },
+        { "text": "Alchemy (crafting)", "if": "flag:alchemy_open", "do": [{ "craft": "alchemy" }] },
+        { "text": "Nothing", "do": [] }
+      ] }
+    ],
+
+    "brannoc_hunt": [
+      { "say": "lodgekeeper", "mood": "angry", "text": "Those frost wolves have been circling my lodge every night. Bold as bailiffs. Thin the pack — five of them — and I'll give you the best furs in the mountains." },
+      { "quest": "s_hunt", "step": "hunt" }
+    ],
+    "brannoc_hunt_done": [
+      { "say": "lodgekeeper", "mood": "happy", "text": "Five! The rest have run back over the ridge. Here — fur mantles, finest work. Nothing gets through them, not even the Regent's wind." },
+      { "quest": "s_hunt", "done": true }
+    ],
+    "brannoc_shop": [
+      { "say": "lodgekeeper", "text": "Stew's on. Bed's warm. What do you need?" },
+      { "choice": [
+        { "text": "Buy and sell", "do": [{ "shop": "brannoc" }] },
+        { "text": "Rest the night (free)", "do": [{ "rest": "lodge" }] },
+        { "text": "Nothing", "do": [] }
+      ] }
+    ],
+
+    "marta_inn": [
+      { "say": "innkeeper", "mood": "happy", "text": "Welcome to the Gull's Rest, dear. A warm bed and a hot supper — 30 gold for the whole party." },
+      { "choice": [
+        { "text": "Rest until morning (30 G)", "if": "gold>=30", "do": [
+          { "gold": -30 },
+          { "rest": "inn" },
+          { "say": "innkeeper", "mood": "happy", "text": "Good morning, dear! You look ten years younger." }
+        ] },
+        { "text": "Rest until evening (30 G)", "if": "gold>=30", "do": [
+          { "gold": -30 },
+          { "rest": "evening" },
+          { "say": "innkeeper", "mood": "neutral", "text": "Evening already. Mind the dark roads, dear." }
+        ] },
+        { "text": "Not now", "do": [{ "say": "innkeeper", "text": "Door's always open." }] }
+      ] }
+    ],
+
+    "tomas_1": [
+      { "say": "villager_a", "text": "Heard wolves on the moor road last night. Gareth's farm is out that way — poor man." }
+    ],
+    "tomas_2": [
+      { "say": "villager_a", "mood": "happy", "text": "They're saying you lit the shrine! The fountain thawed this morning — first time since summer." }
+    ],
+    "elsie_1": [
+      { "if": "night", "then": [{ "say": "villager_b", "text": "Look at the lamps. When the shrine burns, the lamps burn brighter. Grandmother always said so." }],
+        "else": [{ "say": "villager_b", "mood": "sad", "text": "The fountain froze solid on Midsummer's Day. Do you think spring will ever come back?" }] }
+    ],
+    "elsie_end": [
+      { "say": "villager_b", "mood": "happy", "text": "Spring came back. You brought it back. I'm going to sit by the fountain all day and do absolutely nothing." }
+    ],
+    "dunstan_1": [
+      { "if": "flag:beacon_lit", "then": [{ "say": "villager_c", "mood": "happy", "text": "The beacon's lit! My brother's boat came in this morning. Corwin was right about the crabs, I suppose." }],
+        "else": [{ "say": "villager_c", "mood": "sad", "text": "No fish in a frozen sea. And with the lighthouse dark, nobody dares go out at night anyway." }] }
+    ],
+    "agnes_1": [
+      { "say": "villager_d", "text": "Hilda's prices went up again. Says the slimes ate her profit. Slimes! In my day, slimes knew their place." }
+    ],
+    "osric_1": [
+      { "say": "guard", "text": "Keep to the roads after dark, squire. The beasts get bolder by night — and the things that walk only at night are worse." }
+    ],
+    "osric_2": [
+      { "say": "guard", "mood": "happy", "text": "Shrine lit, boar slain... and now you're off to the isle. Your father trained me, you know. He'd be grinning ear to ear." }
+    ],
+    "gareth_idle": [
+      { "if": "flag:game_clear", "then": [{ "say": "farmer", "mood": "happy", "text": "Turnips! Little green turnip tops! I could weep!" }],
+        "else": [{ "say": "farmer", "text": "Turnips don't grow in snow, I can tell you that much." }] }
+    ]
+  }
+}

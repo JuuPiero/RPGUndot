@@ -1,0 +1,14 @@
+{
+  "FileVersion": 1,
+  "Class": "Texture2D",
+  "Guid": "c9c68357614b97aa6bae5dcc0c9a3bcd",
+  "Properties": {
+    "Filter": "TF_Nearest",
+    "MipGenSettings": "TMGS_NoMipmaps",
+    "AddressX": "TA_Clamp",
+    "AddressY": "TA_Clamp",
+    "ImportedSizeX": 400,
+    "ImportedSizeY": 480
+  },
+  "Payload": "T_frost_wolf.png"
+}

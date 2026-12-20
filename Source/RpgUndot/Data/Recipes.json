@@ -1,0 +1,21 @@
+{
+  "r_ember_sword": { "Station": "forge", "Result": "ember_sword", "Count": 1, "Needs": [["steel_sword", 1], ["ember_shard", 1], ["iron_ore", 3]], "Gold": 200, "If": "quest:s_forge.done" },
+  "r_storm_bow": { "Station": "forge", "Result": "storm_bow", "Count": 1, "Needs": [["horn_bow", 1], ["bat_wing", 4], ["wisp_dust", 2]], "Gold": 200, "If": "quest:s_forge.done" },
+  "r_frost_tome": { "Station": "forge", "Result": "frost_tome", "Count": 1, "Needs": [["rune_tome", 1], ["wraith_silk", 2], ["frost_ore", 2]], "Gold": 260, "If": "quest:s_forge.done" },
+  "r_shell_plate": { "Station": "forge", "Result": "shell_plate", "Count": 1, "Needs": [["chain_mail", 1], ["crab_shell", 4], ["iron_ore", 2]], "Gold": 180, "If": "quest:s_forge.done" },
+  "r_fur_mantle": { "Station": "forge", "Result": "fur_mantle", "Count": 1, "Needs": [["wolf_pelt", 4]], "Gold": 80 },
+  "r_ember_locket": { "Station": "forge", "Result": "ember_locket", "Count": 1, "Needs": [["ember_shard", 1], ["iron_ore", 1]], "Gold": 120, "If": "quest:main2" },
+  "r_dawn_staff": { "Station": "forge", "Result": "dawn_staff", "Count": 1, "Needs": [["ringed_staff", 1], ["grave_dust", 3], ["ember_shard", 1]], "Gold": 240, "If": "quest:main2>=crossroads && !item:dawn_staff" },
+  "r_guard_ring": { "Station": "forge", "Result": "guard_ring", "Count": 1, "Needs": [["troll_tusk", 1], ["frost_ore", 2]], "Gold": 300 },
+
+  "a_potion": { "Station": "alchemy", "Result": "potion", "Count": 2, "Needs": [["herb", 2]], "Gold": 0 },
+  "a_hi_potion": { "Station": "alchemy", "Result": "hi_potion", "Count": 1, "Needs": [["herb", 3], ["brine_jelly", 1]], "Gold": 10 },
+  "a_ether": { "Station": "alchemy", "Result": "ether", "Count": 1, "Needs": [["moonpetal", 1], ["wisp_dust", 1]], "Gold": 0 },
+  "a_antidote": { "Station": "alchemy", "Result": "antidote", "Count": 2, "Needs": [["spore_cap", 1], ["brine_jelly", 1]], "Gold": 0 },
+  "a_fire_flask": { "Station": "alchemy", "Result": "fire_flask", "Count": 2, "Needs": [["wisp_dust", 1], ["bat_wing", 1]], "Gold": 0 },
+  "a_frost_flask": { "Station": "alchemy", "Result": "frost_flask", "Count": 2, "Needs": [["frost_ore", 1], ["brine_jelly", 1]], "Gold": 0 },
+  "a_holy_water": { "Station": "alchemy", "Result": "holy_water", "Count": 2, "Needs": [["grave_dust", 1], ["moonpetal", 1]], "Gold": 0 },
+  "a_phoenix": { "Station": "alchemy", "Result": "phoenix", "Count": 1, "Needs": [["ember_shard", 1], ["moonpetal", 2]], "Gold": 50, "If": "quest:s_herbs.done" },
+  "a_elixir": { "Station": "alchemy", "Result": "elixir", "Count": 1, "Needs": [["moonpetal", 3], ["wraith_silk", 1], ["ember_shard", 1]], "Gold": 200, "If": "quest:s_herbs.done" },
+  "a_stew": { "Station": "alchemy", "Result": "warm_stew", "Count": 2, "Needs": [["herb", 2], ["wolf_pelt", 1]], "Gold": 0 }
+}
