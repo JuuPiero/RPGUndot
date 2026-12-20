@@ -78,7 +78,7 @@ export class Game implements StoryHost {
       /* defaults */
     }
     input.attach();
-    this.ui = new Ui();
+    this.ui = new Ui(world);
     this.ui.textSpeed = this.settings.textSpeed;
     this.rig = new CameraRig(world);
     this.fx = new FxSystem(world);

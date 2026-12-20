@@ -30,14 +30,33 @@ game does instead, and how to reproduce it. Checked against Undot `7cc553a` (web
   materials after the first frame, would help.
 - **What the game does:** nothing; the title screen fades in once the engine hands over.
 
-## 3. No widget for raw HTML in UMG / no accessor for the viewport's DOM host
+## 3. ~~No accessor for the viewport's DOM host~~ — resolved: `UWorld.GetGameViewport()`
 
-- **What:** the game's UI (dialogue with portraits, menus, battle HUD, map) is easiest as HTML / CSS, but UMG has
-  no "HTML widget" and there is no API that returns the element the game viewport lives in.
-- **What the game does:** `Ui/Ui.ts` finds the last `canvas.undot-hud` and appends its own `#fb-ui` overlay to that
-  canvas's parent (a 1280 × 720 panel scaled to fit). It works in the editor's PIE viewport and in builds, but
-  depends on a class name that isn't an API.
-- **Suggestion:** `UGameViewportClient.GetOverlayElement()` (or a `UHtmlWidget`) for game-owned DOM.
+- **What it was:** the game's UI (dialogue with portraits, menus, battle HUD, map) is HTML / CSS, and there was no
+  API for the element the game viewport lives in. `Ui/Ui.ts` looked for the last `canvas.undot-hud` when the
+  controller's BeginPlay built it — but in the editor's PIE level viewport the viewport client (and that canvas) is
+  created by the level viewport a frame *after* BeginPlay, so the lookup failed, the UI fell back to
+  `document.body` and covered the whole editor page (title, dialogue, fades, letterbox).
+- **Engine fix:** `UWorld.GetGameViewport()` → `{ GetOverlayElement(), GetViewportSize(Out) }`, set by the world's
+  game viewport client (PIE level viewport, New Window, standalone game; not Movie Render Queue clients) and cleared
+  when it goes away (eject, Stop). The overlay element covers the play canvas, clips its content, and lets clicks on
+  game DOM through without them reaching the viewport (no mouse capture).
+- **What the game does now:** `Ui` re-checks `world.GetGameViewport()?.GetOverlayElement()` every frame and moves
+  `#fb-ui` into it (detached while there is none, e.g. while ejected with F8); its 1280 × 720 panel is scaled to
+  `GetViewportSize`.
+
+## 3b. Walking judder — fixed (game tick order + engine sky bake)
+
+- **Game side:** the game logic (leader sprite, followers, camera rig) ran in `PlayerTick`, i.e. *before*
+  CharacterMovement moved the pawn that frame, so the sprite and the camera showed the previous frame's step. With
+  frame times alternating 14 / 21 / 28 ms (144 Hz vsync multiples) every drawn step was wrong by one frame. Now
+  `AFrostLateTick` (TG_PostUpdateWork) runs it after movement; smoothing is `1 - exp(-k·dt)`.
+- **Engine side (Undot fix):** the analytic sky was re-baked on the CPU (30–40 ms in one frame) every time the
+  clock stepped the sun by 0.25°, i.e. every 1–2 s. Undot now bakes an animated sky time-sliced over frames
+  (`r.SkyLight.RealTimeReflectionCapture.TimeSlice`, like UE).
+- **Measured** (web build, GTX 1650, holding D for 8 s): leader screen motion per frame sd 7.3–8.2 px → 1.3–2.1 px;
+  leader speed sd 371–534 cm/s → equal to the pawn's (the sprite now follows the pawn exactly); no sky-bake frames
+  left in the CPU profile.
 
 ## 4. Build hint: "Physics backend 'Builtin' would do"
 

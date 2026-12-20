@@ -3,6 +3,7 @@
  * menus (every menu is a keyboard / gamepad / mouse list), banners, toasts, fades, letterbox, the title screen, battle
  * widgets and the credits. Modal widgets form a stack: only the top one reads input. Async API: `await ui.say(...)`.
  */
+import { FVector2D, type UWorld } from '@undot/core';
 import { Sfx } from '../Game/Audio';
 import { input } from '../Game/Input';
 import { CSS } from './Style';
@@ -261,13 +262,11 @@ export class Ui {
   private bannerEl: HTMLElement;
   private toastsEl: HTMLElement;
   private letterbox: HTMLElement;
-  private host: HTMLElement;
+  /** the game viewport's overlay element the UI lives in (null = no viewport: the UI is detached) */
+  private host: HTMLElement | null = null;
+  private readonly viewSizeTmp = new FVector2D();
 
-  constructor() {
-    const huds = document.querySelectorAll('canvas.undot-hud');
-    const hudCanvas = huds[huds.length - 1] as HTMLElement | undefined;
-    this.host = (hudCanvas?.parentElement ?? document.body) as HTMLElement;
-    if (getComputedStyle(this.host).position === 'static') this.host.style.position = 'relative';
+  constructor(private readonly world: UWorld) {
     if (!document.getElementById('fb-style')) {
       const st = document.createElement('style');
       st.id = 'fb-style';
@@ -280,7 +279,6 @@ export class Ui {
     this.root.innerHTML = `<div id="fb-panel"><div id="fb-hud"></div><div id="fb-battle" class="hidden"></div><div id="fb-popups"></div><div id="fb-toasts"></div>
       <div id="fb-banner" class="hidden"><div class="b1"></div><div class="rule"></div><div class="b2"></div></div><div id="fb-letterbox"></div></div>
       <div id="fb-flash"></div><div id="fb-fade"></div>`;
-    this.host.appendChild(this.root);
     this.panel = this.root.querySelector('#fb-panel')!;
     this.hud = this.root.querySelector('#fb-hud')!;
     this.battle = this.root.querySelector('#fb-battle')!;
@@ -293,9 +291,24 @@ export class Ui {
     this.layout();
   }
 
+  /**
+   * Keeps the UI in the world's game viewport: the engine's overlay element over the game view (`UWorld.GetGameViewport()`).
+   * Play In Editor creates the viewport after BeginPlay and recreates it on eject / possess, so this runs every frame and
+   * moves the UI when the element changes (without a viewport the UI is detached).
+   */
+  private syncHost(): void {
+    const el = this.world.GetGameViewport()?.GetOverlayElement() ?? null;
+    if (el === this.host) return;
+    this.host = el;
+    if (el) el.appendChild(this.root);
+    else this.root.remove();
+    this.scale = -1;
+  }
+
   /** Fits the 1280 x 720 panel into the viewport (called every frame; cheap when unchanged). */
   layout(): void {
-    const w = this.host.clientWidth || window.innerWidth, h = this.host.clientHeight || window.innerHeight;
+    this.syncHost();
+    const [w, h] = this.viewSize();
     const s = Math.min(w / 1280, h / 720);
     const ox = (w - 1280 * s) / 2, oy = (h - 720 * s) / 2;
     if (s !== this.scale || ox !== this.offX || oy !== this.offY) {
@@ -307,7 +320,10 @@ export class Ui {
   }
   /** Viewport size in CSS pixels. */
   viewSize(): [number, number] {
-    return [this.host.clientWidth || window.innerWidth, this.host.clientHeight || window.innerHeight];
+    const vp = this.world.GetGameViewport();
+    if (!vp) return [window.innerWidth, window.innerHeight];
+    const s = vp.GetViewportSize(this.viewSizeTmp);
+    return [s.X || window.innerWidth, s.Y || window.innerHeight];
   }
 
   get busy(): boolean {

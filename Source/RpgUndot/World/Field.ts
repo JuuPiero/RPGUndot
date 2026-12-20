@@ -534,9 +534,10 @@ export class Field {
       this.g.rig.follow.x = this.pos[0];
       this.g.rig.follow.y = this.pos[1];
       this.g.rig.follow.z = this.pos[2] + 80;
-      // look a little ahead of the walk
-      this.g.rig.lead.x += ((speed > 40 ? this.facing[0] * 160 : 0) - this.g.rig.lead.x) * Math.min(1, dt * 1.5);
-      this.g.rig.lead.y += ((speed > 40 ? this.facing[1] * 220 : 0) - this.g.rig.lead.y) * Math.min(1, dt * 1.5);
+      // look a little ahead of the walk (exponential easing: the same curve at any frame rate)
+      const kl = 1 - Math.exp(-dt * 1.5);
+      this.g.rig.lead.x += ((speed > 40 ? this.facing[0] * 160 : 0) - this.g.rig.lead.x) * kl;
+      this.g.rig.lead.y += ((speed > 40 ? this.facing[1] * 220 : 0) - this.g.rig.lead.y) * kl;
     }
     // ---- followers trail
     const last = this.trail[0];
@@ -553,7 +554,7 @@ export class Field {
       const cur = f.GetActorLocation();
       const dx = t[0] - cur.X, dy = t[1] - cur.Y;
       const d = Math.hypot(dx, dy);
-      const k = Math.min(1, dt * 9);
+      const k = 1 - Math.exp(-dt * 9);
       f.MoveTo(cur.X + dx * k, cur.Y + dy * k, cur.Z + (t[2] - cur.Z) * k);
       if (d > 8) {
         f.Face(dx, dy);
