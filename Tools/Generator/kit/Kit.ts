@@ -105,14 +105,17 @@ export class FGraph {
   Layer(Name: string): UMaterialExpression {
     return this.Add(UMaterialExpressionLandscapeLayerSample, (e) => (e.ParameterName = Name));
   }
-  /** A Custom node of `N` components; `Inputs` = pin name → expression. */
-  Custom(Description: string, N: 1 | 2 | 3 | 4, Code: string, Inputs: Record<string, UMaterialExpression>): UMaterialExpression {
+  /** A Custom node of `N` components; `Inputs` = pin name → expression (or [expression, output index], e.g. 5 = RGBA of a vector parameter). */
+  Custom(Description: string, N: 1 | 2 | 3 | 4, Code: string, Inputs: Record<string, UMaterialExpression | [UMaterialExpression, number]>): UMaterialExpression {
     const c = this.M.CreateExpression(UMaterialExpressionCustom, -620 + (this.CustomRow % 2) * 260, -400 + this.CustomRow++ * 230);
     c.Description = Description;
     c.Code = Code.trim();
     c.OutputType = `CMOT_Float${N}` as ECustomMaterialOutputType;
     c.Inputs = Object.keys(Inputs).map((InputName) => Object.assign(new FCustomInput(), { InputName }));
-    for (const [k, e] of Object.entries(Inputs)) this.M.ConnectExpression(e, 0, c, k);
+    for (const [k, e] of Object.entries(Inputs)) {
+      if (Array.isArray(e)) this.M.ConnectExpression(e[0], e[1], c, k);
+      else this.M.ConnectExpression(e, 0, c, k);
+    }
     return c;
   }
   /** A parameter of the world collection (vector: rgba, scalar: x). */

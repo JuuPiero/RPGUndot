@@ -144,7 +144,7 @@ return (float2(Cell.x, Cell.y) + uv) * float2(Cell.z, Cell.w);`;
 function PixelFx(Name: string, Blend: EBlendMode): UMaterial {
   return Kit.Material(`Fx/${Name}`, { ShadingModel: EMaterialShadingModel.MSM_Unlit, BlendMode: Blend, TwoSided: true }, (G) => {
     const T = G.Texture('Sheet', FxSheet);
-    const F = G.Custom('Frame uv', 2, FrameCode, { UV: G.Uv(), Cell: G.Vector('Cell', new FLinearColor(0, 0, 1 / FX_FRAMES, 1 / FxCount), 'Fx'), Flip: G.Scalar('Flip', 0, 'Fx') });
+    const F = G.Custom('Frame uv', 2, FrameCode, { UV: G.Uv(), Cell: [G.Vector('Cell', new FLinearColor(0, 0, 1 / FX_FRAMES, 1 / FxCount), 'Fx'), 5], Flip: G.Scalar('Flip', 0, 'Fx') });
     const Tx = G.Custom('Texel', 4, 'return Texture2DSampleLevel(Tex, TexSampler, F, 0.0);', { Tex: T, F });
     const Tint = G.Vector('Tint', new FLinearColor(1, 1, 1, 1), 'Fx');
     const Op = G.Scalar('Opacity', 1, 'Fx');

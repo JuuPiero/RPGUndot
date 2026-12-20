@@ -119,8 +119,12 @@ export class StoryRunner {
         throw new EndScene();
       case 'battle': {
         const r = await this.host.battle(String(v));
-        if (r === 'lose' && c.lose) return this.block(c.lose as StoryCmd[]);
-        if (r === 'fled' && c.flee) return this.block(c.flee as StoryCmd[]);
+        // a lost / fled story battle runs its block, then the scene stops (what follows assumes a win)
+        if (r === 'lose' || r === 'fled') {
+          const alt = (r === 'lose' ? c.lose : c.flee) as StoryCmd[] | undefined;
+          if (alt) await this.block(alt);
+          throw new EndScene();
+        }
         if (r === 'win' && c.win) return this.block(c.win as StoryCmd[]);
         return;
       }

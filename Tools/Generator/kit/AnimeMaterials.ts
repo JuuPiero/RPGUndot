@@ -186,7 +186,7 @@ return float3(w * 0.7, w, w * 0.3) * free * Amount * (0.4 + Wind);`,
       2,
       `float2 uv = float2(Flip > 0.5 ? 1.0 - UV.x : UV.x, UV.y);
 return (float2(Cell.x, Cell.y) + uv) * float2(Cell.z, Cell.w);`,
-      { UV: G.Uv(), Cell: G.Vector('Cell', new FLinearColor(0, 0, 1 / 12, 1 / 8), 'Sprite'), Flip: G.Scalar('Flip', 0, 'Sprite') },
+      { UV: G.Uv(), Cell: [G.Vector('Cell', new FLinearColor(0, 0, 1 / 12, 1 / 8), 'Sprite'), 5], Flip: G.Scalar('Flip', 0, 'Sprite') },
     );
     const Texel = G.Custom('Texel', 4, 'return Texture2DSampleLevel(Tex, TexSampler, F, 0.0);', { Tex: T, F: Frame });
     const Base = G.Custom('Sprite colour', 3, 'return lerp(Tx.rgb * Tint.rgb, FlashColor.rgb, Flash);', { Tx: Texel, Tint: G.Vector('Tint', new FLinearColor(1, 1, 1, 1), 'Sprite'), Flash: G.Scalar('Flash', 0, 'Sprite'), FlashColor: G.Vector('FlashColor', new FLinearColor(1, 1, 1, 1), 'Sprite') });

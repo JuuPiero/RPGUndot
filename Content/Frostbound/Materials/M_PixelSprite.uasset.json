@@ -300,7 +300,7 @@
       },
       {
         "OutputExpression": "05f9914d792ffd2562244f115112c870",
-        "OutputIndex": 0,
+        "OutputIndex": 5,
         "InputExpression": "83ae255c34ecf653359eed9d3ecaf925",
         "InputName": "Cell"
       },

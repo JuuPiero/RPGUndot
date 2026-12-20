@@ -1,17 +1,23 @@
-import { APlayerController, EKeys, FVector, UCLASS } from '@undot/core';
+import { APlayerController, UCLASS } from '@undot/core';
+import { Game } from './World/Game';
 
-/** Reads the keyboard / gamepad every frame and drives the game. */
+/** Runs the whole game (World/Game.ts): title, field, scenes, battles and menus. The view is the game's camera rig. */
 @UCLASS({ Blueprintable: true })
 export class AFrostPlayerController extends APlayerController {
-  private readonly Dir = new FVector();
+  Game: Game | null = null;
+  override BeginPlay(): void {
+    super.BeginPlay();
+    const W = this.GetWorld()!;
+    this.Game = new Game(W, this.GetPawn());
+    this.SetViewTarget(this.Game.rig.Actor);
+    (globalThis as unknown as { __frost: Game }).__frost = this.Game;
+    void this.Game.start();
+  }
   override PlayerTick(DeltaTime: number): void {
     super.PlayerTick(DeltaTime);
-    const P = this.GetPawn();
-    if (!P) return;
-    const x = (this.IsInputKeyDown(EKeys.W) || this.IsInputKeyDown(EKeys.Up) ? 1 : 0) - (this.IsInputKeyDown(EKeys.S) || this.IsInputKeyDown(EKeys.Down) ? 1 : 0);
-    const y = (this.IsInputKeyDown(EKeys.D) || this.IsInputKeyDown(EKeys.Right) ? 1 : 0) - (this.IsInputKeyDown(EKeys.A) || this.IsInputKeyDown(EKeys.Left) ? 1 : 0);
-    this.Dir.X = x;
-    this.Dir.Y = y;
-    if (x || y) P.AddMovementInput(this.Dir, 1);
+    if (!this.Game) return;
+    // the pawn may be possessed after BeginPlay
+    if (!this.Game.field.pawn) this.Game.field.pawn = this.GetPawn();
+    this.Game.tick(DeltaTime);
   }
 }
