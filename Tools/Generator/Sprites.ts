@@ -80,6 +80,8 @@ interface FSheetInfo {
   Rows: number;
   /** pixel row of the feet (lowest opaque pixel of the first frame), from the top of a cell */
   Foot: number;
+  /** pixel row of the top of the body (highest opaque pixel of the first frame), from the top of a cell */
+  Top: number;
   /** pixels of the design per cell pixel (big monsters are drawn larger than 1:1) */
   Scale: number;
   Anims: Record<string, FAnimRow>;
@@ -90,6 +92,10 @@ type Frame = PX;
 function lowest(f: Frame): number {
   for (let y = f.h - 1; y >= 0; y--) for (let x = 0; x < f.w; x++) if (f.alpha(x, y) > 0) return y;
   return f.h - 1;
+}
+function highest(f: Frame): number {
+  for (let y = 0; y < f.h; y++) for (let x = 0; x < f.w; x++) if (f.alpha(x, y) > 0) return y;
+  return 0;
 }
 function writeSheet(Id: string, Rows: { name: string; fps: number; loop: boolean; frames: Frame[] }[], Cell: number, Scale = 1): void {
   const Cols = Math.max(...Rows.map((r) => r.frames.length));
@@ -103,6 +109,7 @@ function writeSheet(Id: string, Rows: { name: string; fps: number; loop: boolean
     Cols,
     Rows: Rows.length,
     Foot: lowest(Rows[0].frames[0]),
+    Top: highest(Rows[0].frames[0]),
     Scale,
     Anims: Object.fromEntries(Rows.map((r, i) => [r.name, { Row: i, Frames: r.frames.length, Fps: r.fps, Loop: r.loop }])),
   };
@@ -374,11 +381,11 @@ void ENiagaraSystemTemplate;
 
 // weather + ambience (attached to the camera's pawn; particles stay in the world)
 System('NS_Rain', (S) => {
-  Emitter(S, { Name: 'Drops', Material: Mat.Streak, Rate: 1100, Life: [0.55, 0.75], Color: Lin(0.7, 0.8, 1, 0.55), Size: { Min: [1.6, 46], Max: [2.4, 70] }, Box: new FVector(3600, 3600, 10), Offset: new FVector(600, 0, 1300), Velocity: new FVector(0, 260, -2600), Random: new FVector(40, 40, 300), Stretch: true, Bounds: 4000 });
+  Emitter(S, { Name: 'Drops', Material: Mat.Streak, Rate: 1500, Life: [0.55, 0.75], Color: Lin(0.75, 0.85, 1, 0.75), Size: { Min: [3.2, 80], Max: [4.6, 120] }, Box: new FVector(3600, 3600, 10), Offset: new FVector(600, 0, 1300), Velocity: new FVector(0, 260, -2600), Random: new FVector(40, 40, 300), Stretch: true, Bounds: 4000 });
   Emitter(S, { Name: 'Splashes', Material: Mat.Soft, Rate: 260, Life: [0.18, 0.3], Color: Lin(0.8, 0.9, 1, 0.5), Size: [6, 14], Box: new FVector(2600, 2600, 10), Offset: new FVector(500, 0, 20), Velocity: new FVector(0, 0, 90), Random: new FVector(30, 30, 30), Grow: FRichCurve.Make([0, 0.4], [1, 1.6]) });
 });
 System('NS_Snow', (S) => {
-  Emitter(S, { Name: 'Flakes', Material: Mat.Flake, Rate: 320, Life: [6, 8], Color: Lin(1, 1, 1, 0.9), Size: [5, 10], Box: new FVector(3600, 3600, 10), Offset: new FVector(500, 0, 1100), Velocity: new FVector(0, 60, -170), Random: new FVector(40, 40, 30), Curl: [60, 25], Fade: FadeIO(0.08, 0.85), Bounds: 4000 });
+  Emitter(S, { Name: 'Flakes', Material: Mat.Flake, Rate: 360, Life: [6, 8], Color: Lin(1, 1, 1, 0.95), Size: [7, 13], Box: new FVector(3600, 3600, 10), Offset: new FVector(500, 0, 1100), Velocity: new FVector(0, 60, -170), Random: new FVector(40, 40, 30), Curl: [60, 25], Fade: FadeIO(0.08, 0.85), Bounds: 4000 });
 });
 System('NS_Blizzard', (S) => {
   Emitter(S, { Name: 'Flakes', Material: Mat.Flake, Rate: 900, Life: [2.5, 3.5], Color: Lin(1, 1, 1, 0.85), Size: [5, 11], Box: new FVector(3600, 3600, 10), Offset: new FVector(500, -1200, 900), Velocity: new FVector(0, 900, -320), Random: new FVector(80, 120, 60), Curl: [140, 30], Bounds: 4000 });

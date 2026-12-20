@@ -34,6 +34,8 @@ export interface SheetDef {
   Cols: number;
   Rows: number;
   Foot: number;
+  /** top of the body in the first idle frame (cell pixels from the top) */
+  Top?: number;
   Scale: number;
   Anims: Record<string, SheetAnim>;
 }
@@ -107,6 +109,13 @@ export class APixelSprite extends AActor {
   }
 
   /** Sets the sheet (Sprites.json id); `scale` multiplies the sheet's own scale. */
+  /** Height of the drawn body above the feet (cm): where name tags / damage numbers go. */
+  BodyHeight(): number {
+    const S = this.Sheet;
+    if (!S) return 180;
+    const px = S.Foot + 1 - (S.Top ?? S.Cell * 0.1);
+    return px * CM_PER_PX * S.Scale * this.extraScale * HEIGHT_STRETCH;
+  }
   SetSheet(id: string, scale = 1): void {
     const S = Sheets[id];
     if (!S) throw new Error(`no sprite sheet ${id}`);

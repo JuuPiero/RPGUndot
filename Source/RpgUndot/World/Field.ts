@@ -170,11 +170,25 @@ export class Field {
     this.trail = [];
     const bx = -this.facing[0], by = -this.facing[1];
     for (let i = 0; i < 40; i++) this.trail.push([x + bx * i * 30, y + by * i * 30, z]);
+    this.formation = this.formationSlots();
+    this.idleT = 1;
     this.followers.forEach((f, i) => {
-      const p = this.trailAt((i + 1) * 140);
+      const p = this.formation![i] ?? this.trailAt((i + 1) * 140);
       f.MoveTo(p[0], p[1], p[2]);
       f.Facing = this.leader!.Facing;
       f.Play('idle');
+    });
+  }
+  private idleT = 0;
+  private formation: [number, number, number][] | null = null;
+  /** Spots behind the leader (its facing frame): two at the shoulders, the third further back. */
+  private formationSlots(): [number, number, number][] {
+    const [x, y, z] = this.pos;
+    const fx = this.facing[0], fy = this.facing[1];
+    const SLOTS: [number, number][] = [[115, -80], [115, 80], [215, 0]];
+    return SLOTS.map(([back, side]) => {
+      const sx = x - fx * back - fy * side, sy = y - fy * back + fx * side;
+      return [sx, sy, groundZ(this.g.world, sx, sy, z, z + 300)];
     });
   }
   private trailAt(dist: number): [number, number, number] {
@@ -528,8 +542,12 @@ export class Field {
       this.trail.unshift([this.pos[0], this.pos[1], this.pos[2]]);
       if (this.trail.length > 80) this.trail.pop();
     }
-    this.followers.forEach((f, i) => {
-      const t = this.trailAt((i + 1) * 140);
+    // walking: the followers trail the leader's path; standing still they settle into a loose formation behind
+    this.idleT = speed > 40 ? 0 : this.idleT + dt;
+    if (this.idleT > 0.6 && !this.formation) this.formation = this.formationSlots();
+    else if (this.idleT === 0) this.formation = null;
+    if (!this.locked) this.followers.forEach((f, i) => {
+      const t = this.formation?.[i] ?? this.trailAt((i + 1) * 140);
       const cur = f.GetActorLocation();
       const dx = t[0] - cur.X, dy = t[1] - cur.Y;
       const d = Math.hypot(dx, dy);
@@ -538,7 +556,10 @@ export class Field {
       if (d > 8) {
         f.Face(dx, dy);
         f.Play(d * 9 > 640 ? 'run' : 'walk');
-      } else if (d < 3) f.Play('idle');
+      } else if (d < 3) {
+        f.Play('idle');
+        if (this.formation) f.Facing = this.leader!.Facing;
+      }
     });
     // ---- people
     this.scheduleT -= dt;
@@ -554,9 +575,15 @@ export class Field {
         n.wanderT -= dt;
         if (n.wanderT <= 0) {
           n.wanderT = 3 + Math.random() * 5;
-          const a = Math.random() * Math.PI * 2, r = Math.random() * n.wander;
-          n.tx = n.homeX + Math.cos(a) * r;
-          n.ty = n.homeY + Math.sin(a) * r;
+          // a few tries for a spot on open ground (not up on a fountain rim, a stall or a wall)
+          for (let k = 0; k < 4; k++) {
+            const a = Math.random() * Math.PI * 2, r = Math.random() * n.wander;
+            const tx = n.homeX + Math.cos(a) * r, ty = n.homeY + Math.sin(a) * r;
+            if (Math.abs(groundZ(this.g.world, tx, ty, n.z, n.z + 400) - n.z) > 25) continue;
+            n.tx = tx;
+            n.ty = ty;
+            break;
+          }
         }
         const dx = n.tx - n.x, dy = n.ty - n.y, d = Math.hypot(dx, dy);
         if (d > 15) {

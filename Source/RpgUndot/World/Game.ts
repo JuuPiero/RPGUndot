@@ -132,6 +132,7 @@ export class Game implements StoryHost {
       this.state.d.playTime += dt;
       if (input.down('menu')) void this.flow(() => this.menus.main());
       else if (input.down('journal')) void this.flow(() => this.menus.journal());
+      else if (input.down('map')) void this.flow(() => this.menus.map());
       this.checkWarnings();
     } else if (this.mode === 'field' || this.mode === 'battle') this.state.d.playTime += dt;
     if (this.mode === 'title') {
@@ -258,7 +259,7 @@ export class Game implements StoryHost {
     this.field.refreshPeople(true);
     this.field.refreshObjects();
     this.rig.snap();
-    Object.assign(this.rig.follow, { dist: 1700, pitch: -30, yaw: 0, fov: 34 });
+    Object.assign(this.rig.follow, { dist: 2500, pitch: -32, yaw: 0, fov: 34 });
     this.rig.snap();
   }
 
@@ -280,7 +281,7 @@ export class Game implements StoryHost {
   }
   phaseName(): string {
     const p = this.state.phase();
-    return p === 'dawn' ? 'Dawn' : p === 'day' ? 'Day' : p === 'dusk' ? 'Dusk' : 'Night';
+    return p === 'dawn' ? 'Dawn' : p === 'day' ? 'Daylight' : p === 'dusk' ? 'Dusk' : 'Night';
   }
   restoreMusic(): void {
     const r = this.field.region?.Id ?? 'saltmarsh';
@@ -426,9 +427,7 @@ export class Game implements StoryHost {
   async symbolBattle(group: EncounterGroup, adv: 'party' | 'enemy' | undefined, sym: { key: string }): Promise<void> {
     if (this.busy) return;
     await this.flow(async () => {
-      const region = Encounters.Regions[this.field.region?.Id ?? 'mirrormere'];
       const r = await this.stage.run({ enemies: group.Enemies, advantage: adv, music: 'battle', canFlee: true });
-      void region;
       this.field.symbolDone(sym, r);
       if (r === 'lose') await this.defeat();
     });
@@ -596,7 +595,9 @@ export class Game implements StoryHost {
         }
         const p = this.posOf(v === 'player' ? 'player' : v, c.off as [number, number] | undefined);
         if (!p) return;
-        await this.rig.shotTo({ x: p[0], y: p[1], z: p[2] + 90, dist: num('dist', v === 'player' ? 1500 : this.rig.cur.dist), pitch: num('pitch', -26), yaw: num('yaw', 0) }, time);
+        // people are framed from higher up, so whoever stands south of them (the party) doesn't hide them
+        const person = v.startsWith('npc:') || this.sceneActors.has(v);
+        await this.rig.shotTo({ x: p[0], y: p[1], z: p[2] + (person ? 110 : 90), dist: num('dist', v === 'player' ? 1500 : this.rig.cur.dist), pitch: num('pitch', person ? -38 : -26), yaw: num('yaw', 0) }, time);
         return;
       }
       case 'move': {

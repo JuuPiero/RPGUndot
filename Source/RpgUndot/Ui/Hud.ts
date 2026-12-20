@@ -127,6 +127,6 @@ export class Hud {
       html += `<i style="left:${180 + d * 1.8}px;color:#ffd77a;font-size:18px;top:0">◆</i>`;
     }
     this.compass.innerHTML = html;
-    this.keys.textContent = `${KEY_LABELS.menu} Menu · ${KEY_LABELS.journal} Journal · ${KEY_LABELS.run} Run · ${KEY_LABELS.ok.split(' / ')[0]} Talk / Strike`;
+    this.keys.textContent = `${KEY_LABELS.menu} Menu · ${KEY_LABELS.journal} Journal · ${KEY_LABELS.map} Map · ${KEY_LABELS.run} Run · ${KEY_LABELS.ok.split(' / ')[0]} Talk / Strike`;
   }
 }

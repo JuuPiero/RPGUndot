@@ -38,6 +38,8 @@ class EndScene {}
 export class StoryRunner {
   running = false;
   depth = 0;
+  /** the command being run (debugging / tests) */
+  current: StoryCmd | null = null;
   constructor(readonly host: StoryHost) {}
 
   async play(scene: string): Promise<void> {
@@ -57,6 +59,7 @@ export class StoryRunner {
   }
 
   private async exec(c: StoryCmd): Promise<void> {
+    this.current = c;
     const s = this.host.state;
     const verb = Object.keys(c)[0];
     const v = c[verb] as never;

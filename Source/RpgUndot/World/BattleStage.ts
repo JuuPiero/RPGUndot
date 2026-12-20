@@ -119,12 +119,13 @@ export class BattleStage {
     const heroSprites = [g.field.leader!, ...g.field.followers];
     b.heroes.forEach((h, i) => {
       const sp = heroSprites[i];
-      const hx = this.cx + 170 - i * 115, hy = this.cy + 300 + i * 46;
+      // a diagonal line on the right, the front hero nearest the camera
+      const hx = this.cx + 60 - i * 70, hy = this.cy + 160 + i * 88;
       const hz = groundZ(W, hx, hy, this.cz, this.cz + 400);
       sp.Visible = 1;
       sp.Facing = 'l';
       sp.Play(h.hp > 0 ? 'ready' : 'down');
-      this.units.set(h.uid, { c: h, sprite: sp, hx, hy, hz, tag: null, height: 180, kb: 0, fading: false });
+      this.units.set(h.uid, { c: h, sprite: sp, hx, hy, hz, tag: null, height: sp.BodyHeight(), kb: 0, fading: false });
       void this.walkTo(this.units.get(h.uid)!, hx, hy, 0.45, true);
     });
     b.enemies.forEach((e, i) => {
@@ -132,19 +133,18 @@ export class BattleStage {
       const big = Enemies[e.key].Boss ? 1.25 : 1;
       sp.SetSheet(e.sprite, big);
       const n = b.enemies.length;
-      const hx = this.cx + (n === 1 ? 40 : 200 - i * (360 / Math.max(1, n - 1))), hy = this.cy - 280 - (i % 2) * 110 - (big > 1 ? 80 : 0);
+      const hx = this.cx + (n === 1 ? 20 : 110 - i * (200 / Math.max(1, n - 1))), hy = this.cy - 210 - (i % 2) * 130 - (big > 1 ? 90 : 0);
       const hz = groundZ(W, hx, hy, this.cz, this.cz + 400);
       sp.Facing = 'r';
       sp.Visible = 0;
       sp.MoveTo(hx, hy, hz);
       sp.Play('idle');
-      const S = Sheets[e.sprite];
-      this.units.set(e.uid, { c: e, sprite: sp, hx, hy, hz, tag: null, height: S.Cell * 2.4 * S.Scale * big * 0.9, kb: 0, fading: false });
+      this.units.set(e.uid, { c: e, sprite: sp, hx, hy, hz, tag: null, height: sp.BodyHeight(), kb: 0, fading: false });
     });
     // ---- camera swoop
     g.rig.mode = 'fixed';
-    await g.rig.shotTo({ x: this.cx + 40, y: this.cy, z: this.cz + 120, dist: 2300, pitch: -34, yaw: 0, fov: 34 }, 0.0001);
-    void g.rig.shotTo({ x: this.cx - 40, y: this.cy, z: this.cz + 110, dist: setup.boss ? 1750 : 1500, pitch: -17, yaw: 0, fov: 34 }, 1.1);
+    await g.rig.shotTo({ x: this.cx - 60, y: this.cy + 40, z: this.cz + 120, dist: 3000, pitch: -38, yaw: 0, fov: 34 }, 0.0001);
+    void g.rig.shotTo({ x: this.cx - 170, y: this.cy + 80, z: this.cz + 100, dist: setup.boss ? 2300 : 2050, pitch: -22, yaw: 0, fov: 34 }, 1.1);
     this.buildUi();
     for (const u of this.units.values())
       if (u.c.side === 'enemy') {
@@ -590,7 +590,7 @@ export class BattleStage {
     const tu = first ? this.units.get(first.uid) : undefined;
     // ---- name + camera
     if (item) this.actName(item.Name);
-    else if (a.skill !== 'attack') this.actName(dual ? `${S.Name}` : S.Name, dual ? 'dual' : hero ? '' : 'enemy');
+    else if (a.skill !== 'attack') this.actName(S.Name, dual ? 'dual' : hero ? '' : 'enemy');
     if (dual) {
       Sfx.play('dual');
       g.ui.flash('#ffd27a', 0.55, 0.5);
@@ -600,7 +600,7 @@ export class BattleStage {
     // ---- wind-up
     if (melee && tu) {
       const side = hero ? 1 : -1;
-      const mx = tu.hx + (hero ? 0 : 0), my = tu.hy + side * (tu.c.side === 'enemy' && tu.c.boss ? 230 : 140);
+      const mx = tu.hx, my = tu.hy + side * (tu.c.side === 'enemy' && tu.c.boss ? 230 : 140);
       if (hero) Sfx.play('step');
       await this.walkTo(u, mx, my, hero ? 0.28 : 0.32, true);
       if (dual) {
@@ -654,7 +654,7 @@ export class BattleStage {
         await this.walkTo(pu, pu.hx, pu.hy, 0.3, true);
       }
     }
-    if (dual) void g.rig.shotTo({ dist: this.setup?.boss ? 1750 : 1500, pitch: -17 }, 0.6);
+    if (dual) void g.rig.shotTo({ dist: this.setup?.boss ? 2300 : 2050, pitch: -22 }, 0.6);
     this.clearName();
   }
 

@@ -21,9 +21,9 @@ const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 
 export class CameraRig {
   readonly Actor: ACameraActor;
   /** the current shot (what is on screen) */
-  readonly cur: Shot = { x: 0, y: 0, z: 0, dist: 1700, pitch: -30, yaw: 0, fov: 34 };
+  readonly cur: Shot = { x: 0, y: 0, z: 0, dist: 2500, pitch: -32, yaw: 0, fov: 34 };
   /** follow mode: the shot the camera eases towards every frame */
-  readonly follow: Shot = { x: 0, y: 0, z: 0, dist: 1700, pitch: -30, yaw: 0, fov: 34 };
+  readonly follow: Shot = { x: 0, y: 0, z: 0, dist: 2500, pitch: -32, yaw: 0, fov: 34 };
   mode: 'follow' | 'blend' | 'fixed' = 'follow';
   private from: Shot = { ...this.cur };
   private to: Shot = { ...this.cur };

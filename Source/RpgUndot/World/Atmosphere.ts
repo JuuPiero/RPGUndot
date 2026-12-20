@@ -245,11 +245,11 @@ export class Atmosphere {
 
     // ---- camera grading
     const dusk = Math.max(0, 1 - Math.abs(s.hour - 18.3) / 1.6) + Math.max(0, 1 - Math.abs(s.hour - 5.8) / 1.2) * 0.7;
-    this.grade.exposure = k.Exposure + L.Exposure;
+    this.grade.exposure = k.Exposure + L.Exposure - 0.2;
     this.grade.temp = lerp(lerp(6500, 7600, Math.min(1, dusk)), 5200, k.Night);
     this.grade.sat = lerp(1.06, 0.82, Math.max(k.Night * 0.8, (1 - L.SkyScale) * 0.6));
     this.grade.contrast = lerp(1.04, 1.1, k.Night);
-    this.grade.tint = [lerp(1, 0.86, k.Night), lerp(1, 0.92, k.Night), 1];
+    this.grade.tint = [lerp(1, 0.76, k.Night), lerp(1, 0.86, k.Night), 1];
 
     // ---- weather particles around the camera's target
     this.tmpV.X = rig.cur.x;

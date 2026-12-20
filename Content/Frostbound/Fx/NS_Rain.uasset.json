@@ -17,7 +17,7 @@
           {
             "$class": "/Script/Engine.NiagaraModuleSpawnRate",
             "ModuleGuid": "a66d2d5be6e76b1cbc71ed388279fa39",
-            "SpawnRate": 1100
+            "SpawnRate": 1500
           }
         ],
         "ParticleSpawnModules": [
@@ -27,19 +27,19 @@
             "LifetimeMin": 0.55,
             "LifetimeMax": 0.75,
             "Color": [
-              0.7,
-              0.8,
+              0.75,
+              0.85,
               1,
-              0.55
+              0.75
             ],
             "SpriteSizeMode": "RandomNonUniform",
             "SpriteSize": [
-              1.6,
-              46
+              3.2,
+              80
             ],
             "SpriteSizeMax": [
-              2.4,
-              70
+              4.6,
+              120
             ],
             "SpriteRotationMode": "Unset"
           },

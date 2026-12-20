@@ -49,7 +49,7 @@ export interface RegionDef {
   MinY?: number;
   MaxY?: number;
 }
-export const World = WorldJson as unknown as { Map: string; Places: Record<string, PlaceDef>; Regions: RegionDef[]; Roads: Record<string, [number, number, number][]> };
+export const World = WorldJson as unknown as { Map: string; Places: Record<string, PlaceDef>; Regions: RegionDef[]; Roads: Record<string, [number, number, number][]>; Areas: Record<string, { X: number; Y: number; R?: number; RX?: number; RY?: number; Z: number }> };
 
 /** Every story scene by id (files are merged; ids are unique across files — the tests check). */
 export const StoryFiles: Record<string, { Scenes: Record<string, StoryCmd[]> }> = { Act1, Act2, Act3, Act4, Side, Common } as never;

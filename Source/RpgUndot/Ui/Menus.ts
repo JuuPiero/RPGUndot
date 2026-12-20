@@ -3,7 +3,7 @@
  * shops, crafting stations and Ember Shrines (rest, save, fast travel, wait for a time of day).
  */
 import { Sfx } from '../Game/Audio';
-import { Enemies, Field as FieldData, Heroes, Items, Quests, Recipes, Shops, Skills } from '../Game/Data';
+import { Enemies, Field as FieldData, Heroes, Items, Quests, Recipes, regionAt, Shops, Skills, World } from '../Game/Data';
 import { KEY_LABELS, input } from '../Game/Input';
 import { clockText } from '../Game/Sky';
 import { GameState, xpToNext } from '../Game/State';
@@ -81,6 +81,7 @@ export class Menus {
           { label: 'Equipment' },
           { label: 'Status' },
           { label: 'Journal' },
+          { label: 'Map' },
           { label: 'Bestiary' },
           { label: 'Save' },
           { label: 'Load' },
@@ -89,25 +90,25 @@ export class Menus {
         ];
         const i = await g.ui.list({ title: 'Menu', items, x: 90, y: 60, width: 240, index, parent: scr, onKey: (k) => k === 'menu' });
         card.remove();
-        if (i < 0 && i !== -2) return;
-        if (i === -2) return;
+        if (i < 0) return;
         index = i;
         if (i === 0) await this.items(scr);
         else if (i === 1) await this.skills(scr);
         else if (i === 2) await this.equipment(scr);
         else if (i === 3) await this.status(scr);
         else if (i === 4) await this.journal(scr);
-        else if (i === 5) await this.bestiary(scr);
-        else if (i === 6) await this.saveMenu();
-        else if (i === 7) {
+        else if (i === 5) await this.map(scr);
+        else if (i === 6) await this.bestiary(scr);
+        else if (i === 7) await this.saveMenu();
+        else if (i === 8) {
           const st = await this.loadMenu();
           if (st) {
             scr.remove();
             await g.loadGame(st);
             return;
           }
-        } else if (i === 8) await this.settings();
-        else if (i === 9) {
+        } else if (i === 9) await this.settings();
+        else if (i === 10) {
           const c = await g.ui.choose(['Quit to the title (unsaved progress is lost)', 'Keep playing'], 1);
           if (c === 0) {
             scr.remove();
@@ -193,7 +194,7 @@ export class Menus {
       const id = s.d.party[hi];
       const H = Heroes[id], h = s.d.heroes[id];
       const T = H.Tree;
-      const X = (c: number) => 120 + c * 130, Y = (r: number) => 110 + r * 92;
+      const X = (c: number) => 120 + c * 130, Y = (r: number) => 100 + r * 86;
       const lines = T.flatMap((n) => n.Req.map((r) => {
         const p = T.find((t) => t.Id === r)!;
         const lit = h.nodes.includes(n.Id) && h.nodes.includes(r);
@@ -406,6 +407,77 @@ export class Menus {
     } finally {
       if (own) scr.remove();
     }
+  }
+
+  // ------------------------------------------------------------------------------------------------ map
+  /** A parchment map of Aldmere drawn from World.json: regions, lakes, roads, shrines, the party and the quest goal. */
+  async map(parent?: HTMLElement): Promise<void> {
+    const g = this.g, s = this.s;
+    const W = 1100, H = 640;
+    const box = g.ui.panelBox('', 90, 40, W, H, true, parent);
+    // world metres → map pixels (north = X is up, east = Y is right)
+    const pts: [number, number][] = [...Object.values(World.Places).map((p) => [p.X, p.Y] as [number, number]), ...Object.values(World.Roads).flat().map((p) => [p[0], p[1]] as [number, number])];
+    const minX = Math.min(...pts.map((p) => p[0])) - 40, maxX = Math.max(...pts.map((p) => p[0])) + 40;
+    const minY = Math.min(...pts.map((p) => p[1])) - 60, maxY = Math.max(...pts.map((p) => p[1])) + 60;
+    const k = Math.min((W - 80) / (maxY - minY), (H - 110) / (maxX - minX));
+    const ox = 40 + ((W - 80) - (maxY - minY) * k) / 2, oy = 70 + ((H - 110) - (maxX - minX) * k) / 2;
+    const px = (x: number, y: number): [number, number] => [ox + (y - minY) * k, oy + (maxX - x) * k];
+    const svg: string[] = [];
+    for (const [name, A] of Object.entries(World.Areas)) {
+      const [cx, cy] = px(A.X, A.Y);
+      const water = name === 'Mere' || name === 'Tarn';
+      svg.push(`<ellipse cx="${cx}" cy="${cy}" rx="${(A.RY ?? A.R ?? 20) * k}" ry="${(A.RX ?? A.R ?? 20) * k}" fill="${water ? 'rgba(70,120,160,.45)' : 'rgba(120,80,40,.12)'}" stroke="${water ? '#3d6a8a' : '#8a6a32'}" stroke-width="1.5"${water ? '' : ' stroke-dasharray="4 4"'}/>`);
+    }
+    for (const r of World.Roads ? Object.values(World.Roads) : []) svg.push(`<polyline points="${r.map((p) => px(p[0], p[1]).join(',')).join(' ')}" fill="none" stroke="#7a5426" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 5" opacity=".75"/>`);
+    // the snow line of the Frostspine (materials whiten everything north of X 150 m)
+    const [, sy] = px(150, 0);
+    svg.push(`<rect x="16" y="56" width="${W - 32}" height="${Math.max(0, sy - 56)}" rx="6" fill="rgba(230,240,255,.4)"/>`);
+    // a region's name sits at the middle of the places / roads inside it; names that would touch are pushed apart
+    const placed: [number, number][] = [];
+    const labels = World.Regions.map((r) => {
+      const inside = pts.filter((p) => regionAt(p[0], p[1]).Id === r.Id);
+      const at = r.At ?? (inside.length ? [inside.reduce((a, p) => a + p[0], 0) / inside.length, inside.reduce((a, p) => a + p[1], 0) / inside.length] : [0, 0]);
+      let [x, y] = px(at[0], at[1]);
+      y -= 34;
+      for (let i = 0; i < 8 && placed.some(([ox2, oy2]) => Math.abs(ox2 - x) < 190 && Math.abs(oy2 - y) < 24); i++) y += 24;
+      placed.push([x, y]);
+      const here = g.field.region?.Id === r.Id;
+      return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translateX(-50%);font-variant:small-caps;letter-spacing:.1em;font-size:${here ? 19 : 16}px;color:${here ? '#8b1a1a' : '#5a3a18'};white-space:nowrap;text-shadow:0 1px 0 #f3e3bd">${esc(r.Name)}</div>`;
+    });
+    const marks: string[] = [];
+    for (const S of Object.values(FieldData.Shrines)) {
+      const p = World.Places[S.At];
+      if (!p) continue;
+      const [x, y] = px(p.X, p.Y);
+      const lit = !!s.flag(S.Flag);
+      marks.push(`<div title="${esc(S.Name)}" style="position:absolute;left:${x - 9}px;top:${y - 9}px;width:18px;height:18px;border-radius:50%;background:${lit ? 'radial-gradient(#fff6c0,#f0a030 60%,#8a3a10)' : '#7d7466'};border:2px solid #3a2614;box-shadow:${lit ? '0 0 10px #ffb040' : 'none'}"></div>`);
+    }
+    const target = g.hud.questTarget();
+    if (target) {
+      const [x, y] = px(target[0] / 100, target[1] / 100);
+      marks.push(`<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-100%);font-size:26px;color:#c8962a;text-shadow:0 0 6px #fff,0 2px 0 #3a2614">◆</div>`);
+    }
+    const [hx, hy] = px(g.field.pos[0] / 100, g.field.pos[1] / 100);
+    marks.push(`<img src="${portraitUrl(s.d.party[0]) ?? ''}" style="position:absolute;left:${hx - 17}px;top:${hy - 17}px;width:34px;height:34px;image-rendering:pixelated;border:2px solid #8b1a1a;border-radius:50%;background:#2a2030;box-shadow:0 2px 6px rgba(0,0,0,.5)">`);
+    const q = s.d.tracked ? Quests[s.d.tracked] : null;
+    box.innerHTML = `<h3>The Kingdom of Aldmere <span style="float:right;font-size:15px;color:#3a2614">${esc(g.placeName())} · ${clockText(s)} · Day ${s.day}</span></h3>
+      <div style="position:absolute;left:0;top:0;width:${W}px;height:${H}px;pointer-events:none"><svg width="${W}" height="${H}" style="position:absolute;left:0;top:0">${svg.join('')}</svg>${labels.join('')}${marks.join('')}</div>
+      <div style="position:absolute;left:24px;bottom:14px;font-size:14px;color:#5a3a18">${q ? `◆ ${esc(q.Name)}` : 'No quest tracked'} · <span style="color:#f0a030">●</span> lit shrine · <span style="color:#7d7466">●</span> cold shrine · Esc back</div>`;
+    Sfx.play('page');
+    await new Promise<void>((resolve) => {
+      const m: Modal = {
+        el: box,
+        input: () => {
+          if (input.down('back') || input.down('ok') || input.down('map') || input.down('menu')) {
+            Sfx.play('cancel');
+            g.ui.pop(m);
+            resolve();
+          }
+        },
+        close: () => box.remove(),
+      };
+      g.ui.push(m);
+    });
   }
 
   // ------------------------------------------------------------------------------------------------ bestiary
