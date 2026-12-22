@@ -9,7 +9,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { Clock, Encounters, Enemies, Field, Heroes, Items, Npcs, Quests, Recipes, Scenes, Shops, Skills, StoryFiles, Weather, World, placeAt } from '../../Source/RpgUndot/Game/Data';
+import { Clock, Encounters, Enemies, Field, Heroes, Items, Npcs, Quests, Recipes, Scenes, Shops, Skills, StoryFiles, Weather, World, placeAt, regionAt } from '../../Source/RpgUndot/Game/Data';
 import { GameState, SaveStore, newGame, newHero } from '../../Source/RpgUndot/Game/State';
 import { StoryRunner, validateStory, type StoryHost } from '../../Source/RpgUndot/Game/Story';
 import { WeatherSim, advanceClock, clockAt, clockText, pickWeather, skipTo } from '../../Source/RpgUndot/Game/Sky';
@@ -411,21 +411,41 @@ section('progression');
 
 // ---------------------------------------------------------------------------------------------------------------------
 section('battles');
-/** Level of the party at each story battle (what the field encounters give on the way). */
-const EXPECT: Record<string, { level: number; party: string[] }> = {
-  tutorial: { level: 1, party: ['rowan', 'cedric'] },
+/**
+ * The main line's battles in story order: where they happen, who fights, the quest XP that follows. The party's level at
+ * each is MODELLED, not guessed: the XP of the story battles and quests before it plus FIELD_FIGHTS day battles of the
+ * battle's region (a player who fights what crosses their path, no grinding, no side quests). Until 2026-12 the levels
+ * were hand-written and ~2 above that (Grimtusk at Lv 5, met at Lv 3: no win at all, even with perfect timing).
+ */
+const ROUTE: [battle: string, place: string, party: string[], questXp: number][] = [
+  ['tutorial', 'shrine_town', ['rowan', 'cedric'], 0],
+  ['grimtusk', 'stones', ['rowan', 'cedric'], 60],
+  ['isle_ambush', 'isle_bridge', ['rowan', 'cedric'], 0],
+  ['hollow_fight', 'hollow', ['rowan', 'cedric', 'isolde'], 0],
+  ['ruins_wights', 'chapel_ruins', ['rowan', 'cedric', 'isolde', 'wren'], 200],
+  ['snow_troll', 'tarn', ['rowan', 'cedric', 'isolde', 'wren'], 400],
+  ['keep_gargoyles', 'keep_gate', ['rowan', 'cedric', 'isolde', 'wren'], 0],
+  ['keep_guard', 'keep_court', ['rowan', 'cedric', 'isolde', 'wren'], 0],
+  ['malachar', 'keep_throne', ['rowan', 'cedric', 'isolde', 'wren'], 0],
+];
+const FIELD_FIGHTS = 4;
+/** Level of the party at each story battle: the route model above; optional guards at hand-picked levels. */
+const EXPECT: Record<string, { level: number; party: string[]; story?: boolean }> = {
   crab_guard: { level: 3, party: ['rowan', 'cedric'] },
-  grimtusk: { level: 5, party: ['rowan', 'cedric'] },
-  isle_ambush: { level: 6, party: ['rowan', 'cedric'] },
-  hollow_fight: { level: 8, party: ['rowan', 'cedric', 'isolde'] },
   ruins_guard: { level: 8, party: ['rowan', 'cedric', 'isolde', 'wren'] },
-  ruins_wights: { level: 9, party: ['rowan', 'cedric', 'isolde', 'wren'] },
   tarn_guard: { level: 11, party: ['rowan', 'cedric', 'isolde', 'wren'] },
-  snow_troll: { level: 12, party: ['rowan', 'cedric', 'isolde', 'wren'] },
-  keep_gargoyles: { level: 15, party: ['rowan', 'cedric', 'isolde', 'wren'] },
-  keep_guard: { level: 16, party: ['rowan', 'cedric', 'isolde', 'wren'] },
-  malachar: { level: 18, party: ['rowan', 'cedric', 'isolde', 'wren'] },
 };
+{
+  const x = newHero('rowan', 1);
+  const xpOf = (ids: string[]) => ids.reduce((n, e) => n + Enemies[e].XP, 0);
+  for (const [battle, place, party, questXp] of ROUTE) {
+    const [px, py] = placeAt(place);
+    const groups = (Encounters.Regions[regionAt(px, py).Id]?.Groups ?? []).filter((g) => !g.Night);
+    if (groups.length) addXp(x, 'rowan', Math.round((groups.reduce((n, g) => n + xpOf(g.Enemies), 0) / groups.length) * FIELD_FIGHTS));
+    EXPECT[battle] = { level: x.level, party, story: true };
+    addXp(x, 'rowan', xpOf(Encounters.Bosses[battle].Enemies) + questXp);
+  }
+}
 
 /** Simple battle AI: heal the wounded, exploit weaknesses, use the strongest affordable skill. */
 function heroChoice(b: Battle, c: Combatant): { skill: string; target: Combatant | null } {
@@ -507,7 +527,9 @@ function simulate(group: string, level: number, party: string[], seed: number, g
     }
     const under = simulate(group, Math.max(1, E.level - 4), E.party, 7, 'none').outcome;
     table.push(`${group.padEnd(15)} L${String(E.level).padStart(2)} wins(good) ${wins}/${N}  wins(no timing) ${winsNone}/${N}  avg ${(time / N).toFixed(0)} s ${(actions / N).toFixed(0)} actions hp left ${((hpLeft / N) * 100).toFixed(0)}% (untimed ${((hpLeftNone / N) * 100).toFixed(0)}%)  under-levelled ${under}  phase events ${phases}`);
-    check(`battle ${group} winnable at L${E.level} with good timing`, wins >= N * 0.75, `${wins}/${N}`);
+    check(`battle ${group} winnable at L${E.level} with good timing`, wins >= N * (E.story ? 0.9 : 0.75), `${wins}/${N}`);
+    // a player who never times a press still gets through the story (the final boss asks for timing)
+    if (E.story && group !== 'malachar') check(`battle ${group} fair without timing at L${E.level}`, winsNone >= N * 0.5, `${winsNone}/${N}`);
     const boss = Encounters.Bosses[group].Music !== 'battle';
     if (group !== 'tutorial') check(`battle ${group} not trivial`, actions / N >= (boss ? 15 : 4.5), `${(actions / N).toFixed(1)} hero actions`);
     if (boss) check(`battle ${group} timing matters`, winsNone < N || hpLeftNone / N < hpLeft / N - 0.05, `no-timing wins ${winsNone}/${N}, hp left ${((hpLeftNone / N) * 100).toFixed(0)}% vs ${((hpLeft / N) * 100).toFixed(0)}%`);

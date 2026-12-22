@@ -62,15 +62,15 @@
   "Bosses": {
     "tutorial": { "Enemies": ["brine_slime", "brine_slime"], "Music": "battle" },
     "crab_guard": { "Enemies": ["reef_crab", "reef_crab", "brine_slime"], "Music": "battle" },
-    "grimtusk": { "Enemies": ["thornback_boar", "grimtusk", "thornback_boar"], "Music": "boss" },
+    "grimtusk": { "Enemies": ["thornback_boar", "grimtusk"], "Music": "boss", "Scale": { "HP": 0.75, "Atk": 0.75 } },
     "isle_ambush": { "Enemies": ["moor_hound", "bog_wisp", "moor_hound"], "Music": "battle" },
     "hollow_fight": { "Enemies": ["shroomling", "gloom_bat", "shroomling"], "Music": "battle" },
     "ruins_wights": { "Enemies": ["barrow_wight", "barrow_wight"], "Music": "boss", "Scale": { "HP": 2.2, "Atk": 1.5, "Spd": 1.4, "Shield": 3 } },
     "ruins_guard": { "Enemies": ["barrow_wight", "gloom_bat", "gloom_bat"], "Music": "battle" },
     "tarn_guard": { "Enemies": ["ice_wraith", "frost_wolf", "ice_wraith"], "Music": "battle" },
-    "snow_troll": { "Enemies": ["frost_imp", "snow_troll", "frost_imp"], "Music": "boss", "Scale": { "HP": 1, "Atk": 1.2, "Spd": 1.5, "Shield": 2 } },
-    "keep_gargoyles": { "Enemies": ["gargoyle", "gargoyle"], "Music": "boss", "Scale": { "HP": 2, "Atk": 1.5, "Spd": 1.5, "Shield": 4 } },
-    "keep_guard": { "Enemies": ["regent_knight", "frost_mage", "regent_knight"], "Music": "boss", "Scale": { "HP": 1.6, "Atk": 1, "Spd": 1.15 } },
-    "malachar": { "Enemies": ["malachar"], "Music": "final" }
+    "snow_troll": { "Enemies": ["frost_imp", "snow_troll", "frost_imp"], "Music": "boss", "Scale": { "HP": 0.9, "Atk": 1.05, "Spd": 1.3, "Shield": 2 } },
+    "keep_gargoyles": { "Enemies": ["gargoyle", "gargoyle"], "Music": "boss", "Scale": { "HP": 1.7, "Atk": 1.3, "Spd": 1.35, "Shield": 3 } },
+    "keep_guard": { "Enemies": ["regent_knight", "frost_mage", "regent_knight"], "Music": "boss", "Scale": { "HP": 1.25, "Atk": 0.75, "Spd": 1 } },
+    "malachar": { "Enemies": ["malachar"], "Music": "final", "Scale": { "HP": 0.75, "Atk": 0.8 } }
   }
 }

@@ -82,6 +82,11 @@ lựa chọn có hậu quả và 2 kết thúc.
   - Quái báo trước đòn mạnh (charge) → nên Guard hoặc Break nó trước.
   - Boss nhiều phase: đổi bảng chiêu, có thoại, biến hình (đánh quá tay cũng không bỏ qua được phase biến hình).
   - Passive: Riposte, Last Stand, Mana Font… Ăn cắp, Scan.
+  - **Cân bằng trận cốt truyện** (`Tools/Tests/GameTests.ts` ▸ `ROUTE`): cấp của đội ở mỗi trận được *tính*, không
+    đoán — XP của các trận / nhiệm vụ chính trước đó + 4 trận thường của vùng (không cày, không nhiệm vụ phụ). Ở cấp đó
+    canh nhịp tốt phải thắng ≥ 90 %, không canh nhịp vẫn thắng ≥ 50 % (trừ trùm cuối). Trước 2026-12 cấp được viết tay,
+    cao hơn thực tế ~2 cấp: Grimtusk (trận thứ 2) gặp ở cấp 3 mà không thắng nổi; nay còn 1 lợn rừng hộ tống và
+    `Scale` 0.75. Các trận cuối (Snow Troll, cổng / sân Ravenhold, Malachar) cũng giảm `Scale` theo đúng cấp đó.
 - **Phát triển**: XP chia đều (người gục nhận một nửa), cấp → SP → **cây kỹ năng** (skill / passive / chỉ số, có
   nhánh), trang bị 3 ô (so sánh chỉ số khi mua / mặc), chế tạo ở lò rèn và bàn giả kim, 4 cửa hàng (giờ mở cửa, hàng
   mới mở khóa theo cốt truyện / nhiệm vụ).
